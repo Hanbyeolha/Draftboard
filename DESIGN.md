@@ -506,7 +506,7 @@ zweiteiliger Schlagschatten aus Kontakt- und Streuanteil.
 Fehler aus, der Schatten ohne das Licht nach Kategorie-Default. Wer eine neue
 erhobene Fläche baut, nimmt das Paar oder gar nichts.
 
-**Die LIVE-Regel.** Das Cockpit und das Briefing tragen **keine** Schatten:
+**Die LIVE-Regel.** Das Cockpit trägt **keine** Schatten:
 Grund, Fläche, 1px-Rand. Unter Zeitdruck soll nichts schweben. Die Paar-Regel
 gilt für SCOUT und REVIEW.
 
@@ -595,7 +595,7 @@ Seit Draftboard 2.0 (Oktober 2026) zwei Ebenen in zwei Formen:
   `--border`-Grund, 1px-Rand, 2px Innenabstand; Knopf Rajdhani 700, `0.92rem`,
   Versalien, `0.08em` Laufweite. Inaktiv `--surface` auf `--ink-muted`; aktiv
   invertiert auf `--ink` mit `inset 0 -3px 0 var(--accent)`, `aria-pressed`.
-  LIVE entscheidet (Briefing, Team-Draft, Solo Queue), SCOUT bereitet vor
+  LIVE entscheidet (Team-Draft, Solo Queue), SCOUT bereitet vor
   (Spieler, Liga, Draftplan, Einschätzung), REVIEW schaut zurück
   (Turnierspiele, Plan gegen Ist).
 - **Reiterleiste** (`.tabs`): nur die Reiter des aktiven Modus
@@ -801,8 +801,12 @@ Flächen eckig (`--radius-live: 0`). Schrift bleibt Source Sans 3 / Rajdhani
 - **Spielplan** (`.cp-spielplan`, seit 20.10.2026) in den Teamspalten unter den
   Picks: bei uns „Wie wir gewinnen“ (Siegbedingung mit Phase, Idee, Trägern,
   Gefährdung) und „Skalierung“ (Winrate nach Spieldauer früh/Mitte/spät, wir
-  gegen sie, Differenz in Punkten); beim Gegner „Lanes · wir gegen sie“ (je
-  Rolle gemessene Winrate als Heatmap-Zelle mit Abstand zum Schnitt),
+  gegen sie, Differenz in Punkten; Stufen nach Spielzahl gewichtet, darunter
+  „Von früh nach spät“: wie stark jede Seite zulegt – Niveau und Skalierung
+  sind zwei Fragen); beim Gegner „Lanes · wir gegen sie“ (je
+  Rolle gemessene Winrate als Heatmap-Zelle mit Abstand zum Schnitt; Fußnote:
+  die Draft-Zahl misst gegen die Erwartung aus beiden Stärken und über alle
+  25 Duelle, darum kann sie im Plus sein, obwohl Lanes rot sind),
   „Größte Gefahr“, „Unser Bedarf“. Je Kasten die Herkunft (gemessen /
   Einschätzung).
 - **Tastatur**: Ziffer auf dem Knopf (`.cp-kbd`, am Touch-Gerät ausgeblendet).
@@ -874,15 +878,6 @@ Ab 55 Punkten Rahmen in `--eigen`, ab 70 in `--good` mit 7 % Tönung.
 Die Klassen sind durchgängig `ld-` präfixiert, auch die Modifier
 (`ld-ban`, `ld-pick`, `ld-fearless`) — `ban` und `pick` waren im Board schon
 vergeben und schlugen sonst durch.
-
-### Briefing (LIVE)
-`ui/live/briefing.js`, Klassen `bf-`. Kopf „AFC1 vs [Gegner]“ in Rajdhani
-`2rem` (bei Fearless „Spiel n“), Seite und Risiko. Zwei Spalten: wahrscheinliche
-Picks des Gegners (nummerierte Liste mit Rolle, Spieler, Prozent) |
-**Unsere Prioritäten** mit der gestrichelten Marke **ABLEITUNG** (Bannen
-erwägen, Umkämpft); darunter Gegner je Rolle mit Pools und der Draftplan über
-die volle Breite (Rolle | Spieler | Blind | Gerne | Modell). Jeder Teil nennt
-seine Quelle in `0.74rem` darunter. Unten „Zum Team-Draft“ als Primärknopf.
 
 ### Plan gegen Ist (REVIEW)
 `ui/review/plan-ist.js`, Klassen `pi-`. Zahlenzeile „Gesamt“, Tabelle je

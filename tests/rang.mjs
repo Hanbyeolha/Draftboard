@@ -27,7 +27,7 @@ s.bans.red.push("Jax", "Camille");
 const t0 = performance.now();
 const liste = merkmale.kandidaten("TOP")
   .map((m) => B.bewerte(s, m.champ, "TOP",
-                        {spielerTeam: "AFC1", spielerLabel: "bandit"}))
+                        {spielerTeam: "AFC2", spielerLabel: "bandit"}))
   .filter(Boolean)
   .sort((a, b) => b.score - a.score);
 const t1 = performance.now();

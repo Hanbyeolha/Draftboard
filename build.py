@@ -801,6 +801,11 @@ def attach_liga(teams, liga, icons, roster=None):
     wechsler = rollen_aus_partien(icons)
     riot_ids = load_riot_ids()
     regionen = {e["team"]: e.get("region", "euw") for e in roster or []}
+    # teams.json "ausgeblendet": Spieler, die nicht mehr zum Team gehoeren, aber
+    # in dessen Ligastatistik stehen (bandit in AFC1, 28.10.2026). Nur die Karte
+    # faellt weg, die Turnierspiele bleiben.
+    ausgeblendet = {e["team"]: {n.lower() for n in e.get("ausgeblendet") or []}
+                    for e in roster or []}
 
     zusammen = {}
     for team in teams:
@@ -848,6 +853,8 @@ def attach_liga(teams, liga, icons, roster=None):
                 if rollen_wechsel:
                     member["ligaRollen"] = rollen_wechsel
                 getroffen += 1
+                continue
+            if name.lower() in ausgeblendet.get(team["team"], ()):
                 continue
             # Nur der Liga bekannt: als eigene Karte aufnehmen, damit wirklich
             # alle Spieler eines Teams sichtbar sind. Ohne Riot-ID gibt es

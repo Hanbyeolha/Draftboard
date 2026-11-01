@@ -395,7 +395,24 @@
     }).filter(Boolean);
     const kurve = zeilen.length
       ? cpKasten("Skalierung", "draftgap",
+          linienDiagramm({titel: "Winrate nach Spieldauer, wir gegen sie", mitte: 0.5, hoehe: 80,
+            beschriftung: CP_PHASE.map(([, w]) => w),
+            reihen: [{name: "wir", klasse: "wir", werte: CP_PHASE.map(([ph]) => unser.kurve && unser.kurve[ph] ? unser.kurve[ph].value : null)},
+                     {name: "sie", klasse: "sie", werte: CP_PHASE.map(([ph]) => ihr.kurve && ihr.kurve[ph] ? ihr.kurve[ph].value : null)}]}),
+          el("p", {class: "cp-plan-text klein"}, el("span", {class: "ld-legende wir"}, "wir"), " durchgezogen · ",
+             el("span", {class: "ld-legende sie"}, "Gegner"), " gestrichelt"),
           el("div", {class: "cp-kurve"}, zeilen),
+          (() => {
+            // Wer wird im Spielverlauf staerker? Spaet minus frueh je Team -
+            // das Niveau je Phase allein mischt Staerke und Skalierung (31.10.2026).
+            const trend = (p) => p.kurve && p.kurve.frueh && p.kurve.spaet ? p.kurve.spaet.value - p.kurve.frueh.value : null;
+            const tw = trend(unser), ts = trend(ihr);
+            if (tw === null) return null;
+            const wer = ts === null ? null : Math.abs(tw - ts) < 0.01 ? "beide skalieren ähnlich"
+              : tw > ts ? "wir skalieren besser" : "der Gegner skaliert besser";
+            return el("p", {class: "cp-plan-text"}, el("b", {}, "Von früh nach spät: "),
+              "wir " + cpPunkte(tw) + (ts === null ? "" : " · Gegner " + cpPunkte(ts)) + (wer ? " – " + wer : ""));
+          })(),
           el("p", {class: "cp-plan-text klein"}, "Winrate nach Spieldauer, Mittel unserer "
             + unser.picks.length + " Picks; Zahl rechts: wir minus sie"
             + (ihr.kurve ? "" : " (Gegner noch ohne Pick)") + ". Balken: 40–60 %."))
@@ -442,7 +459,9 @@
     const lanesKasten = cpKasten("Lanes · wir gegen sie", "draftgap",
       el("div", {class: "cp-lanes"}, lanes),
       el("p", {class: "cp-plan-text klein"}, "Winrate unseres Picks gegen ihren auf derselben Rolle, "
-        + "kleine Zahl: Abstand zum Schnitt aller gegen ihn. Letzte 30 Tage."));
+        + "kleine Zahl: Abstand zum Schnitt aller gegen ihn. Letzte 30 Tage. "
+        + "Die Draft-Zahl oben misst anders: gegen das, was beide Champions allein erwarten lassen, "
+        + "und mit allen 25 Duellen, nicht nur den 5 Lanes – darum kann sie im Plus sein, obwohl Lanes rot sind."));
     const g = L.groessteGefahr, b = L.groessterBedarf;
     const gefahr = g
       ? cpKasten("Größte Gefahr", g.quelle, el("b", {class: "cp-plan-wort"}, g.wort),

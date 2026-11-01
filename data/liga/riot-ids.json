@@ -1,5 +1,10 @@
 {
   "AllianceForChampions I": {
+    "Malkas": {
+      "riotId": "Malkas#EUW",
+      "rolle": "Top_sub",
+      "verifiziert": true
+    },
     "smiling": {
       "riotId": "smiling#LUSQ",
       "rolle": "ADC",
@@ -17,17 +22,12 @@
     },
     "jasxnbrg": {
       "riotId": "jasxnbrg#EUW",
-      "rolle": "Top_sub",
+      "rolle": "Top",
       "verifiziert": true
     },
     "Køstja": {
       "riotId": "Køstja#ATZE",
       "rolle": "Mid",
-      "verifiziert": true
-    },
-    "bandit": {
-      "riotId": "bandit#0059",
-      "rolle": "Top",
       "verifiziert": true
     },
     "HartzFor": {
@@ -45,10 +45,11 @@
       "rolle": "Support_sub",
       "verifiziert": true
     },
-    "Sir Johny": {
-      "riotId": "Sir Johny#EUW",
-      "rolle": "",
-      "verifiziert": true
+    "bandit": {
+      "riotId": "bandit#0059",
+      "rolle": "Top",
+      "verifiziert": false,
+      "quelle": "partie"
     }
   },
   "AllianceForChampions II": {
@@ -57,24 +58,9 @@
       "rolle": "Mid",
       "verifiziert": true
     },
-    "AFC Captain Hook": {
-      "riotId": "AFC Captain Hook#AFC",
-      "rolle": "Support",
-      "verifiziert": true
-    },
-    "DeLouis": {
-      "riotId": "DeLouis#EUW",
-      "rolle": "Mid_sub",
-      "verifiziert": true
-    },
     "AFC Bernard Bär": {
       "riotId": "AFC Bernard Bär#AFC",
       "rolle": "ADC",
-      "verifiziert": true
-    },
-    "Zeryn": {
-      "riotId": "Zeryn#2307",
-      "rolle": "ADC_sub",
       "verifiziert": true
     },
     "AFC AFC": {
@@ -87,14 +73,43 @@
       "rolle": "Jungle",
       "verifiziert": true
     },
-    "Phung": {
-      "riotId": "Phung#2404",
-      "rolle": "Jungle_sub",
+    "Merlin": {
+      "riotId": "Merlin#381",
+      "rolle": "Support",
       "verifiziert": true
+    },
+    "bandit": {
+      "riotId": "bandit#0059",
+      "rolle": "Top_sub",
+      "verifiziert": true
+    },
+    "AFC Captain Hook": {
+      "riotId": "AFC Captain Hook#AFC",
+      "rolle": "Support",
+      "verifiziert": false,
+      "quelle": "partie"
+    },
+    "AFC Flockenbucci": {
+      "riotId": "AFC Flockenbucci#AFC",
+      "rolle": "Support",
+      "verifiziert": false,
+      "quelle": "partie"
     },
     "AFC Xander": {
       "riotId": "AFC Xander#AFC",
       "rolle": "Jungle",
+      "verifiziert": false,
+      "quelle": "partie"
+    },
+    "Phung": {
+      "riotId": "Phung#2404",
+      "rolle": "Jungle",
+      "verifiziert": false,
+      "quelle": "partie"
+    },
+    "Zeryn": {
+      "riotId": "Zeryn#2307",
+      "rolle": "ADC",
       "verifiziert": false,
       "quelle": "partie"
     },
@@ -106,14 +121,44 @@
     }
   },
   "AllianceForChampions Jr.": {
+    "AFC Captain Hook": {
+      "riotId": "AFC Captain Hook#AFC",
+      "rolle": "Support",
+      "verifiziert": true
+    },
+    "AFC Flockenbucci": {
+      "riotId": "AFC Flockenbucci#AFC",
+      "rolle": "Support",
+      "verifiziert": true
+    },
+    "Zeryn": {
+      "riotId": "Zeryn#2307",
+      "rolle": "ADC",
+      "verifiziert": true
+    },
+    "DaddyRick": {
+      "riotId": "DaddyRick#999",
+      "rolle": "Mid",
+      "verifiziert": true
+    },
     "Dadana Aürüm": {
       "riotId": "Dadana Aürüm#EUW",
       "rolle": "Top_sub",
       "verifiziert": true
     },
+    "Phung": {
+      "riotId": "Phung#2404",
+      "rolle": "Jungle_sub",
+      "verifiziert": true
+    },
+    "SyrexTheNoob": {
+      "riotId": "SyrexTheNoob#EUW",
+      "rolle": "Top",
+      "verifiziert": true
+    },
     "rageQ": {
       "riotId": "rageQ#1234",
-      "rolle": "Mid",
+      "rolle": "ADC_sub",
       "verifiziert": true
     },
     "Dominixnlp": {
@@ -123,7 +168,7 @@
     },
     "AFC Xander": {
       "riotId": "AFC Xander#AFC",
-      "rolle": "Support",
+      "rolle": "Jungle",
       "verifiziert": true
     }
   },
@@ -169,38 +214,6 @@
       "verifiziert": true
     }
   },
-  "Hub Hannover I": {
-    "GLaDOS": {
-      "riotId": "GLaDOS#9119",
-      "rolle": "",
-      "verifiziert": true
-    },
-    "TooLateForMercy": {
-      "riotId": "TooLateForMercy#EUW",
-      "rolle": "ADC",
-      "verifiziert": true
-    },
-    "Arisé": {
-      "riotId": "Arisé#EUW",
-      "rolle": "Mid",
-      "verifiziert": true
-    },
-    "midnight rain": {
-      "riotId": "midnight rain#NIV",
-      "rolle": "Support",
-      "verifiziert": true
-    },
-    "ZEN Preacher": {
-      "riotId": "ZEN Preacher#JGL",
-      "rolle": "Jungle",
-      "verifiziert": true
-    },
-    "Facking Luigi": {
-      "riotId": "Facking Luigi#EUW",
-      "rolle": "Top",
-      "verifiziert": true
-    }
-  },
   "Hub Hannover II": {
     "Eurospike": {
       "riotId": "Eurospike#FNC",
@@ -242,6 +255,11 @@
       "rolle": "",
       "verifiziert": true
     },
+    "Nyunyuya": {
+      "riotId": "Nyunyuya#4242",
+      "rolle": "",
+      "verifiziert": true
+    },
     "Salemx": {
       "riotId": "Salemx#EUW",
       "rolle": "",
@@ -252,6 +270,28 @@
     "Paulenzer": {
       "riotId": "Paulenzer#123",
       "rolle": "",
+      "verifiziert": true
+    }
+  },
+  "Hub Hildesheim Jr.": {
+    "JustJu": {
+      "riotId": "JustJu#1829",
+      "rolle": "ADC",
+      "verifiziert": true
+    },
+    "Thunder30": {
+      "riotId": "Thunder30#EUW",
+      "rolle": "",
+      "verifiziert": true
+    },
+    "Lekse": {
+      "riotId": "Lekse#EUW",
+      "rolle": "Jungle",
+      "verifiziert": true
+    },
+    "TJPeachboy": {
+      "riotId": "TJPeachboy#7077",
+      "rolle": "Support",
       "verifiziert": true
     }
   },
@@ -322,7 +362,7 @@
     },
     "Lightníngs": {
       "riotId": "Lightníngs#EUW",
-      "rolle": "",
+      "rolle": "ADC",
       "verifiziert": true
     },
     "Zoom": {
@@ -332,7 +372,7 @@
     },
     "abcdasher": {
       "riotId": "abcdasher#miau",
-      "rolle": "",
+      "rolle": "Top",
       "verifiziert": true
     },
     "Niklas Knueppel": {
@@ -347,13 +387,46 @@
     },
     "I am Mayham": {
       "riotId": "I am Mayham#EUW",
-      "rolle": "",
+      "rolle": "Support",
       "verifiziert": true
     },
-    "Dazorax361": {
-      "riotId": "Dazorax361#EUW",
-      "rolle": "",
+    "Dazorax": {
+      "riotId": "Dazorax#CANT",
+      "rolle": "Mid",
       "verifiziert": true
+    }
+  },
+  "SC Langenhagen I": {
+    "Facking Luigi": {
+      "riotId": "Facking Luigi#EUW",
+      "rolle": "Top",
+      "verifiziert": true
+    },
+    "TooLateForMercy": {
+      "riotId": "TooLateForMercy#EUW",
+      "rolle": "ADC",
+      "verifiziert": true
+    },
+    "midnight rain": {
+      "riotId": "midnight rain#NIV",
+      "rolle": "Support",
+      "verifiziert": true
+    },
+    "ZEN Preacher": {
+      "riotId": "ZEN Preacher#JGL",
+      "rolle": "Jungle",
+      "verifiziert": true
+    },
+    "Arisé": {
+      "riotId": "Arisé#EUW",
+      "rolle": "Mid",
+      "verifiziert": true
+    },
+    "GLaDOS": {
+      "riotId": "GLaDOS#9119",
+      "rolle": "Top",
+      "verifiziert": false,
+      "quelle": "partie"
     }
   },
   "SC Langenhagen Jr.": {
@@ -460,7 +533,7 @@
     },
     "ziggler10": {
       "riotId": "ziggler10#EUW",
-      "rolle": "Support",
+      "rolle": "Support_sub",
       "verifiziert": true
     },
     "hefenBRO": {
@@ -470,7 +543,7 @@
     },
     "Edelknecht": {
       "riotId": "Edelknecht#8854",
-      "rolle": "Support_sub",
+      "rolle": "Support",
       "verifiziert": true
     },
     "Eleonee": {
@@ -497,7 +570,7 @@
   "SV Innerstetal I": {
     "Thueringerkloss": {
       "riotId": "Thueringerkloss#EUW",
-      "rolle": "Top",
+      "rolle": "Top_sub",
       "verifiziert": true
     },
     "Verveigar": {
@@ -517,7 +590,7 @@
     },
     "Tamashi": {
       "riotId": "Tamashi#ghost",
-      "rolle": "Top_sub",
+      "rolle": "Top",
       "verifiziert": true
     },
     "AutoAttackAndy": {

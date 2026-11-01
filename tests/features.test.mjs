@@ -114,10 +114,15 @@ test("der Spieler einer Rolle ist der Starter, nicht die Bank", () => {
 });
 
 test("Komfort waechst mit Partien und traegt seine Begruendung", () => {
-  const top = T.aufRolle("AFC1", "TOP");
-  const viel = T.komfort("AFC1", top.label, "Dr. Mundo");
+  // Der meistgespielte Champion eines AFC1-Starters - nicht fest der
+  // Toplaner: der wechselt mit dem Kader (28.10.2026: Malkas ohne Partien).
+  const [label, champ] = ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY"]
+    .map((r) => T.aufRolle("AFC1", r)).filter(Boolean)
+    .flatMap((s) => [...T.pool("AFC1", s.label)].map(([c, p]) => [s.label, c, p.play]))
+    .sort((a, b) => b[2] - a[2])[0];
+  const viel = T.komfort("AFC1", label, champ);
   assert.equal(viel.source, "team");
-  assert.ok(viel.value > 0.6, "Dr. Mundo: " + viel.value);
+  assert.ok(viel.value > 0.6, champ + ": " + viel.value);
   assert.match(viel.note, /Partien/);
   assert.ok(viel.sampleSize > 50);
 });

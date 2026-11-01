@@ -69,8 +69,8 @@ def main():
         p.click("#tab-liga")
         p.click("#modus-live")
         p.wait_for_timeout(600)
-        pruefe(sichtbare_reiter(p) == ["tab-briefing", "tab-draft", "tab-solo"], "LIVE: Briefing, Team-Draft, Solo Queue")
-        pruefe(aktiv(p)["reiter"] == "tab-briefing", "LIVE oeffnet zuerst das Briefing")
+        pruefe(sichtbare_reiter(p) == ["tab-draft", "tab-solo"], "LIVE: Team-Draft, Solo Queue")
+        pruefe(aktiv(p)["reiter"] == "tab-draft", "LIVE oeffnet zuerst den Team-Draft")
         pruefe(not p.is_visible("#filter"), "kein Championfilter im LIVE-Modus")
         p.click("#modus-review")
         pruefe(sichtbare_reiter(p) == ["tab-games", "tab-planist"] and aktiv(p)["reiter"] == "tab-games",

@@ -28,7 +28,9 @@ import time
 import urllib.error
 import urllib.request
 
-import namenswechsel as nw
+# Auch mit python -I (Skriptordner dann nicht im Pfad) die Nachbardatei finden.
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import namenswechsel as nw  # noqa: E402
 
 ROOT = pathlib.Path(__file__).parent
 ZIEL = ROOT / "data" / "liga"

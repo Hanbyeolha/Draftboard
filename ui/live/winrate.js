@@ -104,6 +104,26 @@
   }
 
 
+  // Letzter angezeigter Wert je Leiste - fuer die Bewegung zum neuen Wert.
+  const chVorher = {};
+  function chanceBewegen(box, schluessel, neu) {
+    const alt = chVorher[schluessel];
+    chVorher[schluessel] = neu;
+    if (alt === undefined || Math.abs(alt - neu) < 0.0005 || !bewegungErlaubt()) return;
+    requestAnimationFrame(() => {
+      const zahl = box.querySelector(".ch-zahl"), gegen = box.querySelector(".ch-gegenzahl"), wir = box.querySelector(".ch-wir");
+      if (wir && wir.animate) wir.animate([{width: alt * 100 + "%"}, {width: neu * 100 + "%"}], {duration: 300, easing: "ease-out"});
+      const t0 = performance.now();
+      const schritt = (t) => {
+        const f = Math.min(1, (t - t0) / 300), v = alt + (neu - alt) * (1 - Math.pow(1 - f, 3));
+        if (zahl) zahl.textContent = Math.round(v * 100) + " %";
+        if (gegen && gegen.lastChild) gegen.lastChild.textContent = Math.round(100 - v * 100) + " %";
+        if (f < 1) requestAnimationFrame(schritt);
+      };
+      requestAnimationFrame(schritt);
+    });
+  }
+
   const punkteText = (x) => (x >= 0 ? "+" : "\u2212") + Math.abs(x).toLocaleString("de-DE",
     {minimumFractionDigits: 1, maximumFractionDigits: 1});
   const chanceProzent = (c) => Math.round(c.chance * 100) + " %";
@@ -119,7 +139,7 @@
     const balken = el("span", {class: "ch-balken", "aria-hidden": "true"},
       el("span", {class: "ch-wir", style: "width:" + (c.chance * 100).toFixed(1) + "%"}),
       el("span", {class: "ch-mitte"}));
-    return el("section", {class: "ch-leiste" + (c.leer ? " leer" : "") + (anzeige ? " anzeige" : ""),
+    const leiste = el("section", {class: "ch-leiste" + (c.leer ? " leer" : "") + (anzeige ? " anzeige" : ""),
                           "aria-label": "Draft laut Patchdaten"},
       el("span", {class: "cp-klein"}, "Draft laut Patchdaten"),
       el("div", {class: "ch-zahl-zeile"},
@@ -141,6 +161,8 @@
       // In der Spielstand-Leiste des Cockpits ist dafuer kein Platz.
       duelle ? chanceDuelle(c) : null,
       chanceAufbau(c));
+    chanceBewegen(leiste, anzeige ? "anzeige" : "leiste", c.leer ? 0.5 : c.chance);
+    return leiste;
   }
 
   /* Lane-Duell (Variante A, Nutzer 25.10.2026): unser Champion gegen den
@@ -275,6 +297,7 @@
      die Tabelle Filter, Sortierung und Aufklappen. */
   const LANE_KURZ = 10;
   const laneStand = new Map();         // Rolle -> {filter, sort, vergebene, offen}
+  const ltLage = new Map();            // Rolle|Modus -> Map Champion -> y (Umsortieren)
 
   const wrSpieleKurz = (w) => {
     const n = w.sampleSize;
@@ -589,7 +612,7 @@
         const n = note(x);
         const warum = mitGrund ? el("span", {class: "lt-grund" + (n && n.risiko ? " risiko" : ""), role: "cell"},
           n ? n.risiko || n.grund || "" : "") : null;
-        return el("div", {class: "lt-zeile ko-zeile" + (grund ? " gesperrt" : "")
+        return el("div", {"data-champ": x.champ, class: "lt-zeile ko-zeile" + (grund ? " gesperrt" : "")
                                   + (pool && pool.has(x.champ) ? " im-pool" : ""), role: "row",
                           title: grund ? x.champ + ": " + grund : null},
           iconUrl(x.champ) ? el("img", {src: iconUrl(x.champ), alt: ""}) : el("span"),
@@ -611,6 +634,28 @@
       mehr.addEventListener("click", () => setze({offen: !st.offen}));
       box.append(mehr);
     }
+    // Umsortieren sichtbar machen (30.10.2026): Lage je Champion merken und
+    // beim naechsten Zeichnen von der alten Stelle hingleiten; neue Zeilen
+    // blenden ein. Nur mit erlaubter Bewegung.
+    requestAnimationFrame(() => {
+      const tabelle = box.querySelector(".lt-tabelle");
+      if (!tabelle || !tabelle.isConnected) return;
+      const oben = tabelle.getBoundingClientRect().top;
+      const jetzt = new Map([...tabelle.querySelectorAll(".lt-zeile[data-champ]")]
+        .map((z) => [z.dataset.champ, {z, y: z.getBoundingClientRect().top - oben}]));
+      const vorher = ltLage.get(rolleName + "|" + modus);
+      ltLage.set(rolleName + "|" + modus, new Map([...jetzt].map(([c, v]) => [c, v.y])));
+      if (!vorher || !bewegungErlaubt()) return;
+      for (const [c, {z, y}] of jetzt) {
+        if (!z.animate) continue;
+        if (vorher.has(c)) {
+          const d = vorher.get(c) - y;
+          if (Math.abs(d) > 1) z.animate([{transform: "translateY(" + d + "px)"}, {transform: "none"}], {duration: 280, easing: "ease-out"});
+        } else {
+          z.animate([{opacity: 0}, {opacity: 1}], {duration: 280, easing: "ease-out"});
+        }
+      }
+    });
     const schnitte = spalten.filter((s) => s.schnitt !== undefined && s.schnitt !== null)
       .map((s) => s.wort + " " + wrProzent({value: s.schnitt}));
     box.append(el("p", {class: "wr-quelle"},

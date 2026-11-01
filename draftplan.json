@@ -2,15 +2,14 @@
   {
     "team": "AFC1",
     "players": {
-      "HartzFor":  {"blind":["Jarvan IV","Amumu","Sejuani","Lee Sin","Cho'Gath"],"likes":["Gragas"],"note":"Ausprobieren: Skarner, Shyvana, Zac?, Maokai, Rammus, Pantheon, Naafiri,"},
-      "Køstja":    {"blind":["Ahri","Syndra","Viktor","Hwei","Orianna"],"likes":["Xerath","Sylas","Taliyah","Azir","Diana","Annie","Aurora","Lissandra","Twisted Fate","Galio","Cassiopeia","Ryze","Akali","Jayce","Tristana","Vex"]},
-      "smiling":   {"blind":["Jhin","Kai'Sa","Seraphine","Syndra","Jinx","Yunara","Sivir","Xayah","Caitlyn","Zeri"],"likes":["Ashe","Miss Fortune","Nilah","Senna","Varus","Karthus","Aphelios","Ziggs","Ezreal","Samira"],"note":"Kann jeden ap mage spielen."},
-      "Aaghn":     {"blind":["Thresh","Nautilus"],"likes":["Milio","Blitzcrank"]},
-      "jasxnbrg":  {"blind":["Gangplank"],"likes":[]},
-      "Route65":   {"blind":["Vladimir","Galio"],"likes":["Sylas","Anivia","Cassiopeia"]},
-      "Oloro":     {"blind":[],"likes":[]},
-      "Dasizz":    {"blind":[],"likes":[]},
-      "Sir Johny": {"blind":[],"likes":[]}
+      "HartzFor": {"blind":["Jarvan IV","Amumu","Sejuani","Lee Sin","Cho'Gath"],"likes":["Gragas"],"note":"Ausprobieren: Skarner, Shyvana, Zac?, Maokai, Rammus, Pantheon, Naafiri,"},
+      "Køstja":   {"blind":["Ahri","Syndra","Viktor","Hwei","Orianna"],"likes":["Xerath","Sylas","Taliyah","Azir","Diana","Annie","Aurora","Lissandra","Twisted Fate","Galio","Cassiopeia","Ryze","Akali","Jayce","Tristana","Vex"]},
+      "smiling":  {"blind":["Jhin","Kai'Sa","Seraphine","Syndra","Jinx","Yunara","Sivir","Xayah","Caitlyn","Zeri"],"likes":["Ashe","Miss Fortune","Nilah","Senna","Varus","Karthus","Aphelios","Ziggs","Ezreal","Samira"],"note":"Kann jeden ap mage spielen."},
+      "Aaghn":    {"blind":["Thresh","Nautilus"],"likes":["Milio","Blitzcrank"]},
+      "jasxnbrg": {"blind":["Gangplank"],"likes":[]},
+      "Route65":  {"blind":["Vladimir","Galio"],"likes":["Sylas","Anivia","Cassiopeia"]},
+      "Oloro":    {"blind":[],"likes":[]},
+      "Dasizz":   {"blind":[],"likes":[]}
     }
   },
   {

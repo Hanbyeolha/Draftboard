@@ -26,8 +26,7 @@
       {
         "label": "jasxnbrg",
         "riotId": "jasxnbrg#EUW",
-        "role": "TOP",
-        "bench": true
+        "role": "TOP"
       },
       {
         "label": "Route65",
@@ -42,12 +41,6 @@
         "bench": true
       },
       {
-        "label": "Sir Johny",
-        "riotId": "Sir Johny#EUW",
-        "role": "UNKNOWN",
-        "bench": true
-      },
-      {
         "label": "Dasizz",
         "riotId": "Dasizz#4121",
         "role": "UTILITY",
@@ -56,10 +49,15 @@
       {
         "label": "Malkas",
         "riotId": "Malkas#EUW",
-        "role": "TOP"
+        "role": "TOP",
+        "bench": true
       }
     ],
-    "ligaTeamId": 3
+    "ligaTeamId": 3,
+    "ausgeblendet": [
+      "bandit",
+      "Sir Johny"
+    ]
   },
   {
     "team": "AFC2",
@@ -71,56 +69,15 @@
         "role": "TOP"
       },
       {
-        "label": "Zeryn",
-        "riotId": "Zeryn#2307",
-        "role": "BOTTOM",
-        "bench": true
-      },
-      {
         "label": "AFC Bernard Bär",
         "riotId": "AFC Bernard Bär#AFC",
         "role": "BOTTOM",
         "note": "vom Nutzer als 'AFC Bernard Bär#AF' genannt - richtiger Tag ist #AFC"
       },
       {
-        "label": "Phung",
-        "riotId": "Phung#2404",
-        "role": "JUNGLE",
-        "bench": true
-      },
-      {
-        "label": "Dominixnlp",
-        "riotId": "Dominixnlp#EUW",
-        "role": "TOP",
-        "bench": true
-      },
-      {
         "label": "PlayboiiHieu",
         "riotId": "PlayboiiHieu#Hieu",
         "role": "JUNGLE"
-      },
-      {
-        "label": "Dadana Aürüm",
-        "riotId": "Dadana Aürüm#EUW",
-        "role": "UNKNOWN",
-        "bench": true
-      },
-      {
-        "label": "DeLouis",
-        "riotId": "DeLouis#EUW",
-        "role": "MIDDLE"
-      },
-      {
-        "label": "AFC Xander",
-        "riotId": "AFC Xander#AFC",
-        "role": "UTILITY",
-        "bench": true
-      },
-      {
-        "label": "rageQ",
-        "riotId": "rageQ#1234",
-        "role": "MIDDLE",
-        "bench": true
       },
       {
         "label": "AFC Captain Hook",
@@ -131,10 +88,108 @@
         "label": "Vermilion",
         "riotId": "Vermilion#AFC",
         "role": "MIDDLE"
+      },
+      {
+        "label": "bandit",
+        "riotId": "bandit#0059",
+        "role": "TOP",
+        "bench": true
+      },
+      {
+        "label": "Merlin",
+        "riotId": "Merlin#381",
+        "role": "UTILITY"
+      },
+      {
+        "label": "AFC Flockenbucci",
+        "riotId": "AFC Flockenbucci#AFC",
+        "role": "UTILITY"
+      },
+      {
+        "label": "AFC Xander",
+        "riotId": "AFC Xander#AFC",
+        "role": "JUNGLE"
+      },
+      {
+        "label": "Phung",
+        "riotId": "Phung#2404",
+        "role": "JUNGLE"
+      },
+      {
+        "label": "Zeryn",
+        "riotId": "Zeryn#2307",
+        "role": "BOTTOM"
+      },
+      {
+        "label": "rageQ",
+        "riotId": "rageQ#1234",
+        "role": "MIDDLE"
       }
     ],
+    "ligaTeamId": 5,
+    "ligaName": "AllianceForChampions II"
+  },
+  {
+    "team": "AFC Jr.",
+    "region": "euw",
     "ligaTeamId": 40,
-    "ligaName": "AllianceForChampions Jr."
+    "ligaName": "AllianceForChampions Jr.",
+    "players": [
+      {
+        "label": "Zeryn",
+        "riotId": "Zeryn#2307",
+        "role": "BOTTOM"
+      },
+      {
+        "label": "Phung",
+        "riotId": "Phung#2404",
+        "role": "JUNGLE",
+        "bench": true
+      },
+      {
+        "label": "Dominixnlp",
+        "riotId": "Dominixnlp#EUW",
+        "role": "MIDDLE",
+        "bench": true
+      },
+      {
+        "label": "Dadana Aürüm",
+        "riotId": "Dadana Aürüm#EUW",
+        "role": "TOP",
+        "bench": true
+      },
+      {
+        "label": "AFC Xander",
+        "riotId": "AFC Xander#AFC",
+        "role": "JUNGLE"
+      },
+      {
+        "label": "rageQ",
+        "riotId": "rageQ#1234",
+        "role": "BOTTOM",
+        "bench": true
+      },
+      {
+        "label": "AFC Flockenbucci",
+        "riotId": "AFC Flockenbucci#AFC",
+        "role": "UTILITY"
+      },
+      {
+        "label": "DaddyRick",
+        "riotId": "DaddyRick#999",
+        "role": "MIDDLE"
+      },
+      {
+        "label": "SyrexTheNoob",
+        "riotId": "SyrexTheNoob#EUW",
+        "role": "TOP"
+      },
+      {
+        "label": "AFC Captain Hook",
+        "riotId": "AFC Captain Hook#AFC",
+        "role": "UTILITY"
+      }
+    ]
   },
   {
     "team": "SV Innerstetal",
@@ -148,7 +203,7 @@
       {
         "label": "zPiro",
         "riotId": "zPiro#thrsh",
-        "role": "JUNGLE"
+        "role": "UTILITY"
       },
       {
         "label": "Verveigar",
@@ -158,13 +213,14 @@
       {
         "label": "AutoAttackAndy",
         "riotId": "AutoAttackAndy#2077",
-        "role": "BOTTOM",
+        "role": "JUNGLE",
         "note": "op.gg fuehrt den Account noch als AutoAttackAndy#2077 - Rename"
       },
       {
         "label": "God Razor",
         "riotId": "God Razor#EUW",
-        "role": "UTILITY"
+        "role": "UTILITY",
+        "bench": true
       },
       {
         "label": "Legktar",
@@ -187,13 +243,13 @@
       {
         "label": "Rät",
         "riotId": "Rät#invis",
-        "role": "BOTTOM",
-        "bench": true
+        "role": "BOTTOM"
       },
       {
         "label": "Tamashi",
         "riotId": "Tamashi#ghost",
-        "role": "UNKNOWN"
+        "role": "TOP",
+        "bench": true
       }
     ],
     "ligaTeamId": 4
@@ -286,8 +342,8 @@
         "bench": true
       },
       {
-        "label": "Dazorax361",
-        "riotId": "Dazorax361#EUW",
+        "label": "Dazorax",
+        "riotId": "Dazorax#CANT",
         "role": "MIDDLE"
       },
       {
@@ -321,12 +377,13 @@
       {
         "label": "MurphyyLOL",
         "riotId": "MurphyyLOL#EUW",
-        "role": "JUNGLE"
+        "role": "BOTTOM"
       },
       {
         "label": "xHydralisk",
         "riotId": "xHydralisk#2020",
-        "role": "BOTTOM"
+        "role": "MIDDLE",
+        "bench": true
       },
       {
         "label": "Triplos",
@@ -342,13 +399,12 @@
       {
         "label": "Would love Some",
         "riotId": "Would love Some#420",
-        "role": "JUNGLE",
-        "bench": true
+        "role": "JUNGLE"
       },
       {
         "label": "Clown Angel",
         "riotId": "Clown Angel#MtoL",
-        "role": "MIDDLE",
+        "role": "JUNGLE",
         "bench": true
       },
       {
@@ -426,11 +482,6 @@
         "role": "BOTTOM"
       },
       {
-        "label": "TGameRex23",
-        "riotId": "TGameRex23#ADN",
-        "role": "UNKNOWN"
-      },
-      {
         "label": "Frixxum",
         "riotId": "Frixxum#R4G",
         "role": "UNKNOWN"
@@ -448,7 +499,8 @@
       {
         "label": "N0k0ri",
         "riotId": "N0k0ri#EUW",
-        "role": "UNKNOWN"
+        "role": "UTILITY",
+        "bench": true
       },
       {
         "label": "KINGREX",
@@ -501,13 +553,13 @@
       {
         "label": "Akuma",
         "riotId": "Akuma#9102",
-        "role": "UNKNOWN",
+        "role": "TOP",
         "bench": true
       },
       {
         "label": "LethalRaptorJD",
         "riotId": "LethalRaptorJD#EUW",
-        "role": "UNKNOWN",
+        "role": "MIDDLE",
         "bench": true
       },
       {
@@ -530,15 +582,10 @@
         "bench": true
       },
       {
-        "label": "FGG Lewer",
-        "riotId": "FGG Lewer#EUW",
-        "role": "TOP",
-        "bench": true
-      },
-      {
         "label": "ziggler10",
         "riotId": "ziggler10#EUW",
-        "role": "UTILITY"
+        "role": "UTILITY",
+        "bench": true
       },
       {
         "label": "Der Bup",
@@ -549,12 +596,12 @@
       {
         "label": "KOOOOAHLLLL",
         "riotId": "KOOOOAHLLLL#EUW",
-        "role": "JUNGLE"
+        "role": "TOP"
       },
       {
         "label": "Meister FiTTi",
         "riotId": "Meister FiTTi#EUW",
-        "role": "TOP"
+        "role": "JUNGLE"
       },
       {
         "label": "Discalon",
@@ -564,8 +611,7 @@
       {
         "label": "Edelknecht",
         "riotId": "Edelknecht#8854",
-        "role": "UTILITY",
-        "bench": true
+        "role": "UTILITY"
       },
       {
         "label": "ChaosIVIaster",
@@ -669,6 +715,11 @@
       {
         "label": "adri4N20",
         "riotId": "adri4N20#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Nyunyuya",
+        "riotId": "Nyunyuya#4242",
         "role": "UNKNOWN"
       }
     ]
@@ -784,6 +835,41 @@
         "label": "Demoo",
         "riotId": "Demoo#0911",
         "role": "JUNGLE"
+      }
+    ]
+  },
+  {
+    "team": "Hub Hildesheim I",
+    "region": "euw",
+    "ligaTeamId": 41,
+    "ligaName": "Hub Hildesheim I",
+    "players": []
+  },
+  {
+    "team": "Hub Hildesheim Jr.",
+    "region": "euw",
+    "ligaTeamId": 42,
+    "ligaName": "Hub Hildesheim Jr.",
+    "players": [
+      {
+        "label": "JustJu",
+        "riotId": "JustJu#1829",
+        "role": "BOTTOM"
+      },
+      {
+        "label": "Thunder30",
+        "riotId": "Thunder30#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Lekse",
+        "riotId": "Lekse#EUW",
+        "role": "JUNGLE"
+      },
+      {
+        "label": "TJPeachboy",
+        "riotId": "TJPeachboy#7077",
+        "role": "UTILITY"
       }
     ]
   }

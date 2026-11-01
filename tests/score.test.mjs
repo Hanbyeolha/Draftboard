@@ -105,7 +105,7 @@ test("Komfort wirkt - aber gedeckelt", () => {
   const s = zustand();
   const ohne = B.bewerte(s, "Dr. Mundo", "TOP");
   const mit = B.bewerte(s, "Dr. Mundo", "TOP",
-                        {spielerTeam: "AFC1", spielerLabel: "bandit"});
+                        {spielerTeam: "AFC2", spielerLabel: "bandit"});
   assert.equal(ohne.components.komfort, undefined);
   assert.ok(mit.components.komfort, "Komfort vorhanden");
   const anteil = mit.components.komfort.gewicht / mit.hoechstwert;
@@ -120,7 +120,7 @@ test("Komfort ueberstimmt einen klaren Nachteil nicht", () => {
   // drehen - die uebrigen Teile muessen durchschlagen koennen.
   const s = zustand({ihre: [{champ: "Vayne", rolle: "TOP"}]});
   const r = B.bewerte(s, "Dr. Mundo", "TOP",
-                      {spielerTeam: "AFC1", spielerLabel: "bandit"});
+                      {spielerTeam: "AFC2", spielerLabel: "bandit"});
   const k = r.components.komfort.beitrag;
   const rest = Object.entries(r.components)
     .filter(([n]) => n !== "komfort" && n !== "risiko")
@@ -297,7 +297,7 @@ test("Gruende und Risiken kommen aus den Teilen, nicht aus der Luft", () => {
   const s = zustand({ihre: [{champ: "Ornn", rolle: "TOP"},
                             {champ: "Wukong", rolle: "JUNGLE"}]});
   const r = B.bewerte(s, "Jax", "TOP",
-                      {spielerTeam: "AFC1", spielerLabel: "bandit"});
+                      {spielerTeam: "AFC2", spielerLabel: "bandit"});
   for (const g of r.reasons.concat(r.risks)) {
     assert.equal(typeof g, "string");
     assert.ok(g.length > 3);
@@ -323,7 +323,7 @@ test("jeder Teil der Bewertung nennt eine erlaubte Quelle", () => {
   const s = zustand({unsere: [{champ: "Jinx", rolle: "BOTTOM"}],
                      ihre: [{champ: "Ornn", rolle: "TOP"}]});
   const r = B.bewerte(s, "Jax", "TOP",
-                      {spielerTeam: "AFC1", spielerLabel: "bandit"});
+                      {spielerTeam: "AFC2", spielerLabel: "bandit"});
   const erlaubt = new Set(["draftgap", "team", "heuristik", "gemischt",
                            "abgeleitet"]);
   for (const [name, t] of Object.entries(r.components)) {
@@ -344,7 +344,7 @@ test("Championstaerke kommt aus dem Patch, nicht aus unseren Partien", () => {
 
 test("Komfort kommt aus Ranked und sagt das auch", () => {
   const r = B.bewerte(zustand(), "Dr. Mundo", "TOP",
-                      {spielerTeam: "AFC1", spielerLabel: "bandit"});
+                      {spielerTeam: "AFC2", spielerLabel: "bandit"});
   assert.equal(r.components.komfort.quelle, "team");
   assert.match(r.components.komfort.text, /RANKED/);
 });
@@ -385,17 +385,23 @@ test("aus der Sicht des Gegners: mit SEINEN Picks, gegen UNSERE", () => {
    Bewertungen trugen den Text, 387 haetten ihn verdient. Jetzt haengt er
    am Beleg selbst: 0 Partien und nicht im Draftplan. */
 test("P2.8: ohne Partien steht 'kaum Erfahrung' im Risiko", () => {
-  const top = team.aufRolle("AFC1", "TOP");
-  const opt = {spielerTeam: "AFC1", spielerLabel: top.label};
-  let ohne = null, belegt = null;
-  for (const k of merkmale.kandidaten("TOP")) {
-    const ko = team.komfort("AFC1", top.label, k.champ);
-    if (!ohne && ko && ko.sampleSize === 0 && ko.ohneBeleg) ohne = k.champ;
-    if (!belegt && ko && ko.sampleSize >= 20) belegt = k.champ;
+  // Die erste Rolle, deren AFC1-Starter beides hat - der Toplaner allein
+  // reicht nicht mehr, seit Malkas ohne Partien startet (28.10.2026).
+  let rolle = null, opt = null, ohne = null, belegt = null;
+  for (const r of ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY"]) {
+    const s = team.aufRolle("AFC1", r);
+    if (!s) continue;
+    ohne = belegt = null;
+    for (const k of merkmale.kandidaten(r)) {
+      const ko = team.komfort("AFC1", s.label, k.champ);
+      if (!ohne && ko && ko.sampleSize === 0 && ko.ohneBeleg) ohne = k.champ;
+      if (!belegt && ko && ko.sampleSize >= 20) belegt = k.champ;
+    }
+    if (ohne && belegt) { rolle = r; opt = {spielerTeam: "AFC1", spielerLabel: s.label}; break; }
   }
-  assert.ok(ohne && belegt, "Testfaelle gefunden: " + ohne + ", " + belegt);
-  const a = B.bewerte(zustand(), ohne, "TOP", opt);
+  assert.ok(rolle, "Testfaelle gefunden: " + ohne + ", " + belegt);
+  const a = B.bewerte(zustand(), ohne, rolle, opt);
   assert.ok(a.risks.some((r) => /^kaum Erfahrung/.test(r)), ohne + ": " + a.risks.join(" | "));
-  const b = B.bewerte(zustand(), belegt, "TOP", opt);
+  const b = B.bewerte(zustand(), belegt, rolle, opt);
   assert.ok(!b.risks.some((r) => /^kaum Erfahrung/.test(r)), belegt + " ist gespielt");
 });

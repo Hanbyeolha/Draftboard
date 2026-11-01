@@ -123,9 +123,11 @@ export function quelleAnlegen(roh) {
     const e = (roh.zeit[i] || {})[String(rollenNr(rolle))];
     if (!e || !e.length) return null;
     const n = e.reduce((s, x) => s + x[0], 0);
-    return wert(e.map((x) => (x[0] ? x[1] / 1000 : null)),
+    const w = wert(e.map((x) => (x[0] ? x[1] / 1000 : null)),
                 {quelle: "draftgap", patch, stichprobe: n,
                  hinweis: "Quote je Spieldauer-Eimer, frueh nach spaet"});
+    w.spiele = e.map((x) => x[0]);      // Partien je Eimer - zum Gewichten der Phasen
+    return w;
   }
 
   /** Steigung der Kurve: positiv = skaliert, negativ = frueh stark. */

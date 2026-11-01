@@ -1,16 +1,13 @@
-"""Briefing, Plan gegen Ist und das Cockpit als Standard (Draftboard 2.0, Phase 7).
+"""Cockpit und Plan gegen Ist (Draftboard 2.0, Phase 7). Das Briefing ist seit
+28.10.2026 raus (Nutzer); der Dateiname bleibt, damit Verweise stimmen.
 
     python build.py --pages
     python tests/ui_briefing.py
 
-Prueft: Briefing ohne Gegner (nur Patchdaten, Hinweis "Gegner offen"), mit
-gescoutetem Gegner (Pools je Rolle), mit unbekanntem Gegner ("Nicht
-gescoutet"); Ableitungen gekennzeichnet, Ban-Ableitung = die ersten
-wahrscheinlichen Picks; Draftplan je Rolle mit Modell; der Gegner gilt auch
-im Team-Draft; "Leeren und neu beginnen". Im Cockpit: Spielerwahl je Rolle
-und "Wechsel zuruecksetzen", Animation nur fuer Neues. REVIEW Plan gegen
-Ist: Summen passen zu den Zellen, Status als Wort, Leerzustand. 1440 und
-390 px ohne seitlichen Ueberlauf. Frisches Profil, gebaute index.html.
+Prueft: der Gegner aus dem Team-Draft; im Cockpit Spielerwahl je Rolle und
+"Wechsel zuruecksetzen", Animation nur fuer Neues. REVIEW Plan gegen Ist:
+Summen passen zu den Zellen, Status als Wort, Leerzustand. 1440 und 390 px
+ohne seitlichen Ueberlauf. Frisches Profil, gebaute index.html.
 """
 import os
 import pathlib
@@ -32,25 +29,13 @@ def pruefe(bedingung, text):
 
 
 def gegner(p, name):
-    p.fill(".bf-gegner", name)
-    p.press(".bf-gegner", "Enter")
+    # Das Gegnerfeld steht in den eingeklappten Einstellungen des Cockpits.
+    p.evaluate("() => document.querySelectorAll('#live-draft details.cp-einstellungen').forEach((d) => { d.open = true; })")
+    feld = "#live-draft .ld-gegner"
+    p.fill(feld, name)
+    p.press(feld, "Enter")
     p.locator("body").click(position={"x": 5, "y": 5})
     p.wait_for_timeout(900)
-
-
-def briefing(p):
-    return p.evaluate("""() => ({
-      titel: (document.querySelector('.bf-titel') || {}).textContent || '',
-      gefahren: [...document.querySelectorAll('.bf-liste li b')].map((b) => b.textContent),
-      quelle: [...document.querySelectorAll('#briefing .bf-quelle')].map((q) => q.textContent).join(' | '),
-      hinweise: [...document.querySelectorAll('#briefing .zh-titel')].map((t) => t.textContent),
-      bans: [...document.querySelectorAll('.bf-prio')][0]
-        ? [...[...document.querySelectorAll('.bf-prio')][0].querySelectorAll('b')].map((b) => b.textContent) : [],
-      ableitung: document.querySelectorAll('#briefing .bf-ableitung').length,
-      spielerZeilen: document.querySelectorAll('.bf-zeile').length,
-      poolChips: document.querySelectorAll('.bf-zeile .bf-champ').length,
-      planZeilen: document.querySelectorAll('.bf-plan-zeile:not(.bf-plan-kopf)').length,
-      modell: [...document.querySelectorAll('.bf-plan-zeile:not(.bf-plan-kopf) > :nth-child(5) b')].length})""")
 
 
 def main():
@@ -60,7 +45,7 @@ def main():
         return 1
     with sync_playwright() as pw:
         b = pw.chromium.launch()
-        print("Briefing bei 1440 px")
+        print("Cockpit bei 1440 px")
         p = b.new_page(viewport={"width": 1440, "height": 1000})
         seitenfehler = []
         p.on("pageerror", lambda e: seitenfehler.append(str(e)))
@@ -68,30 +53,10 @@ def main():
         p.wait_for_timeout(2500)
         p.click("#modus-live")
         p.wait_for_timeout(1500)
-        pruefe(p.is_visible("#briefing .bf-kopf"), "LIVE oeffnet das Briefing")
-        x = briefing(p)
-        pruefe("vs" in x["titel"], "Kopf: " + x["titel"][:40])
-        pruefe(len(x["gefahren"]) >= 3, "ohne Gegner: wahrscheinliche Picks aus Patchdaten " + str(x["gefahren"]))
-        pruefe("nur aus Patchdaten" in x["quelle"] and "keine ligapartien" in x["quelle"].lower(),
-               "Quelle genannt: nur Patchdaten, keine Ligapartien")
-        pruefe("Gegner offen" in x["hinweise"], "Hinweis 'Gegner offen' " + str(x["hinweise"]))
-        pruefe(x["ableitung"] >= 1, "Prioritaeten als Ableitung gekennzeichnet")
-        pruefe(x["bans"] == x["gefahren"][:3], "Ban-Ableitung = die drei wahrscheinlichsten Picks " + str(x["bans"]))
-        pruefe(x["planZeilen"] == 5 and x["modell"] == 5, f"Draftplan: 5 Rollen, Modell je Rolle ({x['modell']})")
-
+        pruefe(p.get_attribute("#tab-draft", "aria-selected") == "true", "LIVE oeffnet den Team-Draft")
+        pruefe(p.locator("#tab-briefing").count() == 0, "kein Briefing-Reiter mehr")
         gegner(p, "AFC2")
-        x = briefing(p)
-        pruefe("op.gg-Pools" in x["quelle"] and "AFC2" in x["quelle"], "gescoutet: Pools von AFC2 in der Vorhersage")
-        pruefe(x["spielerZeilen"] == 5 and x["poolChips"] >= 5, f"Gegner je Rolle mit Pools ({x['poolChips']} Champions)")
-        gegner(p, "Gibtsnicht FC")
-        pruefe("Nicht gescoutet" in briefing(p)["hinweise"], "unbekannter Gegner: 'Nicht gescoutet'")
-        gegner(p, "AFC2")
-        pruefe(not p.evaluate(UEBERLAUF), "Briefing ohne Ueberlauf (1440)")
-
-        p.click(".bf-los")
-        p.wait_for_timeout(1000)
-        pruefe(p.get_attribute("#tab-draft", "aria-selected") == "true", "'Zum Team-Draft' oeffnet den Team-Draft")
-        pruefe(p.input_value("#live-draft .ld-gegner") == "AFC2", "derselbe Gegner im Team-Draft")
+        pruefe(p.input_value("#live-draft .ld-gegner") == "AFC2", "Gegner im Team-Draft")
 
         # Cockpit: Spielerwahl je Rolle und Wechsel zuruecksetzen
         print("Cockpit")
@@ -126,16 +91,6 @@ def main():
                "ohne Aenderung am Draft bewegt sich nichts")
         p.select_option("#live-draft .ld-risikowahl", "ausgewogen")
         p.wait_for_timeout(600)
-
-        # Briefing mit Eintraegen im Draft
-        p.click("#tab-briefing")
-        p.wait_for_timeout(1200)
-        pruefe(p.locator("#briefing button:has-text('Leeren und neu beginnen')").count() == 1,
-               "Briefing sieht den laufenden Draft")
-        p.click("#briefing button:has-text('Leeren und neu beginnen')")
-        p.wait_for_timeout(900)
-        pruefe(p.get_attribute("#tab-draft", "aria-selected") == "true"
-               and p.locator(".cp-marke.fertig").count() == 0, "geleert und im Team-Draft")
 
         # REVIEW: Plan gegen Ist
         print("Plan gegen Ist")
@@ -180,7 +135,7 @@ def main():
         p.click("#modus-live")
         p.wait_for_timeout(1500)
         gegner(p, "AFC2")
-        pruefe(not p.evaluate(UEBERLAUF), "Briefing ohne Ueberlauf (390)")
+        pruefe(not p.evaluate(UEBERLAUF), "Team-Draft ohne Ueberlauf (390)")
         p.click("#modus-review")
         p.click("#tab-planist")
         p.wait_for_timeout(900)

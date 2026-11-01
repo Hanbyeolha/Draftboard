@@ -68,7 +68,7 @@ bestätigt):**
 - Daten: `teams.json` (Kader), `games.json` (Turnierpartien), `draftplan.json`
   (Blind Picks und Vorlieben), `data/raw/*.json` (op.gg-Scrape),
   `data/liga/*.json` (Liga).
-- Drei Modi mit Reitern (seit Draftboard 2.0): **LIVE** — Briefing,
+- Drei Modi mit Reitern (seit Draftboard 2.0): **LIVE** —
   Team-Draft (Cockpit; klassische Ansicht per Schalter), Solo Queue (allein,
   im Duo oder in der Flex-Gruppe mit Mitspielern aus dem Kader, seit 20.10.2026) ·
   **SCOUT** — Spieler, Liga, Draftplan, Einschätzung · **REVIEW** —
@@ -139,10 +139,10 @@ Was daraus gilt:
   bleibt einen Klick entfernt (gemerkt als `live-ansicht`). Nichts wurde
   entfernt.
 - **Ligapartien sind keine Entscheidungswerte.** „Gegner wählt
-  wahrscheinlich“ und das Briefing rechnen aus Patchdaten (DraftGap) und den
+  wahrscheinlich“ rechnet aus Patchdaten (DraftGap) und den
   op.gg-Pools gescouteter Spieler und sagen das dazu.
-- **Ban- und Prioritätshinweise im Briefing sind Ableitungen** und so
-  gekennzeichnet — die Engine bewertet Bans nicht.
+- **Briefing entfernt** (28.10.2026, Entscheidung des Nutzers): LIVE hat
+  nur noch Team-Draft und Solo Queue.
 - **Plan gegen Ist** vergleicht mit dem *heutigen* Draftplan; ein Plan von
   damals ist nicht gespeichert, die Seite sagt das dazu.
 - **Draft laut Patchdaten statt „Siegchance“** (18.10.2026, Entscheidung
@@ -153,7 +153,7 @@ Was daraus gilt:
 - **Rückgängig statt Rückfrage**, **Animation nur bei Zustandswechseln**,
   **Leer- und Fehlerzustände mit Titel und Satz**.
 - Tests: `tests/ui_live.py` (Cockpit, 1440/768/390), `tests/ui_scout.py`
-  (Modi, Filter, Zahlenzeilen), `tests/ui_briefing.py` (Briefing, Plan gegen
+  (Modi, Filter, Zahlenzeilen), `tests/ui_briefing.py` (Cockpit, Plan gegen
   Ist), dazu `ui_board.py` für die klassische Ansicht.
 
 **Neue Mannschaften kommen von selbst ins Board** (8. Oktober 2026): Der Knopf

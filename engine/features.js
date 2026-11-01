@@ -113,10 +113,13 @@ export function phasenAus(kurve) {
   if (!kurve) return null;
   const out = {};
   for (const [name, eimer] of Object.entries(PHASEN)) {
-    const xs = eimer.map((i) => kurve.value[i]).filter((x) => x !== null
-                                                          && x !== undefined);
+    // Nach Partien gewichtet (31.10.2026): ein Eimer mit wenigen kurzen
+    // Spielen zaehlte sonst so viel wie einer mit vielen (LeBlanc frueh
+    // 59 % aus 3.457 und 50 % aus 5.347 Partien: 54,7 statt 53,8 %).
+    const xs = eimer.map((i) => [kurve.value[i], (kurve.spiele || [])[i] || 1])
+      .filter(([x]) => x !== null && x !== undefined);
     if (!xs.length) continue;
-    out[name] = wert(xs.reduce((a, b) => a + b, 0) / xs.length, {
+    out[name] = wert(xs.reduce((a, [x, n]) => a + x * n, 0) / xs.reduce((a, [, n]) => a + n, 0), {
       quelle: kurve.source, patch: kurve.patch, stichprobe: kurve.sampleSize,
       hinweis: "Quote im " + name + "en Spiel",
     });

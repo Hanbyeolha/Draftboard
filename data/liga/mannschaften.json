@@ -3,19 +3,19 @@
     "name": "AllianceForChampions I",
     "ligaTeamId": 3,
     "verein": "AllianceForChampions",
-    "spieler": 10
+    "spieler": 9
   },
   {
     "name": "AllianceForChampions II",
     "ligaTeamId": 5,
     "verein": "AllianceForChampions",
-    "spieler": 8
+    "spieler": 6
   },
   {
     "name": "AllianceForChampions Jr.",
     "ligaTeamId": 40,
     "verein": "AllianceForChampions",
-    "spieler": 4
+    "spieler": 10
   },
   {
     "name": "Braunschweig eSports e.V. I",
@@ -36,16 +36,10 @@
     "spieler": 0
   },
   {
-    "name": "Hub Hannover I",
-    "ligaTeamId": 27,
-    "verein": "Hub Hannover",
-    "spieler": 6
-  },
-  {
     "name": "Hub Hannover II",
     "ligaTeamId": 28,
     "verein": "Hub Hannover",
-    "spieler": 9
+    "spieler": 10
   },
   {
     "name": "Hub Hannover III",
@@ -64,6 +58,18 @@
     "ligaTeamId": 35,
     "verein": "Hub Helmstedt",
     "spieler": 0
+  },
+  {
+    "name": "Hub Hildesheim I",
+    "ligaTeamId": 41,
+    "verein": "Hub Hildesheim",
+    "spieler": 0
+  },
+  {
+    "name": "Hub Hildesheim Jr.",
+    "ligaTeamId": 42,
+    "verein": "Hub Hildesheim",
+    "spieler": 4
   },
   {
     "name": "Hub Peine I",
@@ -103,9 +109,9 @@
   },
   {
     "name": "SC Langenhagen I",
-    "ligaTeamId": 31,
+    "ligaTeamId": 27,
     "verein": "SC Langenhagen",
-    "spieler": 0
+    "spieler": 5
   },
   {
     "name": "SC Langenhagen Jr.",

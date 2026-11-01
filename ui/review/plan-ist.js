@@ -7,6 +7,9 @@
 
   const PLAN_IST_WORT = {blind: "★ blind", gerne: "gerne", ausserhalb: "außerhalb", ohnePlan: "kein Plan"};
 
+  const champMitBild = (champ) => el("span", {class: "bf-champ"},
+    iconUrl(champ) ? el("img", {src: iconUrl(champ), alt: ""}) : null, el("b", {}, champ));
+
   const planIstSichtbar = () => {
     const p = document.getElementById("panel-planist");
     return !!p && !p.hidden;
@@ -76,7 +79,7 @@
             spiel.result === "win" ? "Sieg" : "Niederlage")),
         el("div", {class: "pi-picks"}, picks.map((p) => el("div", {class: "pi-pick " + (p.status || "leer")},
           el("span", {class: "cp-klein"}, ENGINE.ROLLEN_WORT[p.rolle] || p.rolle),
-          p.champ ? briefingChamp(p.champ) : el("span", {class: "bf-neben"}, "–"),
+          p.champ ? champMitBild(p.champ) : el("span", {class: "bf-neben"}, "–"),
           el("span", {class: "pi-status"}, p.status ? PLAN_IST_WORT[p.status] : ""),
           p.spieler ? el("span", {class: "bf-neben"}, p.spieler) : null)))))));
   }

@@ -491,9 +491,6 @@
     if (!ziel) return;
     ziel.textContent = "";
     ziel.className = "";
-    // Das Briefing haengt an Gegner, Seite und Plan - es zeichnet sich nur,
-    // wenn es offen ist (ui/live/briefing.js).
-    renderBriefing();
     // Draftboard 2.0: das Cockpit ist die Standardansicht (ui/live/cockpit.js);
     // die klassische bleibt per Schalter.
     if (DRAFT && liveTeile && cockpitAn()) { renderCockpit(ziel); return; }

@@ -16,7 +16,6 @@ keine eigenständigen Module wie `engine/`.
 | `live/draft.js` | Team-Live-Draft: Zustand, Rangliste, Board, Lagebild, Protokoll, Karten |
 | `zustaende.js` | `zustandsHinweis`: Leer-, Fehl-, Fertigzustände mit Titel und Satz |
 | `live/cockpit.js` | LIVE-Cockpit (Standard des Team-Drafts): Zustandskopf, Schrittfolge, Empfehlungen, Suche, Tastatur |
-| `live/briefing.js` | Reiter Briefing (LIVE): Gegner, wahrscheinliche Picks, Ableitungen, Draftplan |
 | `live/solo.js` | Reiter Solo Queue |
 | `scout/einschaetzung.js` | Reiter Einschätzung (Heuristik prüfen) |
 | `scout/zahlen.js` | Zahlenzeile (`zahlenZeile`) für Kennzahlen statt Kästchen |
@@ -28,5 +27,5 @@ Die Modi LIVE / SCOUT / REVIEW stehen im Kopf von `template.html`
 
 Prüfen: `tests/oberflaeche.test.mjs` (jede Zeile hat ihre Datei, keine
 verwaist), im Browser `tests/ui_board.py`, `tests/ui_live.py`,
-`tests/ui_scout.py`, `tests/ui_briefing.py`. Eine Aufteilung darf die
+`tests/ui_scout.py`, `tests/ui_briefing.py` (Cockpit, Plan gegen Ist). Eine Aufteilung darf die
 gebaute `index.html` nicht verändern – beim Verschieben byte-gleich prüfen.

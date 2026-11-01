@@ -155,7 +155,7 @@ def main():
             p.goto(URL)
             p.wait_for_timeout(2500)
             p.click("#modus-live")
-            pruefe(p.get_attribute("#tab-briefing", "aria-selected") == "true", "LIVE beginnt mit dem Briefing")
+            pruefe(p.get_attribute("#tab-draft", "aria-selected") == "true", "LIVE beginnt mit dem Team-Draft")
             p.click("#tab-draft")
             p.wait_for_timeout(1200)
             l = lage(p)
@@ -186,12 +186,12 @@ def main():
             pruefe(wr["zeilen"] == 1 and "allgemein auf" in wr["text"] and "noch kein Gegnerpick" in wr["text"]
                    and "%" in wr["text"], "Tier 1: allgemeine Winrate, Matchups noch offen")
             pruefe(wr["kurz"] == 3 and wr["warum"] == 3, "Tier 2: Winrate-Zeile und 'Warum?' je Alternative")
-            # Draft laut Patchdaten (18.10.2026): Leiste mit Trefferquote; ohne Lanegegner der Hinweis
+            # Draft laut Patchdaten: Leiste ohne Trefferquote (25.10.2026); ohne Lanegegner der Hinweis
             ch = p.evaluate("""() => ({text: (document.querySelector('#live-draft .ch-leiste') || {}).textContent || '',
               nach: document.querySelectorAll('.cp-tier1 .ch-nach, .cp-tier2 .ch-nach').length,
               offen: ((document.querySelector('#live-draft .lt .ko-kopf') || {}).textContent || '').includes('Lanegegner noch offen')})""")
-            pruefe("Draft laut Patchdaten".lower() in ch["text"].lower() and "Turnierspielen" in ch["text"],
-                   "Draft-Leiste mit Trefferquote")
+            pruefe("Draft laut Patchdaten".lower() in ch["text"].lower() and "Turnierspielen" not in ch["text"],
+                   "Draft-Leiste ohne Trefferquote")
             pruefe(ch["nach"] == 4, "Team -> % bei Top-Empfehlung und den drei Alternativen")
             pruefe(ch["offen"], "Lane-Tabelle: Lanegegner noch offen, Tabelle trotzdem da")
             # Filter und Sortierung der Lane-Tabelle
