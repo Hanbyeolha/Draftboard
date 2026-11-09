@@ -20,6 +20,7 @@ import collections
 import contextlib
 import io
 import json
+import os
 import pathlib
 import re
 import subprocess
@@ -130,7 +131,50 @@ def liga_status():
 
 # Ausgabe des laufenden Scrapes, damit die Seite den Fortschritt zeigen kann.
 scrape_lock = threading.Lock()
-scrape_state = {"running": False, "lines": collections.deque(maxlen=400), "done": None}
+# Kindprozesse schreiben UTF-8 in die Pipe; Windows nahm sonst cp1252 und
+# brach beim ersten "ı" im Spielernamen ab (09.11.2026).
+KIND_ENV = {**os.environ, "PYTHONIOENCODING": "utf-8"}
+
+scrape_state = {"running": False, "lines": collections.deque(maxlen=400), "done": None,
+                "gesamt": None, "fertig": 0, "team": None, "zuletzt": None, "bauen": False}
+# Zeilen der beiden Skripte, an denen der Fortschritt haengt.
+TEAM_KOPF = re.compile(r"^(?:=== )?(.+?) \((\d+) Spieler\)(?: ===)?$")
+VOLL_SPIELER = re.compile(r"^\[\d+/\d+\] (.+)$")
+
+
+def zaehle_zeile(line, schnell):
+    """Eine Ausgabezeile in den Fortschritt einrechnen (unter scrape_lock)."""
+    if scrape_state["bauen"]:
+        return
+    # Danach kommt nur noch die Ausgabe von build.py - auch eingerueckt.
+    if line.startswith(("Baue neu", "Fertig in")):
+        scrape_state["bauen"] = True
+        return
+    kopf = TEAM_KOPF.match(line)
+    if kopf:
+        scrape_state["team"] = kopf.group(1)
+        return
+    voll = VOLL_SPIELER.match(line)
+    # schnell_scrape schreibt je Spieler genau eine eingerueckte Zeile
+    # (Treffer oder "! Fehler"), dazu je Team eine "->"-Zeile.
+    if voll or (schnell and line.startswith("  ") and not line.startswith("  ->")):
+        scrape_state["fertig"] += 1
+        scrape_state["zuletzt"] = " ".join((voll.group(1) if voll else line).split())
+
+
+def scrape_gesamt(teams, extra):
+    """Wie viele Profile der Lauf holen wird - None, wenn das vorher offen ist."""
+    nur = [extra[i + 1] for i, a in enumerate(extra) if a == "--only" and i + 1 < len(extra)]
+    if nur:
+        return len(nur)
+    if "--fehlende" in extra:
+        return None
+    wahl = {t.lower() for t in teams}
+    try:
+        return sum(len(t.get("players") or []) for t in read_roster()
+                   if not wahl or t["team"].lower() in wahl)
+    except (OSError, ValueError, KeyError):
+        return None
 
 
 def draftgap_stand():
@@ -456,11 +500,13 @@ def run_scrape(teams, extra=(), schnell=False):
         scrape_state["done"] = None
         scrape_state["lines"].clear()
         scrape_state["lines"].append("Start: " + " ".join(cmd[2:]))
+        scrape_state.update(gesamt=scrape_gesamt(list(teams), list(extra)), fertig=0,
+                            team=None, zuletzt=None, bauen=False)
 
     def worker():
         code = -1
         try:
-            proc = subprocess.Popen(cmd, cwd=ROOT, stdout=subprocess.PIPE,
+            proc = subprocess.Popen(cmd, cwd=ROOT, env=KIND_ENV, stdout=subprocess.PIPE,
                                     stderr=subprocess.STDOUT, text=True,
                                     encoding="utf-8", errors="replace")
             for line in proc.stdout:
@@ -468,6 +514,7 @@ def run_scrape(teams, extra=(), schnell=False):
                 if line:
                     with scrape_lock:
                         scrape_state["lines"].append(line)
+                        zaehle_zeile(line, schnell)
             code = proc.wait()
         except OSError as exc:
             with scrape_lock:
@@ -551,7 +598,9 @@ class Handler(BaseHTTPRequestHandler):
             with scrape_lock:
                 self.send_json({"running": scrape_state["running"],
                                 "done": scrape_state["done"],
-                                "lines": list(scrape_state["lines"])[-40:]})
+                                "lines": list(scrape_state["lines"])[-40:],
+                                **{k: scrape_state[k] for k in
+                                   ("gesamt", "fertig", "team", "zuletzt", "bauen")}})
         else:
             self.send_json({"error": "unbekannt"}, 404)
 
@@ -615,7 +664,7 @@ class Handler(BaseHTTPRequestHandler):
             teams_vorher = mannschaften_zahl()
             log, fehlgeschlagen = [], False
             for befehl in laeufe:
-                proc = subprocess.run(befehl, cwd=ROOT, capture_output=True,
+                proc = subprocess.run(befehl, cwd=ROOT, env=KIND_ENV, capture_output=True,
                                       text=True, encoding="utf-8",
                                       errors="replace", timeout=600)
                 log += (proc.stdout or "").splitlines()
@@ -752,6 +801,9 @@ def main():
                         help="Browser nicht automatisch öffnen")
     args = parser.parse_args()
 
+    # Spielernamen wie "Aürüm" oder "ı" brachen die Ausgabe ab, wenn die
+    # Konsole kein UTF-8 kann (09.11.2026) - dann lieber ein Fragezeichen.
+    sys.stdout.reconfigure(errors="replace")
     print("Baue das Board ...", flush=True)
     for line in rebuild():
         print(line, flush=True)

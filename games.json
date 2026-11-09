@@ -28200,5 +28200,3991 @@
         "champ": "Pantheon"
       }
     ]
+  },
+  {
+    "series": "AFC2 vs MTV Hattorf - Saison Herbst 2026 - Spieltag 3 (02.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-02",
+    "matchId": "EUW1_8033926964",
+    "blue": "AFC2",
+    "red": "MTV Hattorf",
+    "winner": "MTV Hattorf",
+    "picks": {
+      "AFC2": [
+        {
+          "role": "TOP",
+          "champ": "Ornn",
+          "player": "AFC AFC",
+          "k": 0,
+          "d": 6,
+          "a": 2,
+          "cs": 207,
+          "gold": 9226,
+          "dmg": 11245,
+          "taken": 29273,
+          "vs": 19,
+          "lvl": 15
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Jarvan IV",
+          "player": "PlayboiiHieu",
+          "k": 2,
+          "d": 7,
+          "a": 1,
+          "cs": 138,
+          "gold": 8525,
+          "dmg": 8788,
+          "taken": 17479,
+          "vs": 43,
+          "lvl": 12
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Orianna",
+          "player": "Vermilion",
+          "k": 0,
+          "d": 4,
+          "a": 1,
+          "cs": 255,
+          "gold": 9690,
+          "dmg": 14140,
+          "taken": 12075,
+          "vs": 25,
+          "lvl": 14
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Caitlyn",
+          "player": "AFC Bernard Bär",
+          "k": 2,
+          "d": 6,
+          "a": 1,
+          "cs": 242,
+          "gold": 10803,
+          "dmg": 10305,
+          "taken": 14697,
+          "vs": 9,
+          "lvl": 13
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Braum",
+          "player": "Merlin",
+          "k": 0,
+          "d": 3,
+          "a": 2,
+          "cs": 30,
+          "gold": 6305,
+          "dmg": 7317,
+          "taken": 17150,
+          "vs": 76,
+          "lvl": 11
+        }
+      ],
+      "MTV Hattorf": [
+        {
+          "role": "TOP",
+          "champ": "Shen",
+          "player": "GeneralKnabe",
+          "k": 3,
+          "d": 1,
+          "a": 13,
+          "cs": 160,
+          "gold": 9349,
+          "dmg": 12304,
+          "taken": 18200,
+          "vs": 30,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Amumu",
+          "player": "Daddy JosCo",
+          "k": 4,
+          "d": 0,
+          "a": 17,
+          "cs": 221,
+          "gold": 12812,
+          "dmg": 13365,
+          "taken": 24294,
+          "vs": 34,
+          "lvl": 16
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Mel",
+          "player": "JackSh3ppard",
+          "k": 4,
+          "d": 1,
+          "a": 5,
+          "cs": 208,
+          "gold": 11233,
+          "dmg": 12769,
+          "taken": 9014,
+          "vs": 29,
+          "lvl": 15
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Yunara",
+          "player": "Xîmon",
+          "k": 15,
+          "d": 0,
+          "a": 6,
+          "cs": 294,
+          "gold": 20151,
+          "dmg": 29412,
+          "taken": 13975,
+          "vs": 37,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Seraphine",
+          "player": "BigMeeks",
+          "k": 0,
+          "d": 2,
+          "a": 19,
+          "cs": 46,
+          "gold": 9301,
+          "dmg": 12076,
+          "taken": 13860,
+          "vs": 90,
+          "lvl": 13
+        }
+      ]
+    },
+    "bans": {
+      "AFC2": [
+        "Xayah",
+        "Mordekaiser",
+        "Tristana",
+        "Milio",
+        "Malzahar"
+      ],
+      "MTV Hattorf": [
+        "Nocturne",
+        "Aurora",
+        "Locke",
+        "Sylas",
+        "Akali"
+      ]
+    },
+    "time": "2026-11-02T19:50:02.239838+00:00",
+    "dauer": 1707,
+    "teamStats": {
+      "AFC2": {
+        "tuerme": 1,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": false
+      },
+      "MTV Hattorf": {
+        "tuerme": 11,
+        "drachen": 4,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 2,
+        "firstBlood": false,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Xîmon",
+        "champ": "Yunara"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "Daddy JosCo",
+        "champ": "Amumu"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "Xîmon",
+        "champ": "Yunara"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "BigMeeks",
+        "champ": "Seraphine"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "BigMeeks",
+        "champ": "Seraphine"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Xîmon",
+        "champ": "Yunara"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Xîmon",
+        "champ": "Yunara"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "PlayboiiHieu",
+        "champ": "Jarvan IV"
+      }
+    ]
+  },
+  {
+    "series": "AFC2 vs MTV Hattorf - Saison Herbst 2026 - Spieltag 3 (02.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-02",
+    "matchId": "EUW1_8034003447",
+    "blue": "AFC2",
+    "red": "MTV Hattorf",
+    "winner": "MTV Hattorf",
+    "picks": {
+      "AFC2": [
+        {
+          "role": "TOP",
+          "champ": "Renekton",
+          "player": "AFC AFC",
+          "k": 2,
+          "d": 2,
+          "a": 1,
+          "cs": 291,
+          "gold": 11920,
+          "dmg": 10535,
+          "taken": 29442,
+          "vs": 31,
+          "lvl": 18
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Xin Zhao",
+          "player": "PlayboiiHieu",
+          "k": 0,
+          "d": 4,
+          "a": 3,
+          "cs": 193,
+          "gold": 9950,
+          "dmg": 7002,
+          "taken": 31233,
+          "vs": 54,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Akali",
+          "player": "Vermilion",
+          "k": 4,
+          "d": 4,
+          "a": 2,
+          "cs": 291,
+          "gold": 12875,
+          "dmg": 9930,
+          "taken": 24079,
+          "vs": 26,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Corki",
+          "player": "AFC Bernard Bär",
+          "k": 1,
+          "d": 2,
+          "a": 3,
+          "cs": 288,
+          "gold": 13032,
+          "dmg": 17489,
+          "taken": 20259,
+          "vs": 11,
+          "lvl": 14
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Nami",
+          "player": "Merlin",
+          "k": 0,
+          "d": 3,
+          "a": 5,
+          "cs": 30,
+          "gold": 8015,
+          "dmg": 6732,
+          "taken": 16311,
+          "vs": 130,
+          "lvl": 12
+        }
+      ],
+      "MTV Hattorf": [
+        {
+          "role": "TOP",
+          "champ": "Malphite",
+          "player": "GeneralKnabe",
+          "k": 2,
+          "d": 1,
+          "a": 5,
+          "cs": 265,
+          "gold": 12616,
+          "dmg": 18796,
+          "taken": 15236,
+          "vs": 49,
+          "lvl": 19
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Ambessa",
+          "player": "Daddy JosCo",
+          "k": 6,
+          "d": 2,
+          "a": 2,
+          "cs": 313,
+          "gold": 17096,
+          "dmg": 13255,
+          "taken": 18644,
+          "vs": 41,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Galio",
+          "player": "JackSh3ppard",
+          "k": 1,
+          "d": 1,
+          "a": 11,
+          "cs": 205,
+          "gold": 11159,
+          "dmg": 13572,
+          "taken": 17716,
+          "vs": 44,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Lucian",
+          "player": "Xîmon",
+          "k": 5,
+          "d": 1,
+          "a": 7,
+          "cs": 355,
+          "gold": 18034,
+          "dmg": 41713,
+          "taken": 16751,
+          "vs": 40,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Milio",
+          "player": "BigMeeks",
+          "k": 1,
+          "d": 2,
+          "a": 12,
+          "cs": 34,
+          "gold": 9591,
+          "dmg": 5580,
+          "taken": 14089,
+          "vs": 83,
+          "lvl": 14
+        }
+      ]
+    },
+    "bans": {
+      "AFC2": [
+        "Xayah",
+        "Mordekaiser",
+        "Tristana",
+        "Jinx",
+        "Sivir"
+      ],
+      "MTV Hattorf": [
+        "Nocturne",
+        "Aurora",
+        "Locke",
+        "Lulu",
+        "Nautilus"
+      ]
+    },
+    "time": "2026-11-02T20:50:01.053691+00:00",
+    "dauer": 2156,
+    "teamStats": {
+      "AFC2": {
+        "tuerme": 3,
+        "drachen": 3,
+        "barone": 0,
+        "herolde": 1,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": false
+      },
+      "MTV Hattorf": {
+        "tuerme": 9,
+        "drachen": 2,
+        "barone": 1,
+        "herolde": 0,
+        "inhibitoren": 1,
+        "firstBlood": false,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "BigMeeks",
+        "champ": "Milio"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "Merlin",
+        "champ": "Nami"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Xîmon",
+        "champ": "Lucian"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Xîmon",
+        "champ": "Lucian"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Vermilion",
+        "champ": "Akali"
+      }
+    ]
+  },
+  {
+    "series": "Hub Hannover I vs Hub Hannover II - Best-of-3 (03.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-03",
+    "matchId": "EUW1_8034961992",
+    "blue": "Hub Hannover I",
+    "red": "Hub Hannover II",
+    "winner": "Hub Hannover I",
+    "picks": {
+      "Hub Hannover I": [
+        {
+          "role": "TOP",
+          "champ": "Ambessa",
+          "player": "Facking Luigi",
+          "k": 6,
+          "d": 5,
+          "a": 9,
+          "cs": 359,
+          "gold": 17674,
+          "dmg": 25043,
+          "taken": 44499,
+          "vs": 33,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Lee Sin",
+          "player": "ZEN Preacher",
+          "k": 9,
+          "d": 8,
+          "a": 8,
+          "cs": 297,
+          "gold": 17358,
+          "dmg": 30360,
+          "taken": 49405,
+          "vs": 70,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Syndra",
+          "player": "Arisé",
+          "k": 9,
+          "d": 3,
+          "a": 12,
+          "cs": 308,
+          "gold": 17391,
+          "dmg": 36678,
+          "taken": 12959,
+          "vs": 51,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Xayah",
+          "player": "TooLateForMercy",
+          "k": 6,
+          "d": 3,
+          "a": 12,
+          "cs": 369,
+          "gold": 19214,
+          "dmg": 29122,
+          "taken": 21236,
+          "vs": 37,
+          "lvl": 18
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Zyra",
+          "player": "midnight rain",
+          "k": 0,
+          "d": 5,
+          "a": 13,
+          "cs": 55,
+          "gold": 10327,
+          "dmg": 21378,
+          "taken": 18471,
+          "vs": 118,
+          "lvl": 16
+        }
+      ],
+      "Hub Hannover II": [
+        {
+          "role": "TOP",
+          "champ": "Malphite",
+          "player": "chungi",
+          "k": 4,
+          "d": 8,
+          "a": 8,
+          "cs": 322,
+          "gold": 15982,
+          "dmg": 32369,
+          "taken": 40472,
+          "vs": 35,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Wukong",
+          "player": "Eurospike",
+          "k": 6,
+          "d": 4,
+          "a": 10,
+          "cs": 273,
+          "gold": 16522,
+          "dmg": 23377,
+          "taken": 34660,
+          "vs": 56,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Orianna",
+          "player": "AOM Shadowgream",
+          "k": 4,
+          "d": 8,
+          "a": 13,
+          "cs": 291,
+          "gold": 15620,
+          "dmg": 17316,
+          "taken": 21989,
+          "vs": 74,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Lucian",
+          "player": "Salemx",
+          "k": 9,
+          "d": 5,
+          "a": 5,
+          "cs": 364,
+          "gold": 21584,
+          "dmg": 27601,
+          "taken": 27169,
+          "vs": 33,
+          "lvl": 17
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Braum",
+          "player": "KillMyADC",
+          "k": 1,
+          "d": 5,
+          "a": 9,
+          "cs": 31,
+          "gold": 9815,
+          "dmg": 3079,
+          "taken": 35324,
+          "vs": 103,
+          "lvl": 15
+        }
+      ]
+    },
+    "bans": {
+      "Hub Hannover I": [
+        "Yunara",
+        "Hwei",
+        "Sylas",
+        "Vex",
+        "Taliyah"
+      ],
+      "Hub Hannover II": [
+        "Ashe",
+        "Ahri",
+        "Skarner",
+        "Rakan",
+        "Nami"
+      ]
+    },
+    "time": "2026-11-03T19:00:00+00:00",
+    "dauer": 2476,
+    "teamStats": {
+      "Hub Hannover I": {
+        "tuerme": 8,
+        "drachen": 3,
+        "barone": 0,
+        "herolde": 1,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": true
+      },
+      "Hub Hannover II": {
+        "tuerme": 5,
+        "drachen": 3,
+        "barone": 2,
+        "herolde": 0,
+        "inhibitoren": 2,
+        "firstBlood": false,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "ZEN Preacher",
+        "champ": "Lee Sin"
+      },
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Arisé",
+        "champ": "Syndra"
+      },
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Salemx",
+        "champ": "Lucian"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "midnight rain",
+        "champ": "Zyra"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "AOM Shadowgream",
+        "champ": "Orianna"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "midnight rain",
+        "champ": "Zyra"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "TooLateForMercy",
+        "champ": "Xayah"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Arisé",
+        "champ": "Syndra"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Facking Luigi",
+        "champ": "Ambessa"
+      }
+    ]
+  },
+  {
+    "series": "Hub Hannover I vs Hub Hannover II - Best-of-3 (03.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-03",
+    "matchId": "EUW1_8035060502",
+    "blue": "Hub Hannover II",
+    "red": "Hub Hannover I",
+    "winner": "Hub Hannover I",
+    "picks": {
+      "Hub Hannover II": [
+        {
+          "role": "TOP",
+          "champ": "Olaf",
+          "player": "KEK Wowpurple",
+          "k": 0,
+          "d": 6,
+          "a": 3,
+          "cs": 178,
+          "gold": 7742,
+          "dmg": 15184,
+          "taken": 27553,
+          "vs": 22,
+          "lvl": 15
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Jarvan IV",
+          "player": "Eurospike",
+          "k": 1,
+          "d": 4,
+          "a": 8,
+          "cs": 169,
+          "gold": 9077,
+          "dmg": 7592,
+          "taken": 16077,
+          "vs": 23,
+          "lvl": 14
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Aurora",
+          "player": "AOM Shadowgream",
+          "k": 4,
+          "d": 4,
+          "a": 4,
+          "cs": 171,
+          "gold": 8353,
+          "dmg": 20332,
+          "taken": 13146,
+          "vs": 12,
+          "lvl": 14
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Kai'Sa",
+          "player": "Salemx",
+          "k": 9,
+          "d": 1,
+          "a": 2,
+          "cs": 235,
+          "gold": 13490,
+          "dmg": 17040,
+          "taken": 11553,
+          "vs": 14,
+          "lvl": 13
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Nautilus",
+          "player": "KillMyADC",
+          "k": 0,
+          "d": 2,
+          "a": 9,
+          "cs": 24,
+          "gold": 6124,
+          "dmg": 4053,
+          "taken": 12187,
+          "vs": 61,
+          "lvl": 10
+        }
+      ],
+      "Hub Hannover I": [
+        {
+          "role": "TOP",
+          "champ": "Yorick",
+          "player": "Facking Luigi",
+          "k": 2,
+          "d": 1,
+          "a": 6,
+          "cs": 239,
+          "gold": 11859,
+          "dmg": 18820,
+          "taken": 22096,
+          "vs": 25,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Zaahen",
+          "player": "ZEN Preacher",
+          "k": 10,
+          "d": 4,
+          "a": 3,
+          "cs": 183,
+          "gold": 12704,
+          "dmg": 18932,
+          "taken": 31712,
+          "vs": 31,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Lissandra",
+          "player": "Arisé",
+          "k": 3,
+          "d": 2,
+          "a": 4,
+          "cs": 195,
+          "gold": 10218,
+          "dmg": 15654,
+          "taken": 12971,
+          "vs": 19,
+          "lvl": 14
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Ezreal",
+          "player": "TooLateForMercy",
+          "k": 2,
+          "d": 2,
+          "a": 4,
+          "cs": 198,
+          "gold": 9783,
+          "dmg": 10278,
+          "taken": 10106,
+          "vs": 14,
+          "lvl": 13
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Karma",
+          "player": "midnight rain",
+          "k": 0,
+          "d": 5,
+          "a": 9,
+          "cs": 20,
+          "gold": 6497,
+          "dmg": 2128,
+          "taken": 12605,
+          "vs": 51,
+          "lvl": 12
+        }
+      ]
+    },
+    "bans": {
+      "Hub Hannover II": [
+        "Ahri",
+        "Skarner",
+        "Vi",
+        "Veigar",
+        "Locke"
+      ],
+      "Hub Hannover I": [
+        "Yunara",
+        "Hwei",
+        "Sylas",
+        "LeBlanc",
+        "Galio"
+      ]
+    },
+    "time": "2026-11-03T19:58:56.968921+00:00",
+    "dauer": 1450,
+    "teamStats": {
+      "Hub Hannover II": {
+        "tuerme": 3,
+        "drachen": 2,
+        "barone": 0,
+        "herolde": 1,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      },
+      "Hub Hannover I": {
+        "tuerme": 9,
+        "drachen": 1,
+        "barone": 1,
+        "herolde": 0,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "ZEN Preacher",
+        "champ": "Zaahen"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "KillMyADC",
+        "champ": "Nautilus"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Facking Luigi",
+        "champ": "Yorick"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "AOM Shadowgream",
+        "champ": "Aurora"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "ZEN Preacher",
+        "champ": "Zaahen"
+      }
+    ]
+  },
+  {
+    "series": "AFC1 vs Braunschweig eSports e.V. B - Saison Herbst 2026 - Spieltag 3 (03.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-03",
+    "matchId": "EUW1_8035044901",
+    "blue": "Braunschweig eSports e.V. B",
+    "red": "AFC1",
+    "winner": "AFC1",
+    "picks": {
+      "Braunschweig eSports e.V. B": [
+        {
+          "role": "TOP",
+          "champ": "Quinn",
+          "player": "Glaceon",
+          "k": 7,
+          "d": 7,
+          "a": 2,
+          "cs": 336,
+          "gold": 17189,
+          "dmg": 29799,
+          "taken": 40429,
+          "vs": 34,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Sejuani",
+          "player": "Gambler",
+          "k": 0,
+          "d": 5,
+          "a": 10,
+          "cs": 283,
+          "gold": 15472,
+          "dmg": 20853,
+          "taken": 55905,
+          "vs": 57,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Anivia",
+          "player": "BSeS Dezzad",
+          "k": 3,
+          "d": 6,
+          "a": 6,
+          "cs": 312,
+          "gold": 15000,
+          "dmg": 28324,
+          "taken": 31394,
+          "vs": 38,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Kai'Sa",
+          "player": "BSeS Angel",
+          "k": 7,
+          "d": 2,
+          "a": 4,
+          "cs": 327,
+          "gold": 18467,
+          "dmg": 31664,
+          "taken": 15177,
+          "vs": 40,
+          "lvl": 18
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Lulu",
+          "player": "SteilerHengst",
+          "k": 0,
+          "d": 2,
+          "a": 11,
+          "cs": 32,
+          "gold": 10452,
+          "dmg": 8469,
+          "taken": 13058,
+          "vs": 152,
+          "lvl": 15
+        }
+      ],
+      "AFC1": [
+        {
+          "role": "TOP",
+          "champ": "Gnar",
+          "player": "jasxnbrg",
+          "k": 2,
+          "d": 7,
+          "a": 8,
+          "cs": 236,
+          "gold": 13580,
+          "dmg": 17860,
+          "taken": 37693,
+          "vs": 22,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Trundle",
+          "player": "HartzFor",
+          "k": 2,
+          "d": 2,
+          "a": 17,
+          "cs": 249,
+          "gold": 15889,
+          "dmg": 15001,
+          "taken": 39020,
+          "vs": 70,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Ahri",
+          "player": "Køstja",
+          "k": 7,
+          "d": 3,
+          "a": 8,
+          "cs": 373,
+          "gold": 18282,
+          "dmg": 36433,
+          "taken": 23151,
+          "vs": 34,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Jinx",
+          "player": "smiling",
+          "k": 10,
+          "d": 2,
+          "a": 8,
+          "cs": 409,
+          "gold": 25138,
+          "dmg": 43386,
+          "taken": 19745,
+          "vs": 14,
+          "lvl": 18
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Thresh",
+          "player": "Aaghn",
+          "k": 1,
+          "d": 3,
+          "a": 14,
+          "cs": 40,
+          "gold": 10856,
+          "dmg": 5980,
+          "taken": 27150,
+          "vs": 118,
+          "lvl": 17
+        }
+      ]
+    },
+    "bans": {
+      "Braunschweig eSports e.V. B": [
+        "Akali",
+        "Jarvan IV",
+        "Diana",
+        "Ornn",
+        "Malphite"
+      ],
+      "AFC1": [
+        "Gwen",
+        "Fiora",
+        "Karma",
+        "Lissandra",
+        "Malzahar"
+      ]
+    },
+    "time": "2026-11-03T20:50:01.506945+00:00",
+    "dauer": 2512,
+    "teamStats": {
+      "Braunschweig eSports e.V. B": {
+        "tuerme": 9,
+        "drachen": 4,
+        "barone": 2,
+        "herolde": 1,
+        "inhibitoren": 3,
+        "firstBlood": true,
+        "firstTower": true
+      },
+      "AFC1": {
+        "tuerme": 8,
+        "drachen": 3,
+        "barone": 1,
+        "herolde": 0,
+        "inhibitoren": 1,
+        "firstBlood": false,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "smiling",
+        "champ": "Jinx"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "HartzFor",
+        "champ": "Trundle"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "SteilerHengst",
+        "champ": "Lulu"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "smiling",
+        "champ": "Jinx"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "smiling",
+        "champ": "Jinx"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Glaceon",
+        "champ": "Quinn"
+      }
+    ]
+  },
+  {
+    "series": "AFC1 vs Braunschweig eSports e.V. B - Saison Herbst 2026 - Spieltag 3 (03.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-03",
+    "matchId": "EUW1_8035139139",
+    "blue": "AFC1",
+    "red": "Braunschweig eSports e.V. B",
+    "winner": "Braunschweig eSports e.V. B",
+    "picks": {
+      "AFC1": [
+        {
+          "role": "TOP",
+          "champ": "Renekton",
+          "player": "jasxnbrg",
+          "k": 1,
+          "d": 6,
+          "a": 1,
+          "cs": 215,
+          "gold": 10298,
+          "dmg": 10280,
+          "taken": 39497,
+          "vs": 20,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Amumu",
+          "player": "HartzFor",
+          "k": 3,
+          "d": 6,
+          "a": 6,
+          "cs": 208,
+          "gold": 11839,
+          "dmg": 15586,
+          "taken": 27216,
+          "vs": 40,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Hwei",
+          "player": "Køstja",
+          "k": 4,
+          "d": 2,
+          "a": 2,
+          "cs": 306,
+          "gold": 13529,
+          "dmg": 34865,
+          "taken": 13848,
+          "vs": 33,
+          "lvl": 17
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Smolder",
+          "player": "smiling",
+          "k": 1,
+          "d": 2,
+          "a": 3,
+          "cs": 306,
+          "gold": 13223,
+          "dmg": 24979,
+          "taken": 18939,
+          "vs": 15,
+          "lvl": 15
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Swain",
+          "player": "Aaghn",
+          "k": 0,
+          "d": 4,
+          "a": 6,
+          "cs": 26,
+          "gold": 7378,
+          "dmg": 5334,
+          "taken": 22041,
+          "vs": 87,
+          "lvl": 13
+        }
+      ],
+      "Braunschweig eSports e.V. B": [
+        {
+          "role": "TOP",
+          "champ": "Yone",
+          "player": "Glaceon",
+          "k": 6,
+          "d": 2,
+          "a": 7,
+          "cs": 333,
+          "gold": 16380,
+          "dmg": 35299,
+          "taken": 24056,
+          "vs": 28,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Cho'Gath",
+          "player": "KINGREX",
+          "k": 5,
+          "d": 1,
+          "a": 5,
+          "cs": 237,
+          "gold": 13447,
+          "dmg": 14842,
+          "taken": 48750,
+          "vs": 38,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Galio",
+          "player": "BSeS Dezzad",
+          "k": 2,
+          "d": 2,
+          "a": 12,
+          "cs": 230,
+          "gold": 11805,
+          "dmg": 10252,
+          "taken": 28752,
+          "vs": 33,
+          "lvl": 17
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Xayah",
+          "player": "BSeS Angel",
+          "k": 4,
+          "d": 2,
+          "a": 9,
+          "cs": 301,
+          "gold": 15734,
+          "dmg": 21156,
+          "taken": 18623,
+          "vs": 26,
+          "lvl": 17
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Zyra",
+          "player": "SteilerHengst",
+          "k": 3,
+          "d": 2,
+          "a": 11,
+          "cs": 47,
+          "gold": 10169,
+          "dmg": 24907,
+          "taken": 14552,
+          "vs": 129,
+          "lvl": 14
+        }
+      ]
+    },
+    "bans": {
+      "AFC1": [
+        "Gwen",
+        "Nocturne",
+        "Karma",
+        "Fiora",
+        "Vayne"
+      ],
+      "Braunschweig eSports e.V. B": [
+        "Akali",
+        "Jarvan IV",
+        "Diana",
+        "Ornn",
+        "Syndra"
+      ]
+    },
+    "time": "2026-11-03T21:47:26.007822+00:00",
+    "dauer": 2026,
+    "teamStats": {
+      "AFC1": {
+        "tuerme": 3,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": false
+      },
+      "Braunschweig eSports e.V. B": {
+        "tuerme": 9,
+        "drachen": 5,
+        "barone": 1,
+        "herolde": 0,
+        "inhibitoren": 1,
+        "firstBlood": false,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "BSeS Dezzad",
+        "champ": "Galio"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "SteilerHengst",
+        "champ": "Zyra"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Glaceon",
+        "champ": "Yone"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Glaceon",
+        "champ": "Yone"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "jasxnbrg",
+        "champ": "Renekton"
+      }
+    ]
+  },
+  {
+    "series": "AFC1 vs Braunschweig eSports e.V. B - Saison Herbst 2026 - Spieltag 3 (03.11.2026)",
+    "game": 3,
+    "format": "fearless",
+    "date": "2026-11-03",
+    "matchId": "EUW1_8035234797",
+    "blue": "Braunschweig eSports e.V. B",
+    "red": "AFC1",
+    "winner": "AFC1",
+    "picks": {
+      "Braunschweig eSports e.V. B": [
+        {
+          "role": "TOP",
+          "champ": "Dr. Mundo",
+          "player": "Glaceon",
+          "k": 1,
+          "d": 3,
+          "a": 2,
+          "cs": 289,
+          "gold": 12170,
+          "dmg": 26005,
+          "taken": 59224,
+          "vs": 29,
+          "lvl": 18
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Maokai",
+          "player": "Gambler",
+          "k": 1,
+          "d": 5,
+          "a": 3,
+          "cs": 194,
+          "gold": 11302,
+          "dmg": 14509,
+          "taken": 32180,
+          "vs": 25,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Lissandra",
+          "player": "BSeS Dezzad",
+          "k": 4,
+          "d": 7,
+          "a": 2,
+          "cs": 217,
+          "gold": 10693,
+          "dmg": 10420,
+          "taken": 24653,
+          "vs": 24,
+          "lvl": 15
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Caitlyn",
+          "player": "BSeS Angel",
+          "k": 2,
+          "d": 3,
+          "a": 1,
+          "cs": 270,
+          "gold": 13165,
+          "dmg": 14815,
+          "taken": 14224,
+          "vs": 28,
+          "lvl": 15
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Tahm Kench",
+          "player": "SteilerHengst",
+          "k": 1,
+          "d": 7,
+          "a": 3,
+          "cs": 38,
+          "gold": 8344,
+          "dmg": 7768,
+          "taken": 30912,
+          "vs": 105,
+          "lvl": 11
+        }
+      ],
+      "AFC1": [
+        {
+          "role": "TOP",
+          "champ": "Camille",
+          "player": "jasxnbrg",
+          "k": 3,
+          "d": 3,
+          "a": 6,
+          "cs": 258,
+          "gold": 13148,
+          "dmg": 32675,
+          "taken": 34510,
+          "vs": 24,
+          "lvl": 19
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Shyvana",
+          "player": "HartzFor",
+          "k": 5,
+          "d": 1,
+          "a": 11,
+          "cs": 259,
+          "gold": 14089,
+          "dmg": 27609,
+          "taken": 23681,
+          "vs": 52,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Xerath",
+          "player": "Køstja",
+          "k": 9,
+          "d": 3,
+          "a": 10,
+          "cs": 272,
+          "gold": 15087,
+          "dmg": 37506,
+          "taken": 9711,
+          "vs": 24,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Jhin",
+          "player": "smiling",
+          "k": 7,
+          "d": 0,
+          "a": 9,
+          "cs": 256,
+          "gold": 14722,
+          "dmg": 34074,
+          "taken": 11311,
+          "vs": 15,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Braum",
+          "player": "Aaghn",
+          "k": 1,
+          "d": 2,
+          "a": 17,
+          "cs": 28,
+          "gold": 9135,
+          "dmg": 8270,
+          "taken": 20990,
+          "vs": 83,
+          "lvl": 14
+        }
+      ]
+    },
+    "bans": {
+      "Braunschweig eSports e.V. B": [
+        "Akali",
+        "Jarvan IV",
+        "Diana",
+        "Ornn",
+        "Malphite"
+      ],
+      "AFC1": [
+        "Vayne",
+        "Karma",
+        "Malzahar",
+        "Lux",
+        "Jayce"
+      ]
+    },
+    "time": "2026-11-03T22:49:51.952600+00:00",
+    "dauer": 1945,
+    "teamStats": {
+      "Braunschweig eSports e.V. B": {
+        "tuerme": 3,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": true
+      },
+      "AFC1": {
+        "tuerme": 9,
+        "drachen": 5,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 2,
+        "firstBlood": true,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Køstja",
+        "champ": "Xerath"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "smiling",
+        "champ": "Jhin"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Aaghn",
+        "champ": "Braum"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "SteilerHengst",
+        "champ": "Tahm Kench"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Glaceon",
+        "champ": "Dr. Mundo"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Køstja",
+        "champ": "Xerath"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "jasxnbrg",
+        "champ": "Camille"
+      }
+    ]
+  },
+  {
+    "series": "SC Victoria Braunschweig vs SV Innerstetal - Saison Herbst 2026 - Spieltag 3 (05.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-05",
+    "matchId": "EUW1_8036975466",
+    "blue": "SC Victoria Braunschweig",
+    "red": "SV Innerstetal",
+    "winner": "SV Innerstetal",
+    "picks": {
+      "SC Victoria Braunschweig": [
+        {
+          "role": "TOP",
+          "champ": "Illaoi",
+          "player": "Xen",
+          "k": 3,
+          "d": 9,
+          "a": 2,
+          "cs": 182,
+          "gold": 9108,
+          "dmg": 24967,
+          "taken": 33022,
+          "vs": 25,
+          "lvl": 16
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Jarvan IV",
+          "player": "ShendNoods",
+          "k": 1,
+          "d": 5,
+          "a": 3,
+          "cs": 177,
+          "gold": 9597,
+          "dmg": 5193,
+          "taken": 19862,
+          "vs": 26,
+          "lvl": 13
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Syndra",
+          "player": "LegendOctavian",
+          "k": 2,
+          "d": 4,
+          "a": 0,
+          "cs": 182,
+          "gold": 9636,
+          "dmg": 8322,
+          "taken": 14696,
+          "vs": 20,
+          "lvl": 14
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Xayah",
+          "player": "Salzu",
+          "k": 1,
+          "d": 2,
+          "a": 1,
+          "cs": 293,
+          "gold": 12871,
+          "dmg": 15984,
+          "taken": 10093,
+          "vs": 21,
+          "lvl": 14
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Poppy",
+          "player": "grolofight",
+          "k": 0,
+          "d": 4,
+          "a": 3,
+          "cs": 21,
+          "gold": 6202,
+          "dmg": 7006,
+          "taken": 14165,
+          "vs": 68,
+          "lvl": 13
+        }
+      ],
+      "SV Innerstetal": [
+        {
+          "role": "TOP",
+          "champ": "Mordekaiser",
+          "player": "Tamashi",
+          "k": 8,
+          "d": 3,
+          "a": 4,
+          "cs": 252,
+          "gold": 14840,
+          "dmg": 25558,
+          "taken": 24660,
+          "vs": 15,
+          "lvl": 19
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Sejuani",
+          "player": "Thueringerkloss",
+          "k": 4,
+          "d": 0,
+          "a": 12,
+          "cs": 207,
+          "gold": 11951,
+          "dmg": 10159,
+          "taken": 21705,
+          "vs": 16,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Galio",
+          "player": "Verveigar",
+          "k": 2,
+          "d": 2,
+          "a": 8,
+          "cs": 192,
+          "gold": 11161,
+          "dmg": 13507,
+          "taken": 19511,
+          "vs": 29,
+          "lvl": 15
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Corki",
+          "player": "Rät",
+          "k": 5,
+          "d": 1,
+          "a": 6,
+          "cs": 223,
+          "gold": 12488,
+          "dmg": 16394,
+          "taken": 10096,
+          "vs": 19,
+          "lvl": 14
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Camille",
+          "player": "zPiro",
+          "k": 5,
+          "d": 1,
+          "a": 9,
+          "cs": 38,
+          "gold": 9668,
+          "dmg": 11160,
+          "taken": 15534,
+          "vs": 77,
+          "lvl": 12
+        }
+      ]
+    },
+    "bans": {
+      "SC Victoria Braunschweig": [
+        "Veigar",
+        "Ornn",
+        "Braum",
+        "Blitzcrank",
+        "Nami"
+      ],
+      "SV Innerstetal": [
+        "Smolder",
+        "Hwei",
+        "Thresh",
+        "Rakan",
+        "Nautilus"
+      ]
+    },
+    "time": "2026-11-05T19:47:53.796592+00:00",
+    "dauer": 1742,
+    "teamStats": {
+      "SC Victoria Braunschweig": {
+        "tuerme": 2,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": false
+      },
+      "SV Innerstetal": {
+        "tuerme": 10,
+        "drachen": 4,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 2,
+        "firstBlood": false,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Tamashi",
+        "champ": "Mordekaiser"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "Thueringerkloss",
+        "champ": "Sejuani"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Thueringerkloss",
+        "champ": "Sejuani"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "zPiro",
+        "champ": "Camille"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Salzu",
+        "champ": "Xayah"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Tamashi",
+        "champ": "Mordekaiser"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Xen",
+        "champ": "Illaoi"
+      }
+    ]
+  },
+  {
+    "series": "SC Victoria Braunschweig vs SV Innerstetal - Saison Herbst 2026 - Spieltag 3 (05.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-05",
+    "matchId": "EUW1_8037031824",
+    "blue": "SV Innerstetal",
+    "red": "SC Victoria Braunschweig",
+    "winner": "SC Victoria Braunschweig",
+    "picks": {
+      "SV Innerstetal": [
+        {
+          "role": "TOP",
+          "champ": "Gwen",
+          "player": "Tamashi",
+          "k": 6,
+          "d": 9,
+          "a": 0,
+          "cs": 160,
+          "gold": 10313,
+          "dmg": 20182,
+          "taken": 30402,
+          "vs": 9,
+          "lvl": 15
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Vi",
+          "player": "Thueringerkloss",
+          "k": 2,
+          "d": 6,
+          "a": 4,
+          "cs": 163,
+          "gold": 9330,
+          "dmg": 11047,
+          "taken": 23305,
+          "vs": 13,
+          "lvl": 13
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Malzahar",
+          "player": "Verveigar",
+          "k": 3,
+          "d": 8,
+          "a": 3,
+          "cs": 219,
+          "gold": 9756,
+          "dmg": 24115,
+          "taken": 20811,
+          "vs": 15,
+          "lvl": 14
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Ezreal",
+          "player": "Rät",
+          "k": 0,
+          "d": 5,
+          "a": 0,
+          "cs": 243,
+          "gold": 9288,
+          "dmg": 13159,
+          "taken": 18358,
+          "vs": 19,
+          "lvl": 13
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Alistar",
+          "player": "zPiro",
+          "k": 0,
+          "d": 8,
+          "a": 5,
+          "cs": 32,
+          "gold": 6259,
+          "dmg": 5018,
+          "taken": 26543,
+          "vs": 83,
+          "lvl": 11
+        }
+      ],
+      "SC Victoria Braunschweig": [
+        {
+          "role": "TOP",
+          "champ": "Sylas",
+          "player": "Xen",
+          "k": 10,
+          "d": 4,
+          "a": 10,
+          "cs": 157,
+          "gold": 12501,
+          "dmg": 31778,
+          "taken": 37119,
+          "vs": 35,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Wukong",
+          "player": "ShendNoods",
+          "k": 5,
+          "d": 1,
+          "a": 12,
+          "cs": 177,
+          "gold": 11918,
+          "dmg": 11875,
+          "taken": 25720,
+          "vs": 19,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Viktor",
+          "player": "LegendOctavian",
+          "k": 2,
+          "d": 2,
+          "a": 9,
+          "cs": 192,
+          "gold": 10635,
+          "dmg": 13123,
+          "taken": 9322,
+          "vs": 21,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Zeri",
+          "player": "Salzu",
+          "k": 19,
+          "d": 1,
+          "a": 5,
+          "cs": 297,
+          "gold": 19490,
+          "dmg": 35376,
+          "taken": 19082,
+          "vs": 24,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Leona",
+          "player": "grolofight",
+          "k": 0,
+          "d": 3,
+          "a": 20,
+          "cs": 7,
+          "gold": 7633,
+          "dmg": 8235,
+          "taken": 18518,
+          "vs": 60,
+          "lvl": 13
+        }
+      ]
+    },
+    "bans": {
+      "SV Innerstetal": [
+        "Smolder",
+        "Hwei",
+        "Braum",
+        "Lulu",
+        "Yuumi"
+      ],
+      "SC Victoria Braunschweig": [
+        "Veigar",
+        "Ornn",
+        "Thresh",
+        "Karma",
+        "Blitzcrank"
+      ]
+    },
+    "time": "2026-11-05T20:30:06.158022+00:00",
+    "dauer": 1675,
+    "teamStats": {
+      "SV Innerstetal": {
+        "tuerme": 0,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      },
+      "SC Victoria Braunschweig": {
+        "tuerme": 10,
+        "drachen": 3,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 2,
+        "firstBlood": true,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Salzu",
+        "champ": "Zeri"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "grolofight",
+        "champ": "Leona"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "zPiro",
+        "champ": "Alistar"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Salzu",
+        "champ": "Zeri"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Salzu",
+        "champ": "Zeri"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Xen",
+        "champ": "Sylas"
+      }
+    ]
+  },
+  {
+    "series": "SC Victoria Braunschweig vs SV Innerstetal - Saison Herbst 2026 - Spieltag 3 (05.11.2026)",
+    "game": 3,
+    "format": "fearless",
+    "date": "2026-11-05",
+    "matchId": "EUW1_8037098669",
+    "blue": "SC Victoria Braunschweig",
+    "red": "SV Innerstetal",
+    "winner": "SV Innerstetal",
+    "picks": {
+      "SC Victoria Braunschweig": [
+        {
+          "role": "TOP",
+          "champ": "Sett",
+          "player": "Xen",
+          "k": 3,
+          "d": 7,
+          "a": 0,
+          "cs": 197,
+          "gold": 9642,
+          "dmg": 18999,
+          "taken": 36216,
+          "vs": 39,
+          "lvl": 15
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Rammus",
+          "player": "ShendNoods",
+          "k": 2,
+          "d": 4,
+          "a": 4,
+          "cs": 169,
+          "gold": 9460,
+          "dmg": 7272,
+          "taken": 21013,
+          "vs": 20,
+          "lvl": 14
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Brand",
+          "player": "LegendOctavian",
+          "k": 1,
+          "d": 7,
+          "a": 2,
+          "cs": 199,
+          "gold": 8798,
+          "dmg": 18062,
+          "taken": 19319,
+          "vs": 23,
+          "lvl": 14
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Kalista",
+          "player": "Salzu",
+          "k": 4,
+          "d": 7,
+          "a": 2,
+          "cs": 311,
+          "gold": 13038,
+          "dmg": 23150,
+          "taken": 21168,
+          "vs": 24,
+          "lvl": 14
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Braum",
+          "player": "grolofight",
+          "k": 0,
+          "d": 3,
+          "a": 6,
+          "cs": 20,
+          "gold": 7011,
+          "dmg": 3975,
+          "taken": 22260,
+          "vs": 85,
+          "lvl": 13
+        }
+      ],
+      "SV Innerstetal": [
+        {
+          "role": "TOP",
+          "champ": "Olaf",
+          "player": "Tamashi",
+          "k": 7,
+          "d": 2,
+          "a": 7,
+          "cs": 238,
+          "gold": 14023,
+          "dmg": 23196,
+          "taken": 26268,
+          "vs": 25,
+          "lvl": 19
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Shyvana",
+          "player": "Thueringerkloss",
+          "k": 7,
+          "d": 1,
+          "a": 11,
+          "cs": 229,
+          "gold": 14442,
+          "dmg": 23038,
+          "taken": 22255,
+          "vs": 29,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Lux",
+          "player": "Verveigar",
+          "k": 4,
+          "d": 1,
+          "a": 17,
+          "cs": 213,
+          "gold": 11603,
+          "dmg": 26347,
+          "taken": 12484,
+          "vs": 37,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Tristana",
+          "player": "Rät",
+          "k": 8,
+          "d": 2,
+          "a": 7,
+          "cs": 260,
+          "gold": 15145,
+          "dmg": 22096,
+          "taken": 17487,
+          "vs": 37,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Rakan",
+          "player": "zPiro",
+          "k": 2,
+          "d": 4,
+          "a": 18,
+          "cs": 37,
+          "gold": 8782,
+          "dmg": 6201,
+          "taken": 17929,
+          "vs": 91,
+          "lvl": 13
+        }
+      ]
+    },
+    "bans": {
+      "SC Victoria Braunschweig": [
+        "Veigar",
+        "Thresh",
+        "Ornn",
+        "Lulu",
+        "Annie"
+      ],
+      "SV Innerstetal": [
+        "Smolder",
+        "Hwei",
+        "Yunara",
+        "Kled",
+        "Lucian"
+      ]
+    },
+    "time": "2026-11-05T21:20:02.784787+00:00",
+    "dauer": 1844,
+    "teamStats": {
+      "SC Victoria Braunschweig": {
+        "tuerme": 2,
+        "drachen": 1,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      },
+      "SV Innerstetal": {
+        "tuerme": 9,
+        "drachen": 3,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 2,
+        "firstBlood": true,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Rät",
+        "champ": "Tristana"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "zPiro",
+        "champ": "Rakan"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "zPiro",
+        "champ": "Rakan"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Salzu",
+        "champ": "Kalista"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Verveigar",
+        "champ": "Lux"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Thueringerkloss",
+        "champ": "Shyvana"
+      }
+    ]
+  },
+  {
+    "series": "AFC Jr. vs LoR Open Baden-Württemberg 1 - Freundschaftsspiel (08.11.2026)",
+    "game": 1,
+    "format": "normal",
+    "date": "2026-11-08",
+    "matchId": "EUW1_8039814277",
+    "blue": "LoR Open Baden-Württemberg 1",
+    "red": "AFC Jr.",
+    "winner": "LoR Open Baden-Württemberg 1",
+    "picks": {
+      "LoR Open Baden-Württemberg 1": [
+        {
+          "role": "TOP",
+          "champ": "Ornn",
+          "player": "Cryptic",
+          "k": 1,
+          "d": 3,
+          "a": 6,
+          "cs": 266,
+          "gold": 11933,
+          "dmg": 22200,
+          "taken": 25264,
+          "vs": 41,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Wukong",
+          "player": "xN1NJ4",
+          "k": 7,
+          "d": 4,
+          "a": 12,
+          "cs": 250,
+          "gold": 15882,
+          "dmg": 23587,
+          "taken": 35117,
+          "vs": 34,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Yasuo",
+          "player": "Chosen yone",
+          "k": 3,
+          "d": 5,
+          "a": 9,
+          "cs": 260,
+          "gold": 13393,
+          "dmg": 13089,
+          "taken": 23707,
+          "vs": 28,
+          "lvl": 17
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Caitlyn",
+          "player": "Blind Racoon",
+          "k": 12,
+          "d": 4,
+          "a": 8,
+          "cs": 332,
+          "gold": 18480,
+          "dmg": 31338,
+          "taken": 13756,
+          "vs": 27,
+          "lvl": 17
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Thresh",
+          "player": "Sumapal",
+          "k": 4,
+          "d": 3,
+          "a": 21,
+          "cs": 48,
+          "gold": 11377,
+          "dmg": 15660,
+          "taken": 23981,
+          "vs": 149,
+          "lvl": 16
+        }
+      ],
+      "AFC Jr.": [
+        {
+          "role": "TOP",
+          "champ": "Camille",
+          "player": "SyrexTheNoob",
+          "k": 5,
+          "d": 3,
+          "a": 1,
+          "cs": 208,
+          "gold": 12548,
+          "dmg": 17891,
+          "taken": 35258,
+          "vs": 31,
+          "lvl": 19
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Amumu",
+          "player": "AFC Xander",
+          "k": 2,
+          "d": 6,
+          "a": 11,
+          "cs": 233,
+          "gold": 13260,
+          "dmg": 17293,
+          "taken": 32259,
+          "vs": 53,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Hwei",
+          "player": "rageQ",
+          "k": 8,
+          "d": 3,
+          "a": 4,
+          "cs": 306,
+          "gold": 15285,
+          "dmg": 35486,
+          "taken": 17447,
+          "vs": 38,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Ashe",
+          "player": "Zeryn",
+          "k": 4,
+          "d": 6,
+          "a": 5,
+          "cs": 289,
+          "gold": 15587,
+          "dmg": 21735,
+          "taken": 18386,
+          "vs": 35,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Blitzcrank",
+          "player": "AFC Flockenbucci",
+          "k": 0,
+          "d": 9,
+          "a": 9,
+          "cs": 42,
+          "gold": 8991,
+          "dmg": 7351,
+          "taken": 31616,
+          "vs": 102,
+          "lvl": 14
+        }
+      ]
+    },
+    "bans": {
+      "LoR Open Baden-Württemberg 1": [
+        "Jinx",
+        "Tryndamere",
+        "Rammus",
+        "Seraphine",
+        "Braum"
+      ],
+      "AFC Jr.": [
+        "Yone",
+        "Jarvan IV",
+        "Yunara",
+        "Lee Sin",
+        "Akali"
+      ]
+    },
+    "time": "2026-11-08T13:30:00+00:00",
+    "dauer": 2225,
+    "teamStats": {
+      "LoR Open Baden-Württemberg 1": {
+        "tuerme": 6,
+        "drachen": 4,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 1,
+        "firstBlood": false,
+        "firstTower": false
+      },
+      "AFC Jr.": {
+        "tuerme": 5,
+        "drachen": 1,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Blind Racoon",
+        "champ": "Caitlyn"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Sumapal",
+        "champ": "Thresh"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "Sumapal",
+        "champ": "Thresh"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Blind Racoon",
+        "champ": "Caitlyn"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "rageQ",
+        "champ": "Hwei"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Zeryn",
+        "champ": "Ashe"
+      }
+    ]
+  },
+  {
+    "series": "AFC Jr. vs LoR Open Baden-Württemberg 1 - Freundschaftsspiel (08.11.2026)",
+    "game": 2,
+    "format": "normal",
+    "date": "2026-11-08",
+    "matchId": "EUW1_8039891802",
+    "blue": "AFC Jr.",
+    "red": "LoR Open Baden-Württemberg 1",
+    "winner": "AFC Jr.",
+    "picks": {
+      "AFC Jr.": [
+        {
+          "role": "TOP",
+          "champ": "Cho'Gath",
+          "player": "SyrexTheNoob",
+          "k": 3,
+          "d": 0,
+          "a": 4,
+          "cs": 196,
+          "gold": 9813,
+          "dmg": 12620,
+          "taken": 19442,
+          "vs": 25,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Rammus",
+          "player": "AFC Xander",
+          "k": 5,
+          "d": 2,
+          "a": 16,
+          "cs": 191,
+          "gold": 12440,
+          "dmg": 14414,
+          "taken": 18382,
+          "vs": 36,
+          "lvl": 16
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Yasuo",
+          "player": "rageQ",
+          "k": 9,
+          "d": 2,
+          "a": 9,
+          "cs": 222,
+          "gold": 13460,
+          "dmg": 25580,
+          "taken": 17941,
+          "vs": 26,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Kai'Sa",
+          "player": "Zeryn",
+          "k": 8,
+          "d": 1,
+          "a": 9,
+          "cs": 219,
+          "gold": 13271,
+          "dmg": 18392,
+          "taken": 7906,
+          "vs": 22,
+          "lvl": 14
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Renata Glasc",
+          "player": "AFC Flockenbucci",
+          "k": 2,
+          "d": 1,
+          "a": 17,
+          "cs": 36,
+          "gold": 8511,
+          "dmg": 7086,
+          "taken": 9652,
+          "vs": 67,
+          "lvl": 13
+        }
+      ],
+      "LoR Open Baden-Württemberg 1": [
+        {
+          "role": "TOP",
+          "champ": "Ambessa",
+          "player": "Cryptic",
+          "k": 0,
+          "d": 5,
+          "a": 0,
+          "cs": 200,
+          "gold": 8397,
+          "dmg": 10871,
+          "taken": 23409,
+          "vs": 29,
+          "lvl": 15
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Vi",
+          "player": "SiC Tuersteher",
+          "k": 1,
+          "d": 10,
+          "a": 1,
+          "cs": 160,
+          "gold": 9047,
+          "dmg": 5884,
+          "taken": 28063,
+          "vs": 28,
+          "lvl": 13
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Ahri",
+          "player": "Chosen yone",
+          "k": 1,
+          "d": 5,
+          "a": 3,
+          "cs": 183,
+          "gold": 9064,
+          "dmg": 17449,
+          "taken": 17303,
+          "vs": 24,
+          "lvl": 14
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Jhin",
+          "player": "Blind Racoon",
+          "k": 2,
+          "d": 4,
+          "a": 3,
+          "cs": 201,
+          "gold": 10565,
+          "dmg": 9223,
+          "taken": 14862,
+          "vs": 14,
+          "lvl": 13
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Nautilus",
+          "player": "Sumapal",
+          "k": 2,
+          "d": 3,
+          "a": 3,
+          "cs": 42,
+          "gold": 7882,
+          "dmg": 8440,
+          "taken": 13563,
+          "vs": 110,
+          "lvl": 12
+        }
+      ]
+    },
+    "bans": {
+      "AFC Jr.": [
+        "Yunara",
+        "Jarvan IV",
+        "Thresh",
+        "Akali",
+        "Fizz"
+      ],
+      "LoR Open Baden-Württemberg 1": [
+        "Hwei",
+        "Yone",
+        "Leona",
+        "Smolder",
+        "Aurora"
+      ]
+    },
+    "time": "2026-11-08T14:35:00+00:00",
+    "dauer": 1675,
+    "teamStats": {
+      "AFC Jr.": {
+        "tuerme": 8,
+        "drachen": 4,
+        "barone": 1,
+        "herolde": 0,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": true
+      },
+      "LoR Open Baden-Württemberg 1": {
+        "tuerme": 1,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 1,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "rageQ",
+        "champ": "Yasuo"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "SyrexTheNoob",
+        "champ": "Cho'Gath"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "AFC Flockenbucci",
+        "champ": "Renata Glasc"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "Sumapal",
+        "champ": "Nautilus"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "rageQ",
+        "champ": "Yasuo"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "rageQ",
+        "champ": "Yasuo"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "rageQ",
+        "champ": "Yasuo"
+      }
+    ]
+  },
+  {
+    "series": "MTV Lichtenberg vs SC Victoria Braunschweig - Saison Herbst 2026 - Spieltag 4 (08.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-08",
+    "matchId": "EUW1_8040172101",
+    "blue": "MTV Lichtenberg",
+    "red": "SC Victoria Braunschweig",
+    "winner": "SC Victoria Braunschweig",
+    "picks": {
+      "MTV Lichtenberg": [
+        {
+          "role": "TOP",
+          "champ": "Dr. Mundo",
+          "player": "DerNahlecker",
+          "k": 0,
+          "d": 3,
+          "a": 1,
+          "cs": 224,
+          "gold": 8832,
+          "dmg": 17846,
+          "taken": 43560,
+          "vs": 22,
+          "lvl": 16
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Sylas",
+          "player": "UIMAnsumke",
+          "k": 1,
+          "d": 6,
+          "a": 0,
+          "cs": 150,
+          "gold": 7921,
+          "dmg": 3604,
+          "taken": 28853,
+          "vs": 23,
+          "lvl": 13
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Aurora",
+          "player": "Zoom",
+          "k": 1,
+          "d": 8,
+          "a": 0,
+          "cs": 187,
+          "gold": 8282,
+          "dmg": 9809,
+          "taken": 21894,
+          "vs": 13,
+          "lvl": 14
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Sivir",
+          "player": "xSPEXx",
+          "k": 2,
+          "d": 8,
+          "a": 3,
+          "cs": 241,
+          "gold": 11971,
+          "dmg": 16654,
+          "taken": 18586,
+          "vs": 12,
+          "lvl": 14
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Leona",
+          "player": "Lightníngs",
+          "k": 2,
+          "d": 5,
+          "a": 3,
+          "cs": 35,
+          "gold": 6897,
+          "dmg": 4821,
+          "taken": 18738,
+          "vs": 71,
+          "lvl": 12
+        }
+      ],
+      "SC Victoria Braunschweig": [
+        {
+          "role": "TOP",
+          "champ": "K'Sante",
+          "player": "Xen",
+          "k": 0,
+          "d": 1,
+          "a": 9,
+          "cs": 212,
+          "gold": 9437,
+          "dmg": 18574,
+          "taken": 19196,
+          "vs": 27,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Sejuani",
+          "player": "ShendNoods",
+          "k": 3,
+          "d": 1,
+          "a": 12,
+          "cs": 189,
+          "gold": 11474,
+          "dmg": 14063,
+          "taken": 28428,
+          "vs": 20,
+          "lvl": 16
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Hwei",
+          "player": "LegendOctavian",
+          "k": 5,
+          "d": 0,
+          "a": 12,
+          "cs": 233,
+          "gold": 12156,
+          "dmg": 28823,
+          "taken": 10040,
+          "vs": 20,
+          "lvl": 17
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Kai'Sa",
+          "player": "Salzu",
+          "k": 20,
+          "d": 2,
+          "a": 2,
+          "cs": 265,
+          "gold": 20756,
+          "dmg": 43397,
+          "taken": 13551,
+          "vs": 26,
+          "lvl": 15
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Nautilus",
+          "player": "Kneu",
+          "k": 2,
+          "d": 2,
+          "a": 20,
+          "cs": 24,
+          "gold": 8387,
+          "dmg": 5320,
+          "taken": 11033,
+          "vs": 74,
+          "lvl": 13
+        }
+      ]
+    },
+    "bans": {
+      "MTV Lichtenberg": [
+        "Malzahar",
+        "Yunara",
+        "Lulu",
+        "Nocturne",
+        "Sett"
+      ],
+      "SC Victoria Braunschweig": [
+        "Kayn",
+        "Viktor",
+        "Shyvana",
+        "Tristana",
+        "Caitlyn"
+      ]
+    },
+    "time": "2026-11-08T18:44:45.463945+00:00",
+    "dauer": 1645,
+    "teamStats": {
+      "MTV Lichtenberg": {
+        "tuerme": 1,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": false
+      },
+      "SC Victoria Braunschweig": {
+        "tuerme": 11,
+        "drachen": 4,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 3,
+        "firstBlood": false,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Salzu",
+        "champ": "Kai'Sa"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "LegendOctavian",
+        "champ": "Hwei"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Kneu",
+        "champ": "Nautilus"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "Kneu",
+        "champ": "Nautilus"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Salzu",
+        "champ": "Kai'Sa"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Salzu",
+        "champ": "Kai'Sa"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Lightníngs",
+        "champ": "Leona"
+      }
+    ]
+  },
+  {
+    "series": "MTV Lichtenberg vs SC Victoria Braunschweig - Saison Herbst 2026 - Spieltag 4 (08.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-08",
+    "matchId": "EUW1_8040244505",
+    "blue": "SC Victoria Braunschweig",
+    "red": "MTV Lichtenberg",
+    "winner": "SC Victoria Braunschweig",
+    "picks": {
+      "SC Victoria Braunschweig": [
+        {
+          "role": "TOP",
+          "champ": "Renekton",
+          "player": "Xen",
+          "k": 10,
+          "d": 3,
+          "a": 5,
+          "cs": 231,
+          "gold": 14519,
+          "dmg": 30630,
+          "taken": 38369,
+          "vs": 52,
+          "lvl": 19
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Shyvana",
+          "player": "ShendNoods",
+          "k": 7,
+          "d": 2,
+          "a": 9,
+          "cs": 224,
+          "gold": 13737,
+          "dmg": 11871,
+          "taken": 21942,
+          "vs": 23,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Galio",
+          "player": "LegendOctavian",
+          "k": 2,
+          "d": 3,
+          "a": 10,
+          "cs": 182,
+          "gold": 10069,
+          "dmg": 9364,
+          "taken": 25822,
+          "vs": 23,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Aphelios",
+          "player": "Salzu",
+          "k": 6,
+          "d": 2,
+          "a": 11,
+          "cs": 337,
+          "gold": 18236,
+          "dmg": 40023,
+          "taken": 14131,
+          "vs": 30,
+          "lvl": 17
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Rell",
+          "player": "Kneu",
+          "k": 0,
+          "d": 4,
+          "a": 20,
+          "cs": 22,
+          "gold": 9141,
+          "dmg": 5214,
+          "taken": 19088,
+          "vs": 86,
+          "lvl": 14
+        }
+      ],
+      "MTV Lichtenberg": [
+        {
+          "role": "TOP",
+          "champ": "Aatrox",
+          "player": "DerNahlecker",
+          "k": 3,
+          "d": 4,
+          "a": 5,
+          "cs": 217,
+          "gold": 11029,
+          "dmg": 31989,
+          "taken": 38664,
+          "vs": 27,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "FiddleSticks",
+          "player": "UIMAnsumke",
+          "k": 3,
+          "d": 6,
+          "a": 8,
+          "cs": 187,
+          "gold": 10554,
+          "dmg": 14777,
+          "taken": 26740,
+          "vs": 71,
+          "lvl": 14
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Syndra",
+          "player": "Dazorax",
+          "k": 6,
+          "d": 3,
+          "a": 3,
+          "cs": 289,
+          "gold": 13291,
+          "dmg": 19786,
+          "taken": 11672,
+          "vs": 33,
+          "lvl": 17
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Xayah",
+          "player": "Lightníngs",
+          "k": 2,
+          "d": 5,
+          "a": 5,
+          "cs": 245,
+          "gold": 11194,
+          "dmg": 14786,
+          "taken": 20593,
+          "vs": 18,
+          "lvl": 14
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Rakan",
+          "player": "I am Mayham",
+          "k": 0,
+          "d": 7,
+          "a": 9,
+          "cs": 35,
+          "gold": 7193,
+          "dmg": 2435,
+          "taken": 21516,
+          "vs": 90,
+          "lvl": 13
+        }
+      ]
+    },
+    "bans": {
+      "SC Victoria Braunschweig": [
+        "Yone",
+        "Ahri",
+        "Kayn",
+        "Jarvan IV",
+        "Nocturne"
+      ],
+      "MTV Lichtenberg": [
+        "Jinx",
+        "Lulu",
+        "Amumu",
+        "Viktor",
+        "Ornn"
+      ]
+    },
+    "time": "2026-11-08T19:30:06.399160+00:00",
+    "dauer": 1884,
+    "teamStats": {
+      "SC Victoria Braunschweig": {
+        "tuerme": 8,
+        "drachen": 3,
+        "barone": 2,
+        "herolde": 0,
+        "inhibitoren": 2,
+        "firstBlood": false,
+        "firstTower": false
+      },
+      "MTV Lichtenberg": {
+        "tuerme": 2,
+        "drachen": 2,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Xen",
+        "champ": "Renekton"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Kneu",
+        "champ": "Rell"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "I am Mayham",
+        "champ": "Rakan"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Salzu",
+        "champ": "Aphelios"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Salzu",
+        "champ": "Aphelios"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "UIMAnsumke",
+        "champ": "FiddleSticks"
+      }
+    ]
+  },
+  {
+    "series": "Braunschweig eSports e.V. B vs SSV Remlingen 2 - Saison Herbst 2026 - Spieltag 4 (08.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-08",
+    "matchId": "EUW1_8040288621",
+    "blue": "Braunschweig eSports e.V. B",
+    "red": "SSV Remlingen 2",
+    "winner": "SSV Remlingen 2",
+    "picks": {
+      "Braunschweig eSports e.V. B": [
+        {
+          "role": "TOP",
+          "champ": "Kennen",
+          "player": "Glaceon",
+          "k": 4,
+          "d": 4,
+          "a": 7,
+          "cs": 242,
+          "gold": 10698,
+          "dmg": 26889,
+          "taken": 28663,
+          "vs": 28,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Volibear",
+          "player": "KINGREX",
+          "k": 2,
+          "d": 7,
+          "a": 5,
+          "cs": 135,
+          "gold": 9486,
+          "dmg": 7194,
+          "taken": 29118,
+          "vs": 27,
+          "lvl": 13
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Anivia",
+          "player": "BSeS Dezzad",
+          "k": 1,
+          "d": 5,
+          "a": 6,
+          "cs": 229,
+          "gold": 9633,
+          "dmg": 12708,
+          "taken": 31745,
+          "vs": 10,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Aphelios",
+          "player": "BSeS Angel",
+          "k": 6,
+          "d": 5,
+          "a": 3,
+          "cs": 200,
+          "gold": 13847,
+          "dmg": 20304,
+          "taken": 15057,
+          "vs": 19,
+          "lvl": 13
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Alistar",
+          "player": "SteilerHengst",
+          "k": 1,
+          "d": 4,
+          "a": 7,
+          "cs": 34,
+          "gold": 6737,
+          "dmg": 5888,
+          "taken": 24671,
+          "vs": 72,
+          "lvl": 11
+        }
+      ],
+      "SSV Remlingen 2": [
+        {
+          "role": "TOP",
+          "champ": "Dr. Mundo",
+          "player": "KOOOOAHLLLL",
+          "k": 2,
+          "d": 4,
+          "a": 6,
+          "cs": 185,
+          "gold": 10505,
+          "dmg": 19579,
+          "taken": 32153,
+          "vs": 30,
+          "lvl": 16
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Jax",
+          "player": "Meister FiTTi",
+          "k": 4,
+          "d": 3,
+          "a": 10,
+          "cs": 193,
+          "gold": 11636,
+          "dmg": 19152,
+          "taken": 28721,
+          "vs": 35,
+          "lvl": 16
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Ziggs",
+          "player": "Discalon",
+          "k": 7,
+          "d": 2,
+          "a": 13,
+          "cs": 226,
+          "gold": 11999,
+          "dmg": 42080,
+          "taken": 13458,
+          "vs": 29,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Kai'Sa",
+          "player": "ChaosIVIaster",
+          "k": 11,
+          "d": 2,
+          "a": 6,
+          "cs": 224,
+          "gold": 15906,
+          "dmg": 26654,
+          "taken": 13387,
+          "vs": 18,
+          "lvl": 15
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Rell",
+          "player": "Edelknecht",
+          "k": 1,
+          "d": 3,
+          "a": 19,
+          "cs": 27,
+          "gold": 8267,
+          "dmg": 6714,
+          "taken": 18024,
+          "vs": 74,
+          "lvl": 13
+        }
+      ]
+    },
+    "bans": {
+      "Braunschweig eSports e.V. B": [
+        "Rakan",
+        "Xayah",
+        "Ornn",
+        "Renekton",
+        "Syndra"
+      ],
+      "SSV Remlingen 2": [
+        "Caitlyn",
+        "Quinn",
+        "Nocturne",
+        "Galio",
+        "Gwen"
+      ]
+    },
+    "time": "2026-11-08T19:54:58.504240+00:00",
+    "dauer": 1663,
+    "teamStats": {
+      "Braunschweig eSports e.V. B": {
+        "tuerme": 1,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": false
+      },
+      "SSV Remlingen 2": {
+        "tuerme": 9,
+        "drachen": 4,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 1,
+        "firstBlood": false,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "ChaosIVIaster",
+        "champ": "Kai'Sa"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Edelknecht",
+        "champ": "Rell"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "Edelknecht",
+        "champ": "Rell"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Glaceon",
+        "champ": "Kennen"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Discalon",
+        "champ": "Ziggs"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Glaceon",
+        "champ": "Kennen"
+      }
+    ]
+  },
+  {
+    "series": "Braunschweig eSports e.V. B vs SSV Remlingen 2 - Saison Herbst 2026 - Spieltag 4 (08.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-08",
+    "matchId": "EUW1_8040336323",
+    "blue": "SSV Remlingen 2",
+    "red": "Braunschweig eSports e.V. B",
+    "winner": "Braunschweig eSports e.V. B",
+    "picks": {
+      "SSV Remlingen 2": [
+        {
+          "role": "TOP",
+          "champ": "Malphite",
+          "player": "KOOOOAHLLLL",
+          "k": 0,
+          "d": 4,
+          "a": 8,
+          "cs": 204,
+          "gold": 10361,
+          "dmg": 19864,
+          "taken": 32634,
+          "vs": 31,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Zac",
+          "player": "Meister FiTTi",
+          "k": 1,
+          "d": 5,
+          "a": 12,
+          "cs": 204,
+          "gold": 11962,
+          "dmg": 14691,
+          "taken": 46794,
+          "vs": 22,
+          "lvl": 16
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Syndra",
+          "player": "Discalon",
+          "k": 5,
+          "d": 3,
+          "a": 5,
+          "cs": 264,
+          "gold": 13249,
+          "dmg": 21780,
+          "taken": 14393,
+          "vs": 38,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Jinx",
+          "player": "ChaosIVIaster",
+          "k": 11,
+          "d": 4,
+          "a": 3,
+          "cs": 372,
+          "gold": 21003,
+          "dmg": 43595,
+          "taken": 23134,
+          "vs": 26,
+          "lvl": 18
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Leona",
+          "player": "Edelknecht",
+          "k": 0,
+          "d": 6,
+          "a": 11,
+          "cs": 34,
+          "gold": 8233,
+          "dmg": 6061,
+          "taken": 21419,
+          "vs": 104,
+          "lvl": 13
+        }
+      ],
+      "Braunschweig eSports e.V. B": [
+        {
+          "role": "TOP",
+          "champ": "Sylas",
+          "player": "Glaceon",
+          "k": 7,
+          "d": 3,
+          "a": 6,
+          "cs": 215,
+          "gold": 12995,
+          "dmg": 35292,
+          "taken": 43071,
+          "vs": 28,
+          "lvl": 19
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Jarvan IV",
+          "player": "Gambler",
+          "k": 4,
+          "d": 4,
+          "a": 12,
+          "cs": 203,
+          "gold": 14216,
+          "dmg": 21713,
+          "taken": 42683,
+          "vs": 48,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Galio",
+          "player": "BSeS Dezzad",
+          "k": 3,
+          "d": 5,
+          "a": 10,
+          "cs": 221,
+          "gold": 12521,
+          "dmg": 16307,
+          "taken": 33976,
+          "vs": 33,
+          "lvl": 17
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Yunara",
+          "player": "BSeS Angel",
+          "k": 7,
+          "d": 3,
+          "a": 6,
+          "cs": 317,
+          "gold": 16940,
+          "dmg": 33501,
+          "taken": 19962,
+          "vs": 23,
+          "lvl": 17
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Lulu",
+          "player": "SteilerHengst",
+          "k": 1,
+          "d": 2,
+          "a": 18,
+          "cs": 24,
+          "gold": 10131,
+          "dmg": 9805,
+          "taken": 13840,
+          "vs": 115,
+          "lvl": 14
+        }
+      ]
+    },
+    "bans": {
+      "SSV Remlingen 2": [
+        "Caitlyn",
+        "Quinn",
+        "Xin Zhao",
+        "Mordekaiser",
+        "Vi"
+      ],
+      "Braunschweig eSports e.V. B": [
+        "Xayah",
+        "Ornn",
+        "Rakan",
+        "Renekton",
+        "Veigar"
+      ]
+    },
+    "time": "2026-11-08T20:45:24.527419+00:00",
+    "dauer": 2187,
+    "teamStats": {
+      "SSV Remlingen 2": {
+        "tuerme": 5,
+        "drachen": 1,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": true
+      },
+      "Braunschweig eSports e.V. B": {
+        "tuerme": 9,
+        "drachen": 4,
+        "barone": 2,
+        "herolde": 1,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "ChaosIVIaster",
+        "champ": "Jinx"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "SteilerHengst",
+        "champ": "Lulu"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "SteilerHengst",
+        "champ": "Lulu"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "ChaosIVIaster",
+        "champ": "Jinx"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "ChaosIVIaster",
+        "champ": "Jinx"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Glaceon",
+        "champ": "Sylas"
+      }
+    ]
+  },
+  {
+    "series": "Braunschweig eSports e.V. B vs SSV Remlingen 2 - Saison Herbst 2026 - Spieltag 4 (08.11.2026)",
+    "game": 3,
+    "format": "fearless",
+    "date": "2026-11-08",
+    "matchId": "EUW1_8040433574",
+    "blue": "Braunschweig eSports e.V. B",
+    "red": "SSV Remlingen 2",
+    "winner": "Braunschweig eSports e.V. B",
+    "picks": {
+      "Braunschweig eSports e.V. B": [
+        {
+          "role": "TOP",
+          "champ": "Yone",
+          "player": "Glaceon",
+          "k": 10,
+          "d": 4,
+          "a": 6,
+          "cs": 385,
+          "gold": 20743,
+          "dmg": 35992,
+          "taken": 30430,
+          "vs": 43,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Sejuani",
+          "player": "Gambler",
+          "k": 2,
+          "d": 2,
+          "a": 7,
+          "cs": 255,
+          "gold": 14816,
+          "dmg": 15513,
+          "taken": 32906,
+          "vs": 38,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Lissandra",
+          "player": "BSeS Dezzad",
+          "k": 5,
+          "d": 6,
+          "a": 4,
+          "cs": 257,
+          "gold": 13925,
+          "dmg": 18008,
+          "taken": 33728,
+          "vs": 43,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Ezreal",
+          "player": "BSeS Angel",
+          "k": 3,
+          "d": 4,
+          "a": 3,
+          "cs": 285,
+          "gold": 15177,
+          "dmg": 30305,
+          "taken": 23940,
+          "vs": 41,
+          "lvl": 17
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Zyra",
+          "player": "SteilerHengst",
+          "k": 1,
+          "d": 5,
+          "a": 8,
+          "cs": 47,
+          "gold": 11007,
+          "dmg": 36560,
+          "taken": 20642,
+          "vs": 160,
+          "lvl": 14
+        }
+      ],
+      "SSV Remlingen 2": [
+        {
+          "role": "TOP",
+          "champ": "Vladimir",
+          "player": "KOOOOAHLLLL",
+          "k": 3,
+          "d": 6,
+          "a": 3,
+          "cs": 245,
+          "gold": 13701,
+          "dmg": 17776,
+          "taken": 36727,
+          "vs": 54,
+          "lvl": 18
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Xin Zhao",
+          "player": "Meister FiTTi",
+          "k": 4,
+          "d": 5,
+          "a": 5,
+          "cs": 273,
+          "gold": 15170,
+          "dmg": 19362,
+          "taken": 48550,
+          "vs": 46,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Lux",
+          "player": "Discalon",
+          "k": 3,
+          "d": 2,
+          "a": 7,
+          "cs": 295,
+          "gold": 13187,
+          "dmg": 24968,
+          "taken": 14996,
+          "vs": 53,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Twitch",
+          "player": "ChaosIVIaster",
+          "k": 10,
+          "d": 5,
+          "a": 4,
+          "cs": 297,
+          "gold": 19290,
+          "dmg": 36454,
+          "taken": 23534,
+          "vs": 36,
+          "lvl": 17
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Braum",
+          "player": "Edelknecht",
+          "k": 1,
+          "d": 3,
+          "a": 14,
+          "cs": 36,
+          "gold": 10472,
+          "dmg": 9206,
+          "taken": 37460,
+          "vs": 109,
+          "lvl": 14
+        }
+      ]
+    },
+    "bans": {
+      "Braunschweig eSports e.V. B": [
+        "Xayah",
+        "Rakan",
+        "Ornn",
+        "Renekton",
+        "Veigar"
+      ],
+      "SSV Remlingen 2": [
+        "Caitlyn",
+        "Quinn",
+        "Jhin",
+        "Mordekaiser",
+        "Gwen"
+      ]
+    },
+    "time": "2026-11-08T21:40:01.780881+00:00",
+    "dauer": 2479,
+    "teamStats": {
+      "Braunschweig eSports e.V. B": {
+        "tuerme": 10,
+        "drachen": 4,
+        "barone": 3,
+        "herolde": 1,
+        "inhibitoren": 1,
+        "firstBlood": false,
+        "firstTower": true
+      },
+      "SSV Remlingen 2": {
+        "tuerme": 5,
+        "drachen": 2,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Glaceon",
+        "champ": "Yone"
+      },
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "ChaosIVIaster",
+        "champ": "Twitch"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Edelknecht",
+        "champ": "Braum"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "SteilerHengst",
+        "champ": "Zyra"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Glaceon",
+        "champ": "Yone"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "SteilerHengst",
+        "champ": "Zyra"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Edelknecht",
+        "champ": "Braum"
+      }
+    ]
   }
 ]

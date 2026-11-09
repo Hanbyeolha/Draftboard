@@ -69,7 +69,7 @@
     "name": "Hub Hildesheim Jr.",
     "ligaTeamId": 42,
     "verein": "Hub Hildesheim",
-    "spieler": 4
+    "spieler": 5
   },
   {
     "name": "Hub Peine I",
@@ -96,6 +96,390 @@
     "spieler": 0
   },
   {
+    "name": "LoR Open Baden-Württemberg 1",
+    "ligaTeamId": 44,
+    "verein": "LoR Open Baden-Württemberg",
+    "spieler": 9
+  },
+  {
+    "name": "LoR Open Baden-Württemberg 2",
+    "ligaTeamId": 45,
+    "verein": "LoR Open Baden-Württemberg",
+    "spieler": 2
+  },
+  {
+    "name": "LoR Open Baden-Württemberg Jr. 1",
+    "ligaTeamId": 46,
+    "verein": "LoR Open Baden-Württemberg",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Baden-Württemberg Jr. 2",
+    "ligaTeamId": 47,
+    "verein": "LoR Open Baden-Württemberg",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Bayern 1",
+    "ligaTeamId": 48,
+    "verein": "LoR Open Bayern",
+    "spieler": 1
+  },
+  {
+    "name": "LoR Open Bayern 2",
+    "ligaTeamId": 49,
+    "verein": "LoR Open Bayern",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Bayern Jr. 1",
+    "ligaTeamId": 50,
+    "verein": "LoR Open Bayern",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Bayern Jr. 2",
+    "ligaTeamId": 51,
+    "verein": "LoR Open Bayern",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Berlin 1",
+    "ligaTeamId": 52,
+    "verein": "LoR Open Berlin",
+    "spieler": 1
+  },
+  {
+    "name": "LoR Open Berlin 2",
+    "ligaTeamId": 53,
+    "verein": "LoR Open Berlin",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Berlin Jr. 1",
+    "ligaTeamId": 54,
+    "verein": "LoR Open Berlin",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Berlin Jr. 2",
+    "ligaTeamId": 55,
+    "verein": "LoR Open Berlin",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Brandenburg 1",
+    "ligaTeamId": 56,
+    "verein": "LoR Open Brandenburg",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Brandenburg 2",
+    "ligaTeamId": 57,
+    "verein": "LoR Open Brandenburg",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Brandenburg Jr. 1",
+    "ligaTeamId": 58,
+    "verein": "LoR Open Brandenburg",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Brandenburg Jr. 2",
+    "ligaTeamId": 59,
+    "verein": "LoR Open Brandenburg",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Bremen 1",
+    "ligaTeamId": 60,
+    "verein": "LoR Open Bremen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Bremen 2",
+    "ligaTeamId": 61,
+    "verein": "LoR Open Bremen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Bremen Jr. 1",
+    "ligaTeamId": 62,
+    "verein": "LoR Open Bremen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Bremen Jr. 2",
+    "ligaTeamId": 63,
+    "verein": "LoR Open Bremen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Hamburg 1",
+    "ligaTeamId": 64,
+    "verein": "LoR Open Hamburg",
+    "spieler": 2
+  },
+  {
+    "name": "LoR Open Hamburg 2",
+    "ligaTeamId": 65,
+    "verein": "LoR Open Hamburg",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Hamburg Jr. 1",
+    "ligaTeamId": 66,
+    "verein": "LoR Open Hamburg",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Hamburg Jr. 2",
+    "ligaTeamId": 67,
+    "verein": "LoR Open Hamburg",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Hessen 1",
+    "ligaTeamId": 68,
+    "verein": "LoR Open Hessen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Hessen 2",
+    "ligaTeamId": 69,
+    "verein": "LoR Open Hessen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Hessen Jr. 1",
+    "ligaTeamId": 70,
+    "verein": "LoR Open Hessen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Hessen Jr. 2",
+    "ligaTeamId": 71,
+    "verein": "LoR Open Hessen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Mecklenburg-Vorpommern 1",
+    "ligaTeamId": 72,
+    "verein": "LoR Open Mecklenburg-Vorpommern",
+    "spieler": 1
+  },
+  {
+    "name": "LoR Open Mecklenburg-Vorpommern 2",
+    "ligaTeamId": 73,
+    "verein": "LoR Open Mecklenburg-Vorpommern",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Mecklenburg-Vorpommern Jr. 1",
+    "ligaTeamId": 74,
+    "verein": "LoR Open Mecklenburg-Vorpommern",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Mecklenburg-Vorpommern Jr. 2",
+    "ligaTeamId": 75,
+    "verein": "LoR Open Mecklenburg-Vorpommern",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Niedersachsen 1",
+    "ligaTeamId": 76,
+    "verein": "LoR Open Niedersachsen",
+    "spieler": 5
+  },
+  {
+    "name": "LoR Open Niedersachsen 2",
+    "ligaTeamId": 77,
+    "verein": "LoR Open Niedersachsen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Niedersachsen Jr. 1",
+    "ligaTeamId": 78,
+    "verein": "LoR Open Niedersachsen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Niedersachsen Jr. 2",
+    "ligaTeamId": 79,
+    "verein": "LoR Open Niedersachsen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Nordrhein-Westfalen 1",
+    "ligaTeamId": 80,
+    "verein": "LoR Open Nordrhein-Westfalen",
+    "spieler": 5
+  },
+  {
+    "name": "LoR Open Nordrhein-Westfalen 2",
+    "ligaTeamId": 81,
+    "verein": "LoR Open Nordrhein-Westfalen",
+    "spieler": 2
+  },
+  {
+    "name": "LoR Open Nordrhein-Westfalen Jr. 1",
+    "ligaTeamId": 82,
+    "verein": "LoR Open Nordrhein-Westfalen",
+    "spieler": 9
+  },
+  {
+    "name": "LoR Open Nordrhein-Westfalen Jr. 2",
+    "ligaTeamId": 83,
+    "verein": "LoR Open Nordrhein-Westfalen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Rheinland-Pfalz 1",
+    "ligaTeamId": 84,
+    "verein": "LoR Open Rheinland-Pfalz",
+    "spieler": 1
+  },
+  {
+    "name": "LoR Open Rheinland-Pfalz 2",
+    "ligaTeamId": 85,
+    "verein": "LoR Open Rheinland-Pfalz",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Rheinland-Pfalz Jr. 1",
+    "ligaTeamId": 86,
+    "verein": "LoR Open Rheinland-Pfalz",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Rheinland-Pfalz Jr. 2",
+    "ligaTeamId": 87,
+    "verein": "LoR Open Rheinland-Pfalz",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Saarland 1",
+    "ligaTeamId": 88,
+    "verein": "LoR Open Saarland",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Saarland 2",
+    "ligaTeamId": 89,
+    "verein": "LoR Open Saarland",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Saarland Jr. 1",
+    "ligaTeamId": 90,
+    "verein": "LoR Open Saarland",
+    "spieler": 1
+  },
+  {
+    "name": "LoR Open Saarland Jr. 2",
+    "ligaTeamId": 91,
+    "verein": "LoR Open Saarland",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Sachsen 1",
+    "ligaTeamId": 92,
+    "verein": "LoR Open Sachsen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Sachsen 2",
+    "ligaTeamId": 93,
+    "verein": "LoR Open Sachsen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Sachsen Jr. 1",
+    "ligaTeamId": 94,
+    "verein": "LoR Open Sachsen",
+    "spieler": 1
+  },
+  {
+    "name": "LoR Open Sachsen Jr. 2",
+    "ligaTeamId": 95,
+    "verein": "LoR Open Sachsen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Sachsen-Anhalt 1",
+    "ligaTeamId": 96,
+    "verein": "LoR Open Sachsen-Anhalt",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Sachsen-Anhalt 2",
+    "ligaTeamId": 97,
+    "verein": "LoR Open Sachsen-Anhalt",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Sachsen-Anhalt Jr. 1",
+    "ligaTeamId": 98,
+    "verein": "LoR Open Sachsen-Anhalt",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Sachsen-Anhalt Jr. 2",
+    "ligaTeamId": 99,
+    "verein": "LoR Open Sachsen-Anhalt",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Schleswig-Holstein 1",
+    "ligaTeamId": 100,
+    "verein": "LoR Open Schleswig-Holstein",
+    "spieler": 1
+  },
+  {
+    "name": "LoR Open Schleswig-Holstein 2",
+    "ligaTeamId": 101,
+    "verein": "LoR Open Schleswig-Holstein",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Schleswig-Holstein Jr. 1",
+    "ligaTeamId": 102,
+    "verein": "LoR Open Schleswig-Holstein",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Schleswig-Holstein Jr. 2",
+    "ligaTeamId": 103,
+    "verein": "LoR Open Schleswig-Holstein",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Thüringen 1",
+    "ligaTeamId": 104,
+    "verein": "LoR Open Thüringen",
+    "spieler": 1
+  },
+  {
+    "name": "LoR Open Thüringen 2",
+    "ligaTeamId": 105,
+    "verein": "LoR Open Thüringen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Thüringen Jr. 1",
+    "ligaTeamId": 106,
+    "verein": "LoR Open Thüringen",
+    "spieler": 0
+  },
+  {
+    "name": "LoR Open Thüringen Jr. 2",
+    "ligaTeamId": 107,
+    "verein": "LoR Open Thüringen",
+    "spieler": 0
+  },
+  {
     "name": "MTV Hattorf I",
     "ligaTeamId": 26,
     "verein": "MTV Hattorf",
@@ -117,13 +501,13 @@
     "name": "SC Langenhagen Jr.",
     "ligaTeamId": 39,
     "verein": "SC Langenhagen",
-    "spieler": 4
+    "spieler": 5
   },
   {
     "name": "SC Victoria Braunschweig I",
     "ligaTeamId": 25,
     "verein": "SC Victoria Braunschweig",
-    "spieler": 7
+    "spieler": 8
   },
   {
     "name": "SSV Remlingen I",
@@ -148,5 +532,11 @@
     "ligaTeamId": 23,
     "verein": "TSV Salzgitter",
     "spieler": 10
+  },
+  {
+    "name": "TSV Salzgitter Jr.",
+    "ligaTeamId": 43,
+    "verein": "TSV Salzgitter",
+    "spieler": 6
   }
 ]

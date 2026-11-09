@@ -3231,6 +3231,12 @@ dialog#champ-dialog > * { padding-left: 1rem; padding-right: 1rem; }
                         border: 1px solid var(--border-strong); border-radius: var(--radius); }
 .notes-field textarea:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
 
+#scrape-fortschritt { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.8rem;
+                      margin: 0.4rem 0; font-size: 0.84rem; }
+#scrape-fortschritt[hidden] { display: none; }
+#scrape-fortschritt progress { flex: 1 1 14rem; max-width: 28rem; height: 0.6rem; accent-color: var(--blue); }
+#scrape-fortschritt b { font-variant-numeric: tabular-nums; }
+#scrape-fortschritt .hint { flex-basis: 100%; }
 #scrape-log { margin: 0; max-height: 18rem; overflow: auto; white-space: pre-wrap;
               font-family: "IBM Plex Mono", monospace; font-size: 0.72rem;
               color: var(--ink-muted); background: var(--surface-sunk);
@@ -3687,6 +3693,11 @@ details.entry > *:not(summary) { margin-top: 0.7rem; }
         alte Stand — neu bauen allein holt nichts.</span>
     </div>
     <span class="hint" id="tools-note"></span>
+    <div id="scrape-fortschritt" role="status" aria-live="polite" hidden>
+      <progress max="1"></progress> <b></b>
+      <span class="hint"></span>
+    </div>
+    <pre id="scrape-log" hidden></pre>
     <div class="row" style="margin-top:0.4rem">
       <button class="more" type="button" id="make-share"
               title="Baut die Datei zum Verschicken und aktualisiert index.html für GitHub Pages"
@@ -3721,7 +3732,6 @@ details.entry > *:not(summary) { margin-top: 0.7rem; }
       <span class="hint" id="kader-note"></span>
     </div>
 
-    <pre id="scrape-log" hidden></pre>
   </details>
 </div>
 
@@ -7263,6 +7273,7 @@ details.entry > *:not(summary) { margin-top: 0.7rem; }
         const info = await (await fetch("api/scrape", {cache: "no-store"})).json();
         log.textContent = info.lines.join("\n");
         log.scrollTop = log.scrollHeight;
+        zeigeFortschritt(info);
         if (info.running) { setTimeout(tick, 2000); return; }
         scrapeButtons(true);
         if (info.done !== 0) { toolsNote("Abgebrochen — siehe Protokoll."); return; }
@@ -7276,6 +7287,29 @@ details.entry > *:not(summary) { margin-top: 0.7rem; }
       } catch (e) { setTimeout(tick, 4000); }
     };
     tick();
+  }
+
+  // Balken und Satz zum laufenden Abruf; ein aelterer serve.py liefert
+  // keine Zahlen, dann bleibt es beim Protokoll.
+  function zeigeFortschritt(info) {
+    const box = document.getElementById("scrape-fortschritt");
+    if (!box || info.fertig === undefined) return;
+    const [balken, zahl, satz] = [box.querySelector("progress"), box.querySelector("b"),
+                                  box.querySelector(".hint")];
+    box.hidden = false;
+    if (info.gesamt) {
+      balken.max = info.gesamt;
+      balken.value = info.running && !info.bauen ? Math.min(info.fertig, info.gesamt) : info.gesamt;
+    } else if (info.running && !info.bauen) {
+      balken.removeAttribute("value");          // unbestimmt: Zahl vorher offen
+    } else {
+      balken.max = 1; balken.value = 1;
+    }
+    zahl.textContent = info.fertig + (info.gesamt ? " von " + info.gesamt : "") + " Profile";
+    satz.textContent = !info.running
+      ? (info.done === 0 ? "Fertig." : "Abgebrochen.")
+      : info.bauen ? "Alle Profile geholt – baue das Board neu …"
+      : [info.team, info.zuletzt && "zuletzt " + info.zuletzt].filter(Boolean).join(" · ");
   }
 
   // Die Teamauswahl kommt aus teams.json, nicht aus dem gebauten Board:

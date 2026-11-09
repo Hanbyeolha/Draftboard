@@ -51,6 +51,11 @@
         "riotId": "Malkas#EUW",
         "role": "TOP",
         "bench": true
+      },
+      {
+        "label": "bandit",
+        "riotId": "bandit#0059",
+        "role": "TOP"
       }
     ],
     "ligaTeamId": 3,
@@ -356,6 +361,11 @@
         "label": "Kyojuro",
         "riotId": "Kyojuro#eug",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "DerNahlecker",
+        "riotId": "DerNahlecker#EUW",
+        "role": "TOP"
       }
     ],
     "ligaTeamId": 1
@@ -468,6 +478,11 @@
         "riotId": "Xen#NGE67",
         "role": "TOP",
         "bench": false
+      },
+      {
+        "label": "grolofight",
+        "riotId": "grolofight#DGI",
+        "role": "UNKNOWN"
       }
     ],
     "ligaTeamId": 25
@@ -835,6 +850,16 @@
         "label": "Demoo",
         "riotId": "Demoo#0911",
         "role": "JUNGLE"
+      },
+      {
+        "label": "Rubino",
+        "riotId": "Rubino#1111",
+        "role": "TOP"
+      },
+      {
+        "label": "Matschi",
+        "riotId": "Matschi#BaoB",
+        "role": "UNKNOWN"
       }
     ]
   },
@@ -870,6 +895,725 @@
         "label": "TJPeachboy",
         "riotId": "TJPeachboy#7077",
         "role": "UTILITY"
+      },
+      {
+        "label": "Leon",
+        "riotId": "Leon#22026",
+        "role": "MIDDLE"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Baden-Württemberg 1",
+    "region": "euw",
+    "ligaTeamId": 44,
+    "ligaName": "LoR Open Baden-Württemberg 1",
+    "players": [
+      {
+        "label": "Shiny Espeon",
+        "riotId": "Shiny Espeon#EVE",
+        "role": "MIDDLE",
+        "bench": true
+      },
+      {
+        "label": "Nicco247",
+        "riotId": "Nicco247#NVG",
+        "role": "TOP",
+        "bench": true
+      },
+      {
+        "label": "Sumapal",
+        "riotId": "Sumapal#Daddy",
+        "role": "UTILITY"
+      },
+      {
+        "label": "Cryptic",
+        "riotId": "Cryptic#6769",
+        "role": "TOP"
+      },
+      {
+        "label": "Chosen yone",
+        "riotId": "Chosen yone#yone",
+        "role": "MIDDLE"
+      },
+      {
+        "label": "Blackreaktion21",
+        "riotId": "Blackreaktion21#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Blind Racoon",
+        "riotId": "Blind Racoon#LoL",
+        "role": "BOTTOM"
+      },
+      {
+        "label": "SiC Tuersteher",
+        "riotId": "SiC Tuersteher#CLARO",
+        "role": "JUNGLE",
+        "bench": true
+      },
+      {
+        "label": "xN1NJ4",
+        "riotId": "xN1NJ4#N1NJ4",
+        "role": "JUNGLE"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Baden-Württemberg 2",
+    "region": "euw",
+    "ligaTeamId": 45,
+    "ligaName": "LoR Open Baden-Württemberg 2",
+    "players": [
+      {
+        "label": "TheGreatMerlin77",
+        "riotId": "TheGreatMerlin77#7431",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Th3Poro",
+        "riotId": "Th3Poro#EUW",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Baden-Württemberg Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 46,
+    "ligaName": "LoR Open Baden-Württemberg Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Baden-Württemberg Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 47,
+    "ligaName": "LoR Open Baden-Württemberg Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Bayern 1",
+    "region": "euw",
+    "ligaTeamId": 48,
+    "ligaName": "LoR Open Bayern 1",
+    "players": [
+      {
+        "label": "Der Wirt",
+        "riotId": "Der Wirt#JDN",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Bayern 2",
+    "region": "euw",
+    "ligaTeamId": 49,
+    "ligaName": "LoR Open Bayern 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Bayern Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 50,
+    "ligaName": "LoR Open Bayern Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Bayern Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 51,
+    "ligaName": "LoR Open Bayern Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Berlin 1",
+    "region": "euw",
+    "ligaTeamId": 52,
+    "ligaName": "LoR Open Berlin 1",
+    "players": [
+      {
+        "label": "Stulle",
+        "riotId": "Stulle#69420",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Berlin 2",
+    "region": "euw",
+    "ligaTeamId": 53,
+    "ligaName": "LoR Open Berlin 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Berlin Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 54,
+    "ligaName": "LoR Open Berlin Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Berlin Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 55,
+    "ligaName": "LoR Open Berlin Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Brandenburg 1",
+    "region": "euw",
+    "ligaTeamId": 56,
+    "ligaName": "LoR Open Brandenburg 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Brandenburg 2",
+    "region": "euw",
+    "ligaTeamId": 57,
+    "ligaName": "LoR Open Brandenburg 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Brandenburg Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 58,
+    "ligaName": "LoR Open Brandenburg Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Brandenburg Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 59,
+    "ligaName": "LoR Open Brandenburg Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Bremen 1",
+    "region": "euw",
+    "ligaTeamId": 60,
+    "ligaName": "LoR Open Bremen 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Bremen 2",
+    "region": "euw",
+    "ligaTeamId": 61,
+    "ligaName": "LoR Open Bremen 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Bremen Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 62,
+    "ligaName": "LoR Open Bremen Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Bremen Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 63,
+    "ligaName": "LoR Open Bremen Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Hamburg 1",
+    "region": "euw",
+    "ligaTeamId": 64,
+    "ligaName": "LoR Open Hamburg 1",
+    "players": [
+      {
+        "label": "SBB Impact",
+        "riotId": "SBB Impact#Coach",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Philmoe",
+        "riotId": "Philmoe#EUW",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Hamburg 2",
+    "region": "euw",
+    "ligaTeamId": 65,
+    "ligaName": "LoR Open Hamburg 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Hamburg Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 66,
+    "ligaName": "LoR Open Hamburg Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Hamburg Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 67,
+    "ligaName": "LoR Open Hamburg Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Hessen 1",
+    "region": "euw",
+    "ligaTeamId": 68,
+    "ligaName": "LoR Open Hessen 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Hessen 2",
+    "region": "euw",
+    "ligaTeamId": 69,
+    "ligaName": "LoR Open Hessen 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Hessen Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 70,
+    "ligaName": "LoR Open Hessen Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Hessen Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 71,
+    "ligaName": "LoR Open Hessen Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Mecklenburg-Vorpommern 1",
+    "region": "euw",
+    "ligaTeamId": 72,
+    "ligaName": "LoR Open Mecklenburg-Vorpommern 1",
+    "players": [
+      {
+        "label": "Käptn Blaubör",
+        "riotId": "Käptn Blaubör#EUW",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Mecklenburg-Vorpommern 2",
+    "region": "euw",
+    "ligaTeamId": 73,
+    "ligaName": "LoR Open Mecklenburg-Vorpommern 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Mecklenburg-Vorpommern Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 74,
+    "ligaName": "LoR Open Mecklenburg-Vorpommern Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Mecklenburg-Vorpommern Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 75,
+    "ligaName": "LoR Open Mecklenburg-Vorpommern Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Niedersachsen 1",
+    "region": "euw",
+    "ligaTeamId": 76,
+    "ligaName": "LoR Open Niedersachsen 1",
+    "players": [
+      {
+        "label": "xThi",
+        "riotId": "xThi#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "nkl",
+        "riotId": "nkl#123",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "ım tøø deepツ",
+        "riotId": "ım tøø deepツ#dream",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "GLIZZY GLIDER",
+        "riotId": "GLIZZY GLIDER#2012",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Bocky",
+        "riotId": "Bocky#RITO",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Niedersachsen 2",
+    "region": "euw",
+    "ligaTeamId": 77,
+    "ligaName": "LoR Open Niedersachsen 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Niedersachsen Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 78,
+    "ligaName": "LoR Open Niedersachsen Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Niedersachsen Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 79,
+    "ligaName": "LoR Open Niedersachsen Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Nordrhein-Westfalen 1",
+    "region": "euw",
+    "ligaTeamId": 80,
+    "ligaName": "LoR Open Nordrhein-Westfalen 1",
+    "players": [
+      {
+        "label": "ＳＩＭＰＬＹ   ＬＯＶＥＬＹ",
+        "riotId": "ＳＩＭＰＬＹ   ＬＯＶＥＬＹ#JELD",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "EugaelXD",
+        "riotId": "EugaelXD#EUW2",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "PandaFußFetiSist",
+        "riotId": "PandaFußFetiSist#BUBE",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "DoingTheDishes",
+        "riotId": "DoingTheDishes#007",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "FettFrosch",
+        "riotId": "FettFrosch#DDR",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Nordrhein-Westfalen 2",
+    "region": "euw",
+    "ligaTeamId": 81,
+    "ligaName": "LoR Open Nordrhein-Westfalen 2",
+    "players": [
+      {
+        "label": "MauriceAC",
+        "riotId": "MauriceAC#3126",
+        "role": "JUNGLE"
+      },
+      {
+        "label": "Vitusfight",
+        "riotId": "Vitusfight#EUW",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Nordrhein-Westfalen Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 82,
+    "ligaName": "LoR Open Nordrhein-Westfalen Jr. 1",
+    "players": [
+      {
+        "label": "Jhin Tonic",
+        "riotId": "Jhin Tonic#T 1",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "DaddysGoodGirlx",
+        "riotId": "DaddysGoodGirlx#Mommy",
+        "role": "UTILITY"
+      },
+      {
+        "label": "Manbubies",
+        "riotId": "Manbubies#ttv",
+        "role": "MIDDLE"
+      },
+      {
+        "label": "Unzumutbar",
+        "riotId": "Unzumutbar#AZB",
+        "role": "BOTTOM"
+      },
+      {
+        "label": "n9cop",
+        "riotId": "n9cop#EUW",
+        "role": "JUNGLE"
+      },
+      {
+        "label": "RaGe1904",
+        "riotId": "RaGe1904#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "KIMMENFETZER",
+        "riotId": "KIMMENFETZER#EUW",
+        "role": "TOP"
+      },
+      {
+        "label": "RedQueenExceed",
+        "riotId": "RedQueenExceed#4133",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Panzer012",
+        "riotId": "Panzer012#EUW",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Nordrhein-Westfalen Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 83,
+    "ligaName": "LoR Open Nordrhein-Westfalen Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Rheinland-Pfalz 1",
+    "region": "euw",
+    "ligaTeamId": 84,
+    "ligaName": "LoR Open Rheinland-Pfalz 1",
+    "players": [
+      {
+        "label": "Fire",
+        "riotId": "Fire#69240",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Rheinland-Pfalz 2",
+    "region": "euw",
+    "ligaTeamId": 85,
+    "ligaName": "LoR Open Rheinland-Pfalz 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Rheinland-Pfalz Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 86,
+    "ligaName": "LoR Open Rheinland-Pfalz Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Rheinland-Pfalz Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 87,
+    "ligaName": "LoR Open Rheinland-Pfalz Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Saarland 1",
+    "region": "euw",
+    "ligaTeamId": 88,
+    "ligaName": "LoR Open Saarland 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Saarland 2",
+    "region": "euw",
+    "ligaTeamId": 89,
+    "ligaName": "LoR Open Saarland 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Saarland Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 90,
+    "ligaName": "LoR Open Saarland Jr. 1",
+    "players": [
+      {
+        "label": "AsiaTe20",
+        "riotId": "AsiaTe20#THAI",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Saarland Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 91,
+    "ligaName": "LoR Open Saarland Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Sachsen 1",
+    "region": "euw",
+    "ligaTeamId": 92,
+    "ligaName": "LoR Open Sachsen 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Sachsen 2",
+    "region": "euw",
+    "ligaTeamId": 93,
+    "ligaName": "LoR Open Sachsen 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Sachsen Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 94,
+    "ligaName": "LoR Open Sachsen Jr. 1",
+    "players": [
+      {
+        "label": "DorfDiscoDennis",
+        "riotId": "DorfDiscoDennis#187",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Sachsen Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 95,
+    "ligaName": "LoR Open Sachsen Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Sachsen-Anhalt 1",
+    "region": "euw",
+    "ligaTeamId": 96,
+    "ligaName": "LoR Open Sachsen-Anhalt 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Sachsen-Anhalt 2",
+    "region": "euw",
+    "ligaTeamId": 97,
+    "ligaName": "LoR Open Sachsen-Anhalt 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Sachsen-Anhalt Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 98,
+    "ligaName": "LoR Open Sachsen-Anhalt Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Sachsen-Anhalt Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 99,
+    "ligaName": "LoR Open Sachsen-Anhalt Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Schleswig-Holstein 1",
+    "region": "euw",
+    "ligaTeamId": 100,
+    "ligaName": "LoR Open Schleswig-Holstein 1",
+    "players": [
+      {
+        "label": "Herbärt",
+        "riotId": "Herbärt#EUW",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Schleswig-Holstein 2",
+    "region": "euw",
+    "ligaTeamId": 101,
+    "ligaName": "LoR Open Schleswig-Holstein 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Schleswig-Holstein Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 102,
+    "ligaName": "LoR Open Schleswig-Holstein Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Schleswig-Holstein Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 103,
+    "ligaName": "LoR Open Schleswig-Holstein Jr. 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Thüringen 1",
+    "region": "euw",
+    "ligaTeamId": 104,
+    "ligaName": "LoR Open Thüringen 1",
+    "players": [
+      {
+        "label": "LOCKEdIn",
+        "riotId": "LOCKEdIn#KISS",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "LoR Open Thüringen 2",
+    "region": "euw",
+    "ligaTeamId": 105,
+    "ligaName": "LoR Open Thüringen 2",
+    "players": []
+  },
+  {
+    "team": "LoR Open Thüringen Jr. 1",
+    "region": "euw",
+    "ligaTeamId": 106,
+    "ligaName": "LoR Open Thüringen Jr. 1",
+    "players": []
+  },
+  {
+    "team": "LoR Open Thüringen Jr. 2",
+    "region": "euw",
+    "ligaTeamId": 107,
+    "ligaName": "LoR Open Thüringen Jr. 2",
+    "players": []
+  },
+  {
+    "team": "TSV Salzgitter Jr.",
+    "region": "euw",
+    "ligaTeamId": 43,
+    "ligaName": "TSV Salzgitter Jr.",
+    "players": [
+      {
+        "label": "haechanic",
+        "riotId": "haechanic#bloom",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "ComerzBank",
+        "riotId": "ComerzBank#Rusia",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Merometh",
+        "riotId": "Merometh#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Apfelsapft",
+        "riotId": "Apfelsapft#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Joker0049",
+        "riotId": "Joker0049#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Vxmpire",
+        "riotId": "Vxmpire#Curse",
+        "role": "UNKNOWN"
       }
     ]
   }
