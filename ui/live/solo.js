@@ -241,6 +241,10 @@
       }));
   }
 
+  const soloRichtung = (z) => liveTeile.strategie.richtung(z.picks[z.wirSind] || []);
+  // Huelle, damit soloAktualisieren die Zeile tauschen kann, auch wenn sie leer ist.
+  const soloIdentitaet = (z) => el("div", {class: "so-identitaet"}, cpIdentitaetZeile(soloRichtung(z)));
+
   function soloMitte() {
     const box = el("section", {class: "so-mitte", "aria-label": "Empfehlung"});
     const {z, liste} = soloRangliste();
@@ -277,7 +281,8 @@
       noten: new Map(liste.map((x) => [x.champion, {score: x.score, grund: soloGrund(x), risiko: soloGefahr(x)}])),
       mitGrund: true, sortStandard: "note",
       bedarf: liveTeile.strategie.lagebild(z, {spielerFuer: soloSpielerFuer}).bedarf || [],
-      bringt: (c, achse) => liveTeile.strategie.bringt(c, ROLES[rolle][0], achse) !== null}));
+      bringt: (c, achse) => liveTeile.strategie.bringt(c, ROLES[rolle][0], achse) !== null,
+      richtung: soloRichtung(z)}));
     return box;
   }
 
@@ -404,6 +409,7 @@
     const z = soloZustand();
     host.querySelector(".so-mitte").replaceWith(soloMitte());
     host.querySelector(".so-lage").replaceWith(soloLage(z));
+    host.querySelector(".so-identitaet").replaceWith(soloIdentitaet(z));
     const leiste = host.querySelector(".ch-leiste");
     if (leiste) leiste.replaceWith(chanceLeiste(liveDraftChance(z), {gegnerName: "Gegner", anzeige: true, duelle: true}));
     soloFreiListe();
@@ -423,6 +429,7 @@
       soloKopf(),
       soloGruppe(),
       chanceLeiste(liveDraftChance(z), {gegnerName: "Gegner", anzeige: true, duelle: true}),
+      soloIdentitaet(z),
       el("div", {class: "so-buehne"}, soloTeam("eigen"), soloMitte(), soloTeam("gegner")),
       soloLage(z),
       el("p", {class: "so-fuss"}, "Entscheidungshilfe, keine Prognose \u00b7 es zählen nur die Pools von dir "

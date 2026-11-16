@@ -325,3 +325,24 @@ test("die gebaute Seite enthaelt nur kompilierbare Skripte", async () => {
   }
   assert.ok(n >= 2, "Skripte gefunden: " + n);
 });
+
+test("die Richtung steht schon ab einem Pick und nennt, was offen ist", () => {
+  // Wie Vi first: Dive und Catch voll, Engage halb.
+  const S = aufbau(W, {E2: {dive: 2, catch: 2, engage: 1}, E1: {dive: 2},
+                       E3: {poke: 2}});
+  assert.equal(S.richtung([]), null, "ohne Pick keine Richtung");
+  const r = S.richtung([{champ: "E2", rolle: "JUNGLE"}]);
+  assert.equal(r.wort, "Pick-Comp (Catch)");
+  assert.equal(r.belegt, 1);
+  assert.deepEqual(r.offen, [], "Catch und Dive traegt E2 allein");
+  assert.deepEqual(r.achsen.map((a) => a.traeger), [["E2"], ["E2"]]);
+  // E1 zahlt mit Dive ein, E3 (nur Poke) gar nicht - die Regel des
+  // Filters "passt zu ..." in der Kandidatenliste.
+  const zahltEin = (c, rolle) => r.achsen.filter((a) => S.bringt(c, rolle, a.achse) !== null).map((a) => a.achse);
+  assert.deepEqual(zahltEin("E1", "TOP"), ["dive"]);
+  assert.deepEqual(zahltEin("E3", "MIDDLE"), []);
+});
+
+test("ohne Einschaetzung gibt es keine Richtung", () => {
+  assert.equal(aufbau(W, {}).richtung([{champ: "E1", rolle: "TOP"}]), null);
+});

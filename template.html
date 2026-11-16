@@ -1330,6 +1330,20 @@ input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); ou
 .cp-held-text { position: relative; z-index: 1; flex: 0 1 56%; display: flex; flex-direction: column; gap: 0.6rem;
                 padding: 1.5rem 1.75rem; background: rgba(8, 10, 16, 0.84); }
 .cp-held:not(.mit-splash) .cp-held-text { flex-basis: 100%; padding-bottom: 5.5rem; background: transparent; }
+/* Comp-Identitaet (15.11.2026): eigene Zeile unter dem Status. */
+.cp-identitaet { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.9rem;
+                 padding: 0.55rem 1.1rem; background: var(--surface); border: 1px solid var(--border);
+                 border-left: 4px solid var(--eigen); border-radius: 6px; }
+.cp-id-wort { font-family: Rajdhani, Archivo, sans-serif; font-size: 1.35rem; line-height: 1.1;
+              letter-spacing: 0.03em; text-transform: uppercase; }
+.cp-id-achsen { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; }
+.cp-id-achse { font-size: 0.78rem; font-weight: 700; padding: 0.05rem 0.45rem; border-radius: 2px;
+               border: 1px solid var(--border-strong); font-variant-numeric: tabular-nums; }
+.cp-id-achse.offen { border-style: dashed; color: var(--ink-muted); font-weight: 600; }
+.cp-id-aus { font-size: 0.8rem; color: var(--ink-muted); }
+.cp-id-offen { font-size: 0.8rem; font-weight: 600; }
+.cp-id-idee { flex-basis: 100%; margin: 0; font-size: 0.78rem; color: var(--ink-muted); }
+.lt-zum-plan { font-size: 0.7rem; font-weight: 700; color: var(--good-klein); white-space: nowrap; }
 .cp-held-marke { font-family: Rajdhani, Archivo, sans-serif; font-size: 0.82rem; letter-spacing: 0.14em; color: var(--jetzt); }
 .cp-held .cp-tier1-kopf { display: flex; align-items: flex-end; gap: 1rem; }
 .cp-held .cp-tier1-name strong { font-size: 5rem; line-height: 0.82; letter-spacing: 0.01em; }

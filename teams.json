@@ -51,11 +51,6 @@
         "riotId": "Malkas#EUW",
         "role": "TOP",
         "bench": true
-      },
-      {
-        "label": "bandit",
-        "riotId": "bandit#0059",
-        "role": "TOP"
       }
     ],
     "ligaTeamId": 3,
@@ -129,6 +124,11 @@
         "label": "rageQ",
         "riotId": "rageQ#1234",
         "role": "MIDDLE"
+      },
+      {
+        "label": "koreancheems",
+        "riotId": "koreancheems#EUW",
+        "role": "UTILITY"
       }
     ],
     "ligaTeamId": 5,
@@ -860,6 +860,16 @@
         "label": "Matschi",
         "riotId": "Matschi#BaoB",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "iNeedMoreBullets",
+        "riotId": "iNeedMoreBullets#PEW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Oryon",
+        "riotId": "Oryon#sup",
+        "role": "UTILITY"
       }
     ]
   },
@@ -1001,6 +1011,11 @@
         "label": "Der Wirt",
         "riotId": "Der Wirt#JDN",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "VYRE",
+        "riotId": "VYRE#DELTA",
+        "role": "UNKNOWN"
       }
     ]
   },
@@ -1130,6 +1145,11 @@
         "label": "Philmoe",
         "riotId": "Philmoe#EUW",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "ThisIsBenimaru",
+        "riotId": "ThisIsBenimaru#040",
+        "role": "UNKNOWN"
       }
     ]
   },
@@ -1159,7 +1179,33 @@
     "region": "euw",
     "ligaTeamId": 68,
     "ligaName": "LoR Open Hessen 1",
-    "players": []
+    "players": [
+      {
+        "label": "ODW NQRMN",
+        "riotId": "ODW NQRMN#ODW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "AsiaTe20",
+        "riotId": "AsiaTe20#THAI",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "ODW Kerze",
+        "riotId": "ODW Kerze#ODW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "ODW CoCenji",
+        "riotId": "ODW CoCenji#6268",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "PrismaBlut",
+        "riotId": "PrismaBlut#3103",
+        "role": "UNKNOWN"
+      }
+    ]
   },
   {
     "team": "LoR Open Hessen 2",
@@ -1246,6 +1292,11 @@
         "label": "Bocky",
         "riotId": "Bocky#RITO",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "Hubris",
+        "riotId": "Hubris#2012",
+        "role": "UNKNOWN"
       }
     ]
   },
@@ -1300,6 +1351,11 @@
         "label": "FettFrosch",
         "riotId": "FettFrosch#DDR",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "bad vbanana",
+        "riotId": "bad vbanana#Mttr",
+        "role": "UNKNOWN"
       }
     ]
   },
@@ -1318,6 +1374,21 @@
         "label": "Vitusfight",
         "riotId": "Vitusfight#EUW",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "Tomtin",
+        "riotId": "Tomtin#EUW",
+        "role": "UTILITY"
+      },
+      {
+        "label": "TheGreatMerlin77",
+        "riotId": "TheGreatMerlin77#7431",
+        "role": "MIDDLE"
+      },
+      {
+        "label": "Giga",
+        "riotId": "Giga#1EUW",
+        "role": "BOTTOM"
       }
     ]
   },
@@ -1555,6 +1626,11 @@
         "label": "LOCKEdIn",
         "riotId": "LOCKEdIn#KISS",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "3 am Akshan",
+        "riotId": "3 am Akshan#ISG",
+        "role": "UNKNOWN"
       }
     ]
   },
@@ -1613,6 +1689,24 @@
       {
         "label": "Vxmpire",
         "riotId": "Vxmpire#Curse",
+        "role": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "team": "SV Innerstetal II",
+    "region": "euw",
+    "ligaTeamId": 108,
+    "ligaName": "SV Innerstetal II",
+    "players": [
+      {
+        "label": "xThi",
+        "riotId": "xThi#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Shin",
+        "riotId": "Shin#Twink",
         "role": "UNKNOWN"
       }
     ]

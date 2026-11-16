@@ -523,6 +523,37 @@
      "Wenn wir das picken". Der Splash kommt nur aus den eingebetteten Bildern
      (meistgespielte Champions der Spieler) - sonst die ruhige Fassung mit
      Icon, nichts aus dem Netz. */
+  /* ------------------------------------------------- Comp-Identitaet
+     Wohin unsere Picks zeigen (engine/strategie.js richtung) und wer darauf
+     einzahlt - Einschaetzung, keine Messung, und so beschriftet. Eine
+     eigene Zeile unter dem Status (Nutzer, 15.11.2026: Variante A); wer
+     passt, zeigt der Filter "passt zu ..." in der Kandidatenliste. */
+
+  function cpRichtung() {
+    const z = cpZustandJetzt || liveZustand();
+    return liveTeile.strategie.richtung(z.picks[z.wirSind] || []);
+  }
+
+  const cpIdHerkunft = (r) => "Einsch\u00e4tzung" + (r.vorschlag ? ", ungepr\u00fcft" : "");
+
+  function cpIdentitaetZeile(r = cpRichtung()) {
+    if (!r) return null;
+    const aus = [...new Set(r.achsen.flatMap((a) => a.traeger))];
+    return el("section", {class: "cp-identitaet", "aria-label": "Comp-Identit\u00e4t"},
+      el("span", {class: "cp-klein"}, r.belegt < 2 ? "Richtung" : "Plan"),
+      el("strong", {class: "cp-id-wort"}, r.wort),
+      el("span", {class: "cp-id-achsen"}, r.achsen.map((a) =>
+        el("span", {class: "cp-id-achse" + (a.stufe < 0.5 ? " offen" : ""),
+                    title: a.stufe < 0.5 ? "noch d\u00fcnn - ein weiterer Pick sollte das bringen" : "getragen"},
+           a.wort + " " + Math.round(a.stufe * 100)))),
+      aus.length ? el("span", {class: "cp-id-aus"}, "aus " + aus.join(", ")) : null,
+      el("span", {class: "cp-id-offen"}, r.offen.length
+        ? "offen: " + r.offen.map((a) => a.wort).join(", ")
+        : "alle Achsen getragen"),
+      el("p", {class: "cp-id-idee"}, r.idee + " \u00b7 " + cpIdHerkunft(r)
+        + (r.alternative ? " \u00b7 auch m\u00f6glich: " + r.alternative : "")));
+  }
+
   function cpTier1(r, v, rolle) {
     const src = iconUrl(r.champion);
     const picken = cpTasteAn(el("button", {class: "cp-picken", type: "button"}, r.champion + " picken"), 1);
@@ -612,6 +643,7 @@
       noten: liste ? new Map(liste.map((x) => [x.champion, {score: x.score}])) : null,
       bedarf: (liveLage() || {}).bedarf || [],
       bringt: (c, achse) => liveTeile.strategie.bringt(c, ROLES[rolle][0], achse) !== null,
+      richtung: cpRichtung(),
     })];
   }
 
@@ -1173,6 +1205,7 @@
         if (schrittVorher !== null && schrittVorher !== schrittJetzt) st.classList.add("wechsel");
         return st;
       })(),
+      cpIdentitaetZeile(),
       el("div", {class: "cp-buehne"}, cpTeam("eigen", a, rolle), cpMitte(a), cpTeam("gegner", a, null)),
       el("div", {class: "ld-protokoll"})].filter(Boolean));
     liveBanListeZeichnen();

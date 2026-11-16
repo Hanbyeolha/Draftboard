@@ -9,7 +9,7 @@
     "name": "AllianceForChampions II",
     "ligaTeamId": 5,
     "verein": "AllianceForChampions",
-    "spieler": 6
+    "spieler": 7
   },
   {
     "name": "AllianceForChampions Jr.",
@@ -34,12 +34,6 @@
     "ligaTeamId": 33,
     "verein": "Hub Goslar",
     "spieler": 0
-  },
-  {
-    "name": "Hub Hannover II",
-    "ligaTeamId": 28,
-    "verein": "Hub Hannover",
-    "spieler": 10
   },
   {
     "name": "Hub Hannover III",
@@ -99,13 +93,13 @@
     "name": "LoR Open Baden-Württemberg 1",
     "ligaTeamId": 44,
     "verein": "LoR Open Baden-Württemberg",
-    "spieler": 9
+    "spieler": 6
   },
   {
     "name": "LoR Open Baden-Württemberg 2",
     "ligaTeamId": 45,
     "verein": "LoR Open Baden-Württemberg",
-    "spieler": 2
+    "spieler": 1
   },
   {
     "name": "LoR Open Baden-Württemberg Jr. 1",
@@ -123,7 +117,7 @@
     "name": "LoR Open Bayern 1",
     "ligaTeamId": 48,
     "verein": "LoR Open Bayern",
-    "spieler": 1
+    "spieler": 2
   },
   {
     "name": "LoR Open Bayern 2",
@@ -219,7 +213,7 @@
     "name": "LoR Open Hamburg 1",
     "ligaTeamId": 64,
     "verein": "LoR Open Hamburg",
-    "spieler": 2
+    "spieler": 3
   },
   {
     "name": "LoR Open Hamburg 2",
@@ -243,7 +237,7 @@
     "name": "LoR Open Hessen 1",
     "ligaTeamId": 68,
     "verein": "LoR Open Hessen",
-    "spieler": 0
+    "spieler": 5
   },
   {
     "name": "LoR Open Hessen 2",
@@ -291,7 +285,7 @@
     "name": "LoR Open Niedersachsen 1",
     "ligaTeamId": 76,
     "verein": "LoR Open Niedersachsen",
-    "spieler": 5
+    "spieler": 2
   },
   {
     "name": "LoR Open Niedersachsen 2",
@@ -315,19 +309,19 @@
     "name": "LoR Open Nordrhein-Westfalen 1",
     "ligaTeamId": 80,
     "verein": "LoR Open Nordrhein-Westfalen",
-    "spieler": 5
+    "spieler": 6
   },
   {
     "name": "LoR Open Nordrhein-Westfalen 2",
     "ligaTeamId": 81,
     "verein": "LoR Open Nordrhein-Westfalen",
-    "spieler": 2
+    "spieler": 5
   },
   {
     "name": "LoR Open Nordrhein-Westfalen Jr. 1",
     "ligaTeamId": 82,
     "verein": "LoR Open Nordrhein-Westfalen",
-    "spieler": 9
+    "spieler": 8
   },
   {
     "name": "LoR Open Nordrhein-Westfalen Jr. 2",
@@ -375,7 +369,7 @@
     "name": "LoR Open Saarland Jr. 1",
     "ligaTeamId": 90,
     "verein": "LoR Open Saarland",
-    "spieler": 1
+    "spieler": 0
   },
   {
     "name": "LoR Open Saarland Jr. 2",
@@ -459,7 +453,7 @@
     "name": "LoR Open Thüringen 1",
     "ligaTeamId": 104,
     "verein": "LoR Open Thüringen",
-    "spieler": 1
+    "spieler": 2
   },
   {
     "name": "LoR Open Thüringen 2",
@@ -495,13 +489,13 @@
     "name": "SC Langenhagen I",
     "ligaTeamId": 27,
     "verein": "SC Langenhagen",
-    "spieler": 5
+    "spieler": 6
   },
   {
     "name": "SC Langenhagen Jr.",
     "ligaTeamId": 39,
     "verein": "SC Langenhagen",
-    "spieler": 5
+    "spieler": 7
   },
   {
     "name": "SC Victoria Braunschweig I",
@@ -526,6 +520,18 @@
     "ligaTeamId": 4,
     "verein": "SV Innerstetal",
     "spieler": 8
+  },
+  {
+    "name": "SV Innerstetal II",
+    "ligaTeamId": 108,
+    "verein": "SV Innerstetal",
+    "spieler": 2
+  },
+  {
+    "name": "TSV Burgdorf I",
+    "ligaTeamId": 28,
+    "verein": "TSV Burgdorf",
+    "spieler": 9
   },
   {
     "name": "TSV Salzgitter I",

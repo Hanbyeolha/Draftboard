@@ -361,9 +361,14 @@
        braucht: X          bringt den Bedarf aus dem Lagebild mit - dieselbe
                            Regel wie dort "bringen das mit" (strategie.bringt)
        Pro blind           in den Pro-Ligen auf dieser Rolle blind gepickt
-     bedarf: [{achse, wort}] aus dem Lagebild, bringt(champ, achse) -> bool. */
+       passt zu <Plan>     bringt mindestens eine Achse der Comp-Identitaet
+                           (strategie.richtung, 15.11.2026) - dieselbe Regel
+                           wie "bringt X"
+     bedarf: [{achse, wort}] aus dem Lagebild, bringt(champ, achse) -> bool,
+     richtung: strategie.richtung unserer Picks oder null. */
   function laneTabelle({z, rolle, gesperrt, pool, plan, picken, wer, neuZeichnen, noten = null,
-                        mitGrund = false, sortStandard = null, bedarf = [], bringt = null}) {
+                        mitGrund = false, sortStandard = null, bedarf = [], bringt = null,
+                        richtung = null}) {
     const rolleName = ROLES[rolle][0];
     const a = ENGINE.laneAnalyse(liveTeile.quelle, z, rolleName);
     const note = (x) => noten && noten.has(x.champ) ? noten.get(x.champ) : null;
@@ -401,6 +406,7 @@
        roh: (x) => x.allgemein, ordnung: (x) => x.allgemein.value},
     ];
     const st = {filter: "alle", sort: null, vergebene: false, offen: false, lane: false, braucht: [], proBlind: false, typ: null,
+                zumPlan: false,
                 ...(laneStand.get(rolleName + "|" + modus) || {})};
     // Standard: gegen den ersten Lanegegner, sonst Team -> (die Spalte, die
     // alles zusammennimmt). Eine gemerkte Spalte, die es nicht mehr gibt,
@@ -424,6 +430,9 @@
     const bedarfDa = (bedarf || []).filter((b) => b && b.achse && bringt);
     const braucht = (st.braucht || []).filter((a) => bedarfDa.some((b) => b.achse === a));
     const proBlind = (x) => { const v = proVon(x.champ, rolleName); return !!(v && v.blind); };
+    // Welche Achsen der Comp-Identitaet der Kandidat mitbringt.
+    const zumPlan = (x) => richtung && bringt ? richtung.achsen.filter((a) => bringt(x.champ, a.achse)) : [];
+    const planAn = st.zumPlan && !!richtung;
     // AD/AP (22.10.2026): Schadenstyp des Kandidaten auf der Rolle - dieselbe
     // Regel wie "bringt physischen/magischen Schaden" im Lagebild.
     const typVon = (x) => !bringt ? null : bringt(x.champ, "magisch") ? "AP" : bringt(x.champ, "physisch") ? "AD" : null;
@@ -441,6 +450,7 @@
       && (!st.lane || laneStark(x))
       && braucht.every((a) => bringt(x.champ, a))
       && (!st.proBlind || proBlind(x))
+      && (!planAn || zumPlan(x).length > 0)
       && (!st.typ || typVon(x) === st.typ);
     const spalte = spalten.find((s) => s.id === st.sort);
     const zeilen = a.zeilen.filter(passt).sort((x, y) => {
@@ -495,6 +505,11 @@
       return k;
     };
     const eingrenzen = [
+      richtung && bringt ? chip("passt zu " + richtung.wort, planAn, basis.filter((x) => zumPlan(x).length).length,
+        () => setze({zumPlan: !planAn, offen: false}),
+        "Bringt " + richtung.achsen.map((a) => a.wort).join(" oder ") + " – Comp-Identität aus "
+          + richtung.belegt + (richtung.belegt === 1 ? " Pick" : " Picks") + ", Einschätzung"
+          + (richtung.vorschlag ? ", ungeprüft" : "")) : null,
       gegenSpalten.length ? chip("stark in der Lane", st.lane, basis.filter(laneStark).length,
         () => setze({lane: !st.lane, offen: false}),
         "Gegen jeden Lanegegner mindestens 2 Punkte über dem Schnitt aller (wie „stark gegen“)") : null,
@@ -617,13 +632,18 @@
                           title: grund ? x.champ + ": " + grund : null},
           iconUrl(x.champ) ? el("img", {src: iconUrl(x.champ), alt: ""}) : el("span"),
           el("span", {class: "ko-name", role: "cell"}, el("b", {}, x.champ),
-            marken.map((m) => el("span", {class: "cp-plan"}, m))),
+            marken.map((m) => el("span", {class: "cp-plan"}, m)),
+            (() => {
+              const ach = zumPlan(x);
+              return ach.length ? el("span", {class: "lt-zum-plan", title: "zahlt auf " + richtung.wort + " ein"},
+                "\u2713 " + ach.map((a) => a.wort).join(" + ")) : null;
+            })()),
           spalten.map((s) => zelle(s, x)),
           warum,
           pick);
       })));
     if (!zeilen.length) {
-      box.append(el("p", {class: "cp-leer"}, st.lane || braucht.length || st.proBlind || st.typ
+      box.append(el("p", {class: "cp-leer"}, st.lane || braucht.length || st.proBlind || st.typ || planAn
         ? "Kein Champion erfüllt alle gewählten Eingrenzungen – eine davon lösen."
         : st.filter === "pool" ? "Kein Champion aus dem Pool spielt diese Rolle."
         : st.filter === "plan" ? "Im Draftplan steht für diese Rolle nichts." : "Kein freier Champion."));

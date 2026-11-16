@@ -318,6 +318,28 @@ export function strategieAnlegen({quelle, merkmale, comp, heuristik, blind,
                      + Math.round((u.stufe[a] ?? 0) * 100)).join(", ")};
   }
 
+  /* ------------------------------------------------------ Richtung */
+  /* Dieselben Muster wie die Siegbedingung, aber schon ab EINEM Pick: die
+     Richtung, auf die die naechsten Picks einzahlen sollen (Nutzer,
+     15.11.2026: "Vi first, dazu Ambessa, Jhin, Galio"). Offen ist eine
+     tragende Achse unter 0,5 - die sollte ein spaeterer Pick bringen. */
+  function richtung(unsere) {
+    const u = stufen(unsere);
+    if (!u.belegt) return null;
+    const liste = MUSTER.map((m) => {
+      const achsen = m.achsen.map((a) => ({achse: a, wort: ACHSEN_WORT[a],
+        stufe: u.stufe[a] ?? 0, traeger: bisherig(unsere, a)}));
+      return {wort: m.wort, idee: m.idee, achsen,
+              traegt: achsen.reduce((s, a) => s + a.stufe, 0) / achsen.length};
+    }).sort((x, y) => y.traegt - x.traegt);
+    const bestes = liste[0];
+    if (bestes.traegt < STRATEGIE.musterAb) return null;
+    const zweites = liste[1] && liste[1].traegt >= STRATEGIE.musterAb ? liste[1] : null;
+    return {...bestes, offen: bestes.achsen.filter((a) => a.stufe < 0.5),
+            belegt: u.belegt, vorschlag: u.vorschlag, quelle: "heuristik",
+            alternative: zweites ? zweites.wort : null};
+  }
+
   /* ------------------------------------------------ Wert des Wartens */
   /** Fuer eine Rolle: bester Blindpick, bester Erwartungswert, und wie
    *  viel ein bekannter Lanegegner im Mittel dazugaebe. */
@@ -449,7 +471,7 @@ export function strategieAnlegen({quelle, merkmale, comp, heuristik, blind,
     };
   }
 
-  return {lagebild, warten, stufen, bringer, bringt, achsenProfil};
+  return {lagebild, warten, stufen, bringer, bringt, achsenProfil, richtung};
 }
 
 /* Ausgepraegt vor teilweise, Pool vor nicht, auf der Rolle viel gespielt
