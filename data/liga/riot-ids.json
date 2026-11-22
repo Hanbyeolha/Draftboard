@@ -106,12 +106,6 @@
       "verifiziert": false,
       "quelle": "partie"
     },
-    "Phung": {
-      "riotId": "Phung#2404",
-      "rolle": "Jungle",
-      "verifiziert": false,
-      "quelle": "partie"
-    },
     "Zeryn": {
       "riotId": "Zeryn#2307",
       "rolle": "ADC",
@@ -227,11 +221,6 @@
     }
   },
   "Hub Hildesheim Jr.": {
-    "Lekse": {
-      "riotId": "Lekse#EUW",
-      "rolle": "Jungle",
-      "verifiziert": true
-    },
     "Thunder30": {
       "riotId": "Thunder30#EUW",
       "rolle": "Top",
@@ -240,6 +229,21 @@
     "JustJu": {
       "riotId": "JustJu#1829",
       "rolle": "ADC",
+      "verifiziert": true
+    },
+    "Yuro": {
+      "riotId": "Yuro#1570",
+      "rolle": "Mid_sub",
+      "verifiziert": true
+    },
+    "TheSlapdash": {
+      "riotId": "TheSlapdash#EUW",
+      "rolle": "",
+      "verifiziert": true
+    },
+    "Lekse": {
+      "riotId": "Lekse#EUW",
+      "rolle": "Jungle",
       "verifiziert": true
     },
     "Leon": {
@@ -300,11 +304,6 @@
     }
   },
   "LoR Open Bayern 1": {
-    "VYRE": {
-      "riotId": "VYRE#DELTA",
-      "rolle": "",
-      "verifiziert": true
-    },
     "Der Wirt": {
       "riotId": "Der Wirt#JDN",
       "rolle": "",
@@ -319,19 +318,34 @@
     }
   },
   "LoR Open Hamburg 1": {
-    "SBB Impact": {
-      "riotId": "SBB Impact#Coach",
-      "rolle": "",
+    "Impact": {
+      "riotId": "Impact#MID",
+      "rolle": "Mid",
       "verifiziert": true
     },
     "ThisIsBenimaru": {
       "riotId": "ThisIsBenimaru#040",
+      "rolle": "Top",
+      "verifiziert": true
+    },
+    "Lin": {
+      "riotId": "Lin#北方琳",
       "rolle": "",
+      "verifiziert": true
+    },
+    "Lekomio": {
+      "riotId": "Lekomio#073",
+      "rolle": "Jungle",
+      "verifiziert": true
+    },
+    "stompö": {
+      "riotId": "stompö#stomp",
+      "rolle": "Support",
       "verifiziert": true
     },
     "Philmoe": {
       "riotId": "Philmoe#EUW",
-      "rolle": "",
+      "rolle": "ADC",
       "verifiziert": true
     }
   },
@@ -370,6 +384,16 @@
     }
   },
   "LoR Open Niedersachsen 1": {
+    "SVBE Paco2": {
+      "riotId": "SVBE Paco2#svb",
+      "rolle": "",
+      "verifiziert": true
+    },
+    "GartenRettich": {
+      "riotId": "GartenRettich#EUW",
+      "rolle": "",
+      "verifiziert": true
+    },
     "Hubris": {
       "riotId": "Hubris#2012",
       "rolle": "",
@@ -531,6 +555,11 @@
       "rolle": "Mid_sub",
       "verifiziert": true
     },
+    "Timbo": {
+      "riotId": "Timbo#12345",
+      "rolle": "",
+      "verifiziert": true
+    },
     "JackSh3ppard": {
       "riotId": "JackSh3ppard#EUW",
       "rolle": "Mid",
@@ -650,7 +679,7 @@
   "SC Langenhagen Jr.": {
     "Demoo": {
       "riotId": "Demoo#0911",
-      "rolle": "ADC",
+      "rolle": "Jungle",
       "verifiziert": true
     },
     "iNeedMoreBullets": {
@@ -670,12 +699,12 @@
     },
     "Matschi": {
       "riotId": "Matschi#BaoB",
-      "rolle": "Jungle",
+      "rolle": "ADC",
       "verifiziert": true
     },
     "Benxi": {
       "riotId": "Benxi#5324",
-      "rolle": "",
+      "rolle": "Top_sub",
       "verifiziert": true
     },
     "Chaoslime09": {
@@ -853,8 +882,8 @@
       "rolle": "",
       "verifiziert": true
     },
-    "Shin": {
-      "riotId": "Shin#Twink",
+    "Lemà": {
+      "riotId": "Lemà#kuff",
       "rolle": "",
       "verifiziert": true
     }
@@ -865,14 +894,9 @@
       "rolle": "Jungle",
       "verifiziert": true
     },
-    "chungi": {
-      "riotId": "chungi#mybad",
-      "rolle": "Top",
-      "verifiziert": true
-    },
     "Morigren": {
       "riotId": "Morigren#0001",
-      "rolle": "Support_sub",
+      "rolle": "",
       "verifiziert": true
     },
     "KEK Wowpurple": {
@@ -885,9 +909,14 @@
       "rolle": "Jungle_sub",
       "verifiziert": true
     },
+    "Shin": {
+      "riotId": "Shin#Twink",
+      "rolle": "Support",
+      "verifiziert": true
+    },
     "adrXan": {
       "riotId": "adrXan#5275",
-      "rolle": "Top_sub",
+      "rolle": "",
       "verifiziert": true
     },
     "AOM Shadowgream": {
@@ -897,7 +926,7 @@
     },
     "KillMyADC": {
       "riotId": "KillMyADC#EUW10",
-      "rolle": "Support",
+      "rolle": "Top",
       "verifiziert": true
     },
     "Salemx": {
@@ -908,6 +937,12 @@
     "Nyunyuya": {
       "riotId": "Nyunyuya#4242",
       "rolle": "Support",
+      "verifiziert": false,
+      "quelle": "partie"
+    },
+    "chungi": {
+      "riotId": "chungi#mybad",
+      "rolle": "Top",
       "verifiziert": false,
       "quelle": "partie"
     }
@@ -958,8 +993,8 @@
       "rolle": "ADC_sub",
       "verifiziert": true
     },
-    "KAIHUA": {
-      "riotId": "KAIHUA#3406",
+    "TSV KAIHUA": {
+      "riotId": "TSV KAIHUA#3406",
       "rolle": "Support_sub",
       "verifiziert": true
     }

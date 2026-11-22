@@ -63,7 +63,7 @@
     "name": "Hub Hildesheim Jr.",
     "ligaTeamId": 42,
     "verein": "Hub Hildesheim",
-    "spieler": 5
+    "spieler": 7
   },
   {
     "name": "Hub Peine I",
@@ -117,7 +117,7 @@
     "name": "LoR Open Bayern 1",
     "ligaTeamId": 48,
     "verein": "LoR Open Bayern",
-    "spieler": 2
+    "spieler": 1
   },
   {
     "name": "LoR Open Bayern 2",
@@ -213,7 +213,7 @@
     "name": "LoR Open Hamburg 1",
     "ligaTeamId": 64,
     "verein": "LoR Open Hamburg",
-    "spieler": 3
+    "spieler": 6
   },
   {
     "name": "LoR Open Hamburg 2",
@@ -285,7 +285,7 @@
     "name": "LoR Open Niedersachsen 1",
     "ligaTeamId": 76,
     "verein": "LoR Open Niedersachsen",
-    "spieler": 2
+    "spieler": 4
   },
   {
     "name": "LoR Open Niedersachsen 2",
@@ -477,7 +477,7 @@
     "name": "MTV Hattorf I",
     "ligaTeamId": 26,
     "verein": "MTV Hattorf",
-    "spieler": 8
+    "spieler": 9
   },
   {
     "name": "MTV Lichtenberg I",
@@ -532,6 +532,18 @@
     "ligaTeamId": 28,
     "verein": "TSV Burgdorf",
     "spieler": 9
+  },
+  {
+    "name": "TSV Burgdorf II",
+    "ligaTeamId": 110,
+    "verein": "TSV Burgdorf",
+    "spieler": 0
+  },
+  {
+    "name": "TSV Burgdorf Jr.",
+    "ligaTeamId": 109,
+    "verein": "TSV Burgdorf",
+    "spieler": 0
   },
   {
     "name": "TSV Salzgitter I",

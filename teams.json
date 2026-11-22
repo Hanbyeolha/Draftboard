@@ -51,6 +51,11 @@
         "riotId": "Malkas#EUW",
         "role": "TOP",
         "bench": true
+      },
+      {
+        "label": "bandit",
+        "riotId": "bandit#0059",
+        "role": "TOP"
       }
     ],
     "ligaTeamId": 3,
@@ -434,6 +439,12 @@
         "riotId": "KAIHUA#3406",
         "role": "UTILITY",
         "bench": true
+      },
+      {
+        "label": "TSV KAIHUA",
+        "riotId": "TSV KAIHUA#3406",
+        "role": "UTILITY",
+        "bench": true
       }
     ],
     "ligaTeamId": 23
@@ -582,6 +593,11 @@
         "riotId": "RIZIX#EUW",
         "role": "UNKNOWN",
         "bench": false
+      },
+      {
+        "label": "Timbo",
+        "riotId": "Timbo#12345",
+        "role": "UNKNOWN"
       }
     ],
     "ligaTeamId": 26
@@ -910,6 +926,17 @@
         "label": "Leon",
         "riotId": "Leon#22026",
         "role": "MIDDLE"
+      },
+      {
+        "label": "Yuro",
+        "riotId": "Yuro#1570",
+        "role": "MIDDLE",
+        "bench": true
+      },
+      {
+        "label": "TheSlapdash",
+        "riotId": "TheSlapdash#EUW",
+        "role": "UNKNOWN"
       }
     ]
   },
@@ -1150,6 +1177,26 @@
         "label": "ThisIsBenimaru",
         "riotId": "ThisIsBenimaru#040",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "Impact",
+        "riotId": "Impact#MID",
+        "role": "MIDDLE"
+      },
+      {
+        "label": "Lin",
+        "riotId": "Lin#北方琳",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Lekomio",
+        "riotId": "Lekomio#073",
+        "role": "JUNGLE"
+      },
+      {
+        "label": "stompö",
+        "riotId": "stompö#stomp",
+        "role": "UTILITY"
       }
     ]
   },
@@ -1296,6 +1343,16 @@
       {
         "label": "Hubris",
         "riotId": "Hubris#2012",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "SVBE Paco2",
+        "riotId": "SVBE Paco2#svb",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "GartenRettich",
+        "riotId": "GartenRettich#EUW",
         "role": "UNKNOWN"
       }
     ]
@@ -1708,7 +1765,26 @@
         "label": "Shin",
         "riotId": "Shin#Twink",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "Lemà",
+        "riotId": "Lemà#kuff",
+        "role": "UNKNOWN"
       }
     ]
+  },
+  {
+    "team": "TSV Burgdorf II",
+    "region": "euw",
+    "ligaTeamId": 110,
+    "ligaName": "TSV Burgdorf II",
+    "players": []
+  },
+  {
+    "team": "TSV Burgdorf Jr.",
+    "region": "euw",
+    "ligaTeamId": 109,
+    "ligaName": "TSV Burgdorf Jr.",
+    "players": []
   }
 ]

@@ -36653,5 +36653,2827 @@
         "champ": "Shyvana"
       }
     ]
+  },
+  {
+    "series": "Hub Hildesheim Jr. vs SC Langenhagen I - Best-of-3 (17.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-17",
+    "matchId": "EUW1_8049436196",
+    "blue": "Hub Hildesheim Jr.",
+    "red": "SC Langenhagen I",
+    "winner": "SC Langenhagen I",
+    "picks": {
+      "Hub Hildesheim Jr.": [
+        {
+          "role": "TOP",
+          "champ": "Ornn",
+          "player": "Thunder30",
+          "k": 0,
+          "d": 6,
+          "a": 6,
+          "cs": 237,
+          "gold": 10800,
+          "dmg": 25885,
+          "taken": 40868,
+          "vs": 36,
+          "lvl": 18
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Maokai",
+          "player": "Lekse",
+          "k": 3,
+          "d": 7,
+          "a": 7,
+          "cs": 144,
+          "gold": 11200,
+          "dmg": 21027,
+          "taken": 59088,
+          "vs": 36,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Veigar",
+          "player": "Leon",
+          "k": 3,
+          "d": 12,
+          "a": 3,
+          "cs": 192,
+          "gold": 11212,
+          "dmg": 14180,
+          "taken": 36715,
+          "vs": 29,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Corki",
+          "player": "JustJu",
+          "k": 6,
+          "d": 6,
+          "a": 5,
+          "cs": 278,
+          "gold": 18458,
+          "dmg": 32487,
+          "taken": 25141,
+          "vs": 11,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Nami",
+          "player": "TJPeachboy",
+          "k": 2,
+          "d": 7,
+          "a": 7,
+          "cs": 20,
+          "gold": 8947,
+          "dmg": 11506,
+          "taken": 17995,
+          "vs": 90,
+          "lvl": 14
+        }
+      ],
+      "SC Langenhagen I": [
+        {
+          "role": "TOP",
+          "champ": "Cho'Gath",
+          "player": "Benxi",
+          "k": 6,
+          "d": 1,
+          "a": 9,
+          "cs": 268,
+          "gold": 13384,
+          "dmg": 28572,
+          "taken": 41754,
+          "vs": 33,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Skarner",
+          "player": "Rubino",
+          "k": 7,
+          "d": 0,
+          "a": 18,
+          "cs": 246,
+          "gold": 14955,
+          "dmg": 25060,
+          "taken": 25108,
+          "vs": 39,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Viktor",
+          "player": "Chaoslime09",
+          "k": 17,
+          "d": 5,
+          "a": 10,
+          "cs": 225,
+          "gold": 18111,
+          "dmg": 65169,
+          "taken": 22597,
+          "vs": 33,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Lucian",
+          "player": "Matschi",
+          "k": 7,
+          "d": 4,
+          "a": 15,
+          "cs": 180,
+          "gold": 14007,
+          "dmg": 29896,
+          "taken": 28785,
+          "vs": 26,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Milio",
+          "player": "Oryon",
+          "k": 1,
+          "d": 4,
+          "a": 28,
+          "cs": 33,
+          "gold": 10046,
+          "dmg": 8932,
+          "taken": 20900,
+          "vs": 105,
+          "lvl": 14
+        }
+      ]
+    },
+    "bans": {
+      "Hub Hildesheim Jr.": [
+        "Urgot",
+        "Ezreal",
+        "Viego",
+        "Trundle",
+        "Bel'Veth"
+      ],
+      "SC Langenhagen I": [
+        "Shen",
+        "Jax",
+        "Ahri",
+        "Locke",
+        "Vex"
+      ]
+    },
+    "time": "2026-11-17T19:00:00+00:00",
+    "dauer": 2183,
+    "teamStats": {
+      "Hub Hildesheim Jr.": {
+        "tuerme": 2,
+        "drachen": 1,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": false
+      },
+      "SC Langenhagen I": {
+        "tuerme": 10,
+        "drachen": 4,
+        "barone": 2,
+        "herolde": 1,
+        "inhibitoren": 2,
+        "firstBlood": false,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Chaoslime09",
+        "champ": "Viktor"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "Rubino",
+        "champ": "Skarner"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Oryon",
+        "champ": "Milio"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "Oryon",
+        "champ": "Milio"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "JustJu",
+        "champ": "Corki"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Chaoslime09",
+        "champ": "Viktor"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Leon",
+        "champ": "Veigar"
+      }
+    ]
+  },
+  {
+    "series": "AFC1 vs SV Innerstetal - Saison Herbst 2026 - Spieltag 5 (17.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-17",
+    "matchId": "EUW1_8049447689",
+    "blue": "SV Innerstetal",
+    "red": "AFC1",
+    "winner": "SV Innerstetal",
+    "picks": {
+      "SV Innerstetal": [
+        {
+          "role": "TOP",
+          "champ": "Ornn",
+          "player": "Tamashi",
+          "k": 2,
+          "d": 2,
+          "a": 5,
+          "cs": 240,
+          "gold": 11800,
+          "dmg": 13568,
+          "taken": 18181,
+          "vs": 25,
+          "lvl": 18
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Master Yi",
+          "player": "AutoAttackAndy",
+          "k": 3,
+          "d": 1,
+          "a": 2,
+          "cs": 215,
+          "gold": 11369,
+          "dmg": 7119,
+          "taken": 20626,
+          "vs": 46,
+          "lvl": 16
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Lux",
+          "player": "Verveigar",
+          "k": 5,
+          "d": 1,
+          "a": 6,
+          "cs": 205,
+          "gold": 11844,
+          "dmg": 30403,
+          "taken": 8062,
+          "vs": 47,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Tristana",
+          "player": "Rät",
+          "k": 6,
+          "d": 1,
+          "a": 8,
+          "cs": 292,
+          "gold": 16551,
+          "dmg": 24517,
+          "taken": 13400,
+          "vs": 25,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Alistar",
+          "player": "zPiro",
+          "k": 3,
+          "d": 1,
+          "a": 12,
+          "cs": 39,
+          "gold": 9136,
+          "dmg": 6531,
+          "taken": 18213,
+          "vs": 109,
+          "lvl": 13
+        }
+      ],
+      "AFC1": [
+        {
+          "role": "TOP",
+          "champ": "Trundle",
+          "player": "jasxnbrg",
+          "k": 2,
+          "d": 4,
+          "a": 1,
+          "cs": 203,
+          "gold": 9119,
+          "dmg": 13135,
+          "taken": 27380,
+          "vs": 20,
+          "lvl": 16
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Cho'Gath",
+          "player": "HartzFor",
+          "k": 2,
+          "d": 4,
+          "a": 1,
+          "cs": 196,
+          "gold": 9983,
+          "dmg": 11848,
+          "taken": 36771,
+          "vs": 36,
+          "lvl": 14
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Hwei",
+          "player": "Køstja",
+          "k": 1,
+          "d": 3,
+          "a": 2,
+          "cs": 238,
+          "gold": 9456,
+          "dmg": 11660,
+          "taken": 15925,
+          "vs": 15,
+          "lvl": 15
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Sivir",
+          "player": "smiling",
+          "k": 0,
+          "d": 5,
+          "a": 1,
+          "cs": 252,
+          "gold": 10581,
+          "dmg": 8223,
+          "taken": 11952,
+          "vs": 14,
+          "lvl": 13
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Renata Glasc",
+          "player": "Aaghn",
+          "k": 1,
+          "d": 3,
+          "a": 3,
+          "cs": 26,
+          "gold": 6737,
+          "dmg": 3522,
+          "taken": 11844,
+          "vs": 66,
+          "lvl": 12
+        }
+      ]
+    },
+    "bans": {
+      "SV Innerstetal": [
+        "Braum",
+        "Shyvana",
+        "Jarvan IV",
+        "Vi",
+        "Nautilus"
+      ],
+      "AFC1": [
+        "Veigar",
+        "Camille",
+        "Thresh",
+        "Leona",
+        "Nocturne"
+      ]
+    },
+    "time": "2026-11-17T19:46:57.008848+00:00",
+    "dauer": 1703,
+    "teamStats": {
+      "SV Innerstetal": {
+        "tuerme": 9,
+        "drachen": 5,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": true
+      },
+      "AFC1": {
+        "tuerme": 0,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "zPiro",
+        "champ": "Alistar"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "zPiro",
+        "champ": "Alistar"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Rät",
+        "champ": "Tristana"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Verveigar",
+        "champ": "Lux"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Rät",
+        "champ": "Tristana"
+      }
+    ]
+  },
+  {
+    "series": "Hub Hildesheim Jr. vs SC Langenhagen I - Best-of-3 (17.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-17",
+    "matchId": "EUW1_8049525979",
+    "blue": "SC Langenhagen I",
+    "red": "Hub Hildesheim Jr.",
+    "winner": "SC Langenhagen I",
+    "picks": {
+      "SC Langenhagen I": [
+        {
+          "role": "TOP",
+          "champ": "Gwen",
+          "player": "Benxi",
+          "k": 1,
+          "d": 4,
+          "a": 5,
+          "cs": 208,
+          "gold": 11492,
+          "dmg": 24433,
+          "taken": 38392,
+          "vs": 26,
+          "lvl": 18
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Wukong",
+          "player": "Rubino",
+          "k": 4,
+          "d": 1,
+          "a": 10,
+          "cs": 284,
+          "gold": 15081,
+          "dmg": 27237,
+          "taken": 28382,
+          "vs": 47,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Orianna",
+          "player": "Chaoslime09",
+          "k": 18,
+          "d": 0,
+          "a": 6,
+          "cs": 306,
+          "gold": 18848,
+          "dmg": 68991,
+          "taken": 16448,
+          "vs": 36,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Tristana",
+          "player": "Matschi",
+          "k": 4,
+          "d": 4,
+          "a": 9,
+          "cs": 166,
+          "gold": 13329,
+          "dmg": 21417,
+          "taken": 15613,
+          "vs": 37,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Shen",
+          "player": "Oryon",
+          "k": 1,
+          "d": 5,
+          "a": 14,
+          "cs": 23,
+          "gold": 9239,
+          "dmg": 8769,
+          "taken": 18901,
+          "vs": 63,
+          "lvl": 14
+        }
+      ],
+      "Hub Hildesheim Jr.": [
+        {
+          "role": "TOP",
+          "champ": "Dr. Mundo",
+          "player": "Thunder30",
+          "k": 4,
+          "d": 3,
+          "a": 3,
+          "cs": 224,
+          "gold": 11491,
+          "dmg": 32314,
+          "taken": 72363,
+          "vs": 49,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Briar",
+          "player": "Lekse",
+          "k": 4,
+          "d": 6,
+          "a": 4,
+          "cs": 183,
+          "gold": 11234,
+          "dmg": 11619,
+          "taken": 31680,
+          "vs": 37,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Yone",
+          "player": "Leon",
+          "k": 2,
+          "d": 12,
+          "a": 4,
+          "cs": 209,
+          "gold": 10413,
+          "dmg": 16773,
+          "taken": 39968,
+          "vs": 33,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Vayne",
+          "player": "JustJu",
+          "k": 4,
+          "d": 3,
+          "a": 3,
+          "cs": 271,
+          "gold": 13391,
+          "dmg": 21273,
+          "taken": 20116,
+          "vs": 25,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Rakan",
+          "player": "TJPeachboy",
+          "k": 0,
+          "d": 4,
+          "a": 10,
+          "cs": 33,
+          "gold": 8450,
+          "dmg": 6094,
+          "taken": 20377,
+          "vs": 125,
+          "lvl": 14
+        }
+      ]
+    },
+    "bans": {
+      "SC Langenhagen I": [
+        "Jax",
+        "Ahri",
+        "Locke",
+        "Syndra",
+        "Vex"
+      ],
+      "Hub Hildesheim Jr.": [
+        "Viego",
+        "Trundle",
+        "Yunara",
+        "Aurelion Sol",
+        "Ambessa"
+      ]
+    },
+    "time": "2026-11-17T19:53:44.411358+00:00",
+    "dauer": 2138,
+    "teamStats": {
+      "SC Langenhagen I": {
+        "tuerme": 9,
+        "drachen": 3,
+        "barone": 1,
+        "herolde": 0,
+        "inhibitoren": 2,
+        "firstBlood": true,
+        "firstTower": true
+      },
+      "Hub Hildesheim Jr.": {
+        "tuerme": 2,
+        "drachen": 2,
+        "barone": 0,
+        "herolde": 1,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Chaoslime09",
+        "champ": "Orianna"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "Chaoslime09",
+        "champ": "Orianna"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Oryon",
+        "champ": "Shen"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "TJPeachboy",
+        "champ": "Rakan"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Chaoslime09",
+        "champ": "Orianna"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Chaoslime09",
+        "champ": "Orianna"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Rubino",
+        "champ": "Wukong"
+      }
+    ]
+  },
+  {
+    "series": "AFC1 vs SV Innerstetal - Saison Herbst 2026 - Spieltag 5 (17.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-17",
+    "matchId": "EUW1_8049522510",
+    "blue": "SV Innerstetal",
+    "red": "AFC1",
+    "winner": "AFC1",
+    "picks": {
+      "SV Innerstetal": [
+        {
+          "role": "TOP",
+          "champ": "Malphite",
+          "player": "Tamashi",
+          "k": 1,
+          "d": 6,
+          "a": 2,
+          "cs": 206,
+          "gold": 8511,
+          "dmg": 13993,
+          "taken": 19348,
+          "vs": 20,
+          "lvl": 15
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Sejuani",
+          "player": "AutoAttackAndy",
+          "k": 1,
+          "d": 4,
+          "a": 1,
+          "cs": 156,
+          "gold": 8427,
+          "dmg": 7782,
+          "taken": 25891,
+          "vs": 17,
+          "lvl": 13
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Galio",
+          "player": "Verveigar",
+          "k": 1,
+          "d": 6,
+          "a": 1,
+          "cs": 196,
+          "gold": 8392,
+          "dmg": 12037,
+          "taken": 25779,
+          "vs": 22,
+          "lvl": 14
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Corki",
+          "player": "Rät",
+          "k": 1,
+          "d": 5,
+          "a": 1,
+          "cs": 225,
+          "gold": 9782,
+          "dmg": 15028,
+          "taken": 17370,
+          "vs": 17,
+          "lvl": 12
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Nami",
+          "player": "zPiro",
+          "k": 0,
+          "d": 7,
+          "a": 1,
+          "cs": 31,
+          "gold": 5953,
+          "dmg": 6407,
+          "taken": 14989,
+          "vs": 76,
+          "lvl": 10
+        }
+      ],
+      "AFC1": [
+        {
+          "role": "TOP",
+          "champ": "Olaf",
+          "player": "jasxnbrg",
+          "k": 8,
+          "d": 3,
+          "a": 6,
+          "cs": 224,
+          "gold": 12465,
+          "dmg": 19187,
+          "taken": 26214,
+          "vs": 31,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Diana",
+          "player": "HartzFor",
+          "k": 4,
+          "d": 0,
+          "a": 16,
+          "cs": 235,
+          "gold": 12282,
+          "dmg": 18414,
+          "taken": 16718,
+          "vs": 44,
+          "lvl": 16
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Orianna",
+          "player": "Køstja",
+          "k": 4,
+          "d": 0,
+          "a": 14,
+          "cs": 223,
+          "gold": 10968,
+          "dmg": 16504,
+          "taken": 8310,
+          "vs": 18,
+          "lvl": 15
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Xayah",
+          "player": "smiling",
+          "k": 9,
+          "d": 1,
+          "a": 10,
+          "cs": 212,
+          "gold": 13320,
+          "dmg": 24825,
+          "taken": 11287,
+          "vs": 7,
+          "lvl": 14
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Nautilus",
+          "player": "Aaghn",
+          "k": 3,
+          "d": 0,
+          "a": 17,
+          "cs": 31,
+          "gold": 8622,
+          "dmg": 6606,
+          "taken": 11970,
+          "vs": 68,
+          "lvl": 13
+        }
+      ]
+    },
+    "bans": {
+      "SV Innerstetal": [
+        "Braum",
+        "Shyvana",
+        "Jarvan IV",
+        "Rakan",
+        "Leona"
+      ],
+      "AFC1": [
+        "Veigar",
+        "Camille",
+        "Thresh",
+        "Mordekaiser",
+        "Gwen"
+      ]
+    },
+    "time": "2026-11-17T20:32:17.046314+00:00",
+    "dauer": 1558,
+    "teamStats": {
+      "SV Innerstetal": {
+        "tuerme": 1,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 1,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      },
+      "AFC1": {
+        "tuerme": 8,
+        "drachen": 4,
+        "barone": 1,
+        "herolde": 0,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "smiling",
+        "champ": "Xayah"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "HartzFor",
+        "champ": "Diana"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "Køstja",
+        "champ": "Orianna"
+      },
+      {
+        "name": "Der Unsterbliche",
+        "was": "Gewonnen, ohne ein einziges Mal zu sterben.",
+        "wer": "Aaghn",
+        "champ": "Nautilus"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Aaghn",
+        "champ": "Nautilus"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "zPiro",
+        "champ": "Nami"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "HartzFor",
+        "champ": "Diana"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "smiling",
+        "champ": "Xayah"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "jasxnbrg",
+        "champ": "Olaf"
+      }
+    ]
+  },
+  {
+    "series": "AFC1 vs SV Innerstetal - Saison Herbst 2026 - Spieltag 5 (17.11.2026)",
+    "game": 3,
+    "format": "fearless",
+    "date": "2026-11-17",
+    "matchId": "EUW1_8049588677",
+    "blue": "AFC1",
+    "red": "SV Innerstetal",
+    "winner": "AFC1",
+    "picks": {
+      "AFC1": [
+        {
+          "role": "TOP",
+          "champ": "Gangplank",
+          "player": "jasxnbrg",
+          "k": 8,
+          "d": 4,
+          "a": 7,
+          "cs": 392,
+          "gold": 21391,
+          "dmg": 44987,
+          "taken": 26494,
+          "vs": 51,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Amumu",
+          "player": "HartzFor",
+          "k": 3,
+          "d": 6,
+          "a": 17,
+          "cs": 265,
+          "gold": 16062,
+          "dmg": 23184,
+          "taken": 33828,
+          "vs": 70,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Ahri",
+          "player": "Køstja",
+          "k": 5,
+          "d": 3,
+          "a": 15,
+          "cs": 345,
+          "gold": 18918,
+          "dmg": 24746,
+          "taken": 21542,
+          "vs": 36,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Jhin",
+          "player": "smiling",
+          "k": 8,
+          "d": 2,
+          "a": 12,
+          "cs": 389,
+          "gold": 23091,
+          "dmg": 29014,
+          "taken": 15972,
+          "vs": 21,
+          "lvl": 18
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Rakan",
+          "player": "Aaghn",
+          "k": 0,
+          "d": 6,
+          "a": 19,
+          "cs": 44,
+          "gold": 11238,
+          "dmg": 6204,
+          "taken": 26043,
+          "vs": 170,
+          "lvl": 17
+        }
+      ],
+      "SV Innerstetal": [
+        {
+          "role": "TOP",
+          "champ": "Renekton",
+          "player": "Tamashi",
+          "k": 3,
+          "d": 6,
+          "a": 7,
+          "cs": 341,
+          "gold": 16053,
+          "dmg": 14551,
+          "taken": 48600,
+          "vs": 52,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Wukong",
+          "player": "AutoAttackAndy",
+          "k": 6,
+          "d": 7,
+          "a": 12,
+          "cs": 304,
+          "gold": 17140,
+          "dmg": 15466,
+          "taken": 46832,
+          "vs": 72,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Malzahar",
+          "player": "Verveigar",
+          "k": 4,
+          "d": 5,
+          "a": 9,
+          "cs": 353,
+          "gold": 17450,
+          "dmg": 26847,
+          "taken": 21891,
+          "vs": 65,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Ezreal",
+          "player": "Rät",
+          "k": 6,
+          "d": 3,
+          "a": 9,
+          "cs": 405,
+          "gold": 21113,
+          "dmg": 34148,
+          "taken": 21443,
+          "vs": 37,
+          "lvl": 18
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Blitzcrank",
+          "player": "zPiro",
+          "k": 2,
+          "d": 3,
+          "a": 16,
+          "cs": 29,
+          "gold": 10931,
+          "dmg": 9821,
+          "taken": 22619,
+          "vs": 171,
+          "lvl": 15
+        }
+      ]
+    },
+    "bans": {
+      "AFC1": [
+        "Veigar",
+        "Camille",
+        "Thresh",
+        "Gwen",
+        "Mordekaiser"
+      ],
+      "SV Innerstetal": [
+        "Braum",
+        "Shyvana",
+        "Jarvan IV",
+        "Leona",
+        "Illaoi"
+      ]
+    },
+    "time": "2026-11-17T21:36:28.331709+00:00",
+    "dauer": 2676,
+    "teamStats": {
+      "AFC1": {
+        "tuerme": 8,
+        "drachen": 4,
+        "barone": 2,
+        "herolde": 0,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": false
+      },
+      "SV Innerstetal": {
+        "tuerme": 5,
+        "drachen": 3,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "jasxnbrg",
+        "champ": "Gangplank"
+      },
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "smiling",
+        "champ": "Jhin"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Aaghn",
+        "champ": "Rakan"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "zPiro",
+        "champ": "Blitzcrank"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Rät",
+        "champ": "Ezreal"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "jasxnbrg",
+        "champ": "Gangplank"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "smiling",
+        "champ": "Jhin"
+      }
+    ]
+  },
+  {
+    "series": "SSV Remlingen 2 vs TSV Salzgitter - Saison Herbst 2026 - Spieltag 5 (18.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-18",
+    "matchId": "EUW1_8050398815",
+    "blue": "TSV Salzgitter",
+    "red": "SSV Remlingen 2",
+    "winner": "SSV Remlingen 2",
+    "picks": {
+      "TSV Salzgitter": [
+        {
+          "role": "TOP",
+          "champ": "Fiora",
+          "player": "snakegerman",
+          "k": 6,
+          "d": 10,
+          "a": 1,
+          "cs": 250,
+          "gold": 14693,
+          "dmg": 28799,
+          "taken": 45167,
+          "vs": 29,
+          "lvl": 19
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Poppy",
+          "player": "Du hast ne Lux",
+          "k": 2,
+          "d": 9,
+          "a": 9,
+          "cs": 212,
+          "gold": 12491,
+          "dmg": 11673,
+          "taken": 43152,
+          "vs": 56,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Ziggs",
+          "player": "MurphyyLOL",
+          "k": 5,
+          "d": 7,
+          "a": 6,
+          "cs": 293,
+          "gold": 14938,
+          "dmg": 53069,
+          "taken": 25602,
+          "vs": 32,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Tahm Kench",
+          "player": "Clown Angel",
+          "k": 12,
+          "d": 7,
+          "a": 9,
+          "cs": 233,
+          "gold": 18711,
+          "dmg": 41847,
+          "taken": 80163,
+          "vs": 33,
+          "lvl": 17
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Taric",
+          "player": "xHydralisk",
+          "k": 1,
+          "d": 13,
+          "a": 15,
+          "cs": 48,
+          "gold": 10151,
+          "dmg": 6254,
+          "taken": 44308,
+          "vs": 73,
+          "lvl": 15
+        }
+      ],
+      "SSV Remlingen 2": [
+        {
+          "role": "TOP",
+          "champ": "Ornn",
+          "player": "hefenBRO",
+          "k": 2,
+          "d": 8,
+          "a": 16,
+          "cs": 185,
+          "gold": 11791,
+          "dmg": 24913,
+          "taken": 43918,
+          "vs": 25,
+          "lvl": 19
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Vi",
+          "player": "Meister FiTTi",
+          "k": 11,
+          "d": 5,
+          "a": 15,
+          "cs": 291,
+          "gold": 18829,
+          "dmg": 35462,
+          "taken": 39879,
+          "vs": 45,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Syndra",
+          "player": "Discalon",
+          "k": 10,
+          "d": 4,
+          "a": 8,
+          "cs": 271,
+          "gold": 15055,
+          "dmg": 38163,
+          "taken": 27032,
+          "vs": 42,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Xayah",
+          "player": "ChaosIVIaster",
+          "k": 23,
+          "d": 5,
+          "a": 12,
+          "cs": 337,
+          "gold": 23860,
+          "dmg": 90037,
+          "taken": 32961,
+          "vs": 33,
+          "lvl": 18
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Rakan",
+          "player": "KOOOOAHLLLL",
+          "k": 0,
+          "d": 4,
+          "a": 35,
+          "cs": 30,
+          "gold": 12032,
+          "dmg": 15349,
+          "taken": 19711,
+          "vs": 101,
+          "lvl": 17
+        }
+      ]
+    },
+    "bans": {
+      "TSV Salzgitter": [
+        "Malphite",
+        "Vayne",
+        "Kai'Sa",
+        "Xin Zhao",
+        "Gwen"
+      ],
+      "SSV Remlingen 2": [
+        "Xerath",
+        "Caitlyn",
+        "Nautilus",
+        "Bel'Veth",
+        "Yone"
+      ]
+    },
+    "time": "2026-11-18T20:00:11.476868+00:00",
+    "dauer": 2343,
+    "teamStats": {
+      "TSV Salzgitter": {
+        "tuerme": 5,
+        "drachen": 2,
+        "barone": 0,
+        "herolde": 1,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": true
+      },
+      "SSV Remlingen 2": {
+        "tuerme": 11,
+        "drachen": 4,
+        "barone": 2,
+        "herolde": 0,
+        "inhibitoren": 3,
+        "firstBlood": true,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "ChaosIVIaster",
+        "champ": "Xayah"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "KOOOOAHLLLL",
+        "champ": "Rakan"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "KOOOOAHLLLL",
+        "champ": "Rakan"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "ChaosIVIaster",
+        "champ": "Xayah"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "ChaosIVIaster",
+        "champ": "Xayah"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "ChaosIVIaster",
+        "champ": "Xayah"
+      }
+    ]
+  },
+  {
+    "series": "MTV Hattorf vs SSV Remlingen - Saison Herbst 2026 - Spieltag 4 (18.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-18",
+    "matchId": "EUW1_8050430482",
+    "blue": "MTV Hattorf",
+    "red": "SSV Remlingen",
+    "winner": "SSV Remlingen",
+    "picks": {
+      "MTV Hattorf": [
+        {
+          "role": "TOP",
+          "champ": "Ornn",
+          "player": "GeneralKnabe",
+          "k": 0,
+          "d": 6,
+          "a": 3,
+          "cs": 178,
+          "gold": 9117,
+          "dmg": 13428,
+          "taken": 33947,
+          "vs": 25,
+          "lvl": 17
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Vi",
+          "player": "Daddy JosCo",
+          "k": 3,
+          "d": 3,
+          "a": 3,
+          "cs": 205,
+          "gold": 12436,
+          "dmg": 5894,
+          "taken": 18184,
+          "vs": 27,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Annie",
+          "player": "JackSh3ppard",
+          "k": 0,
+          "d": 5,
+          "a": 3,
+          "cs": 179,
+          "gold": 9222,
+          "dmg": 10349,
+          "taken": 15441,
+          "vs": 20,
+          "lvl": 15
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Xayah",
+          "player": "Xîmon",
+          "k": 4,
+          "d": 5,
+          "a": 4,
+          "cs": 316,
+          "gold": 16306,
+          "dmg": 24681,
+          "taken": 16278,
+          "vs": 43,
+          "lvl": 15
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Blitzcrank",
+          "player": "BigMeeks",
+          "k": 1,
+          "d": 5,
+          "a": 5,
+          "cs": 32,
+          "gold": 9047,
+          "dmg": 7043,
+          "taken": 18983,
+          "vs": 77,
+          "lvl": 14
+        }
+      ],
+      "SSV Remlingen": [
+        {
+          "role": "TOP",
+          "champ": "Zaahen",
+          "player": "JaybLm",
+          "k": 9,
+          "d": 2,
+          "a": 4,
+          "cs": 216,
+          "gold": 13963,
+          "dmg": 31353,
+          "taken": 33453,
+          "vs": 30,
+          "lvl": 18
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Lee Sin",
+          "player": "snekvin",
+          "k": 5,
+          "d": 2,
+          "a": 5,
+          "cs": 260,
+          "gold": 13277,
+          "dmg": 7600,
+          "taken": 21483,
+          "vs": 43,
+          "lvl": 16
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Syndra",
+          "player": "Schnallo",
+          "k": 5,
+          "d": 1,
+          "a": 3,
+          "cs": 309,
+          "gold": 14001,
+          "dmg": 20302,
+          "taken": 9338,
+          "vs": 32,
+          "lvl": 17
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Swain",
+          "player": "Weltwunder24",
+          "k": 4,
+          "d": 2,
+          "a": 14,
+          "cs": 266,
+          "gold": 14111,
+          "dmg": 22744,
+          "taken": 18818,
+          "vs": 18,
+          "lvl": 15
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Lulu",
+          "player": "NebelFlasche",
+          "k": 1,
+          "d": 1,
+          "a": 14,
+          "cs": 23,
+          "gold": 8378,
+          "dmg": 1649,
+          "taken": 5410,
+          "vs": 68,
+          "lvl": 13
+        }
+      ]
+    },
+    "bans": {
+      "MTV Hattorf": [],
+      "SSV Remlingen": [
+        "Xerath"
+      ]
+    },
+    "time": "2026-11-18T20:03:22.057683+00:00",
+    "dauer": 1938,
+    "teamStats": {
+      "MTV Hattorf": {
+        "tuerme": 3,
+        "drachen": 1,
+        "barone": 1,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      },
+      "SSV Remlingen": {
+        "tuerme": 9,
+        "drachen": 4,
+        "barone": 0,
+        "herolde": 1,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": true
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "JaybLm",
+        "champ": "Zaahen"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Weltwunder24",
+        "champ": "Swain"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "NebelFlasche",
+        "champ": "Lulu"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "BigMeeks",
+        "champ": "Blitzcrank"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Xîmon",
+        "champ": "Xayah"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "JaybLm",
+        "champ": "Zaahen"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "NebelFlasche",
+        "champ": "Lulu"
+      }
+    ]
+  },
+  {
+    "series": "SSV Remlingen 2 vs TSV Salzgitter - Saison Herbst 2026 - Spieltag 5 (18.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-18",
+    "matchId": "EUW1_8050480740",
+    "blue": "TSV Salzgitter",
+    "red": "SSV Remlingen 2",
+    "winner": "TSV Salzgitter",
+    "picks": {
+      "TSV Salzgitter": [
+        {
+          "role": "TOP",
+          "champ": "Sion",
+          "player": "snakegerman",
+          "k": 0,
+          "d": 1,
+          "a": 4,
+          "cs": 209,
+          "gold": 9536,
+          "dmg": 14055,
+          "taken": 19878,
+          "vs": 22,
+          "lvl": 16
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Nocturne",
+          "player": "Du hast ne Lux",
+          "k": 4,
+          "d": 3,
+          "a": 11,
+          "cs": 171,
+          "gold": 10930,
+          "dmg": 15879,
+          "taken": 28007,
+          "vs": 17,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Orianna",
+          "player": "TSV KAIHUA",
+          "k": 8,
+          "d": 4,
+          "a": 7,
+          "cs": 185,
+          "gold": 11694,
+          "dmg": 16530,
+          "taken": 15060,
+          "vs": 20,
+          "lvl": 15
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Jinx",
+          "player": "Clown Angel",
+          "k": 9,
+          "d": 2,
+          "a": 5,
+          "cs": 188,
+          "gold": 13202,
+          "dmg": 20813,
+          "taken": 13227,
+          "vs": 15,
+          "lvl": 13
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Leona",
+          "player": "xHydralisk",
+          "k": 3,
+          "d": 2,
+          "a": 11,
+          "cs": 39,
+          "gold": 8431,
+          "dmg": 4651,
+          "taken": 14288,
+          "vs": 51,
+          "lvl": 12
+        }
+      ],
+      "SSV Remlingen 2": [
+        {
+          "role": "TOP",
+          "champ": "Garen",
+          "player": "hefenBRO",
+          "k": 0,
+          "d": 1,
+          "a": 1,
+          "cs": 208,
+          "gold": 7692,
+          "dmg": 7203,
+          "taken": 19520,
+          "vs": 26,
+          "lvl": 16
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Jarvan IV",
+          "player": "Meister FiTTi",
+          "k": 5,
+          "d": 6,
+          "a": 3,
+          "cs": 169,
+          "gold": 10534,
+          "dmg": 10316,
+          "taken": 23250,
+          "vs": 28,
+          "lvl": 13
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Xerath",
+          "player": "Discalon",
+          "k": 5,
+          "d": 7,
+          "a": 2,
+          "cs": 152,
+          "gold": 9228,
+          "dmg": 17510,
+          "taken": 16052,
+          "vs": 24,
+          "lvl": 13
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Yunara",
+          "player": "ChaosIVIaster",
+          "k": 1,
+          "d": 5,
+          "a": 3,
+          "cs": 196,
+          "gold": 9736,
+          "dmg": 13592,
+          "taken": 16481,
+          "vs": 15,
+          "lvl": 12
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Lulu",
+          "player": "KOOOOAHLLLL",
+          "k": 1,
+          "d": 5,
+          "a": 5,
+          "cs": 26,
+          "gold": 6715,
+          "dmg": 8396,
+          "taken": 12700,
+          "vs": 53,
+          "lvl": 11
+        }
+      ]
+    },
+    "bans": {
+      "TSV Salzgitter": [
+        "Kai'Sa",
+        "Twitch",
+        "Viktor",
+        "Xin Zhao",
+        "Malphite"
+      ],
+      "SSV Remlingen 2": [
+        "Caitlyn",
+        "Darius",
+        "Nautilus",
+        "Aatrox",
+        "Bel'Veth"
+      ]
+    },
+    "time": "2026-11-18T20:40:02.116565+00:00",
+    "dauer": 1503,
+    "teamStats": {
+      "TSV Salzgitter": {
+        "tuerme": 9,
+        "drachen": 1,
+        "barone": 1,
+        "herolde": 0,
+        "inhibitoren": 1,
+        "firstBlood": false,
+        "firstTower": true
+      },
+      "SSV Remlingen 2": {
+        "tuerme": 2,
+        "drachen": 3,
+        "barone": 0,
+        "herolde": 1,
+        "inhibitoren": 0,
+        "firstBlood": true,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Clown Angel",
+        "champ": "Jinx"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "Du hast ne Lux",
+        "champ": "Nocturne"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "xHydralisk",
+        "champ": "Leona"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "KOOOOAHLLLL",
+        "champ": "Lulu"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "snakegerman",
+        "champ": "Sion"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Clown Angel",
+        "champ": "Jinx"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Discalon",
+        "champ": "Xerath"
+      }
+    ]
+  },
+  {
+    "series": "MTV Hattorf vs SSV Remlingen - Saison Herbst 2026 - Spieltag 4 (18.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-18",
+    "matchId": "EUW1_8050487339",
+    "blue": "SSV Remlingen",
+    "red": "MTV Hattorf",
+    "winner": "SSV Remlingen",
+    "picks": {
+      "SSV Remlingen": [
+        {
+          "role": "TOP",
+          "champ": "Gnar",
+          "player": "JaybLm",
+          "k": 2,
+          "d": 5,
+          "a": 8,
+          "cs": 288,
+          "gold": 15105,
+          "dmg": 23841,
+          "taken": 39560,
+          "vs": 25,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Jarvan IV",
+          "player": "snekvin",
+          "k": 4,
+          "d": 4,
+          "a": 16,
+          "cs": 260,
+          "gold": 16333,
+          "dmg": 16412,
+          "taken": 29529,
+          "vs": 51,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Viktor",
+          "player": "Schnallo",
+          "k": 8,
+          "d": 2,
+          "a": 12,
+          "cs": 327,
+          "gold": 17678,
+          "dmg": 32637,
+          "taken": 12604,
+          "vs": 38,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Jinx",
+          "player": "Weltwunder24",
+          "k": 12,
+          "d": 5,
+          "a": 10,
+          "cs": 335,
+          "gold": 21550,
+          "dmg": 47967,
+          "taken": 26055,
+          "vs": 26,
+          "lvl": 18
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Milio",
+          "player": "NebelFlasche",
+          "k": 1,
+          "d": 3,
+          "a": 22,
+          "cs": 28,
+          "gold": 11250,
+          "dmg": 3442,
+          "taken": 11686,
+          "vs": 107,
+          "lvl": 16
+        }
+      ],
+      "MTV Hattorf": [
+        {
+          "role": "TOP",
+          "champ": "Malphite",
+          "player": "GeneralKnabe",
+          "k": 1,
+          "d": 7,
+          "a": 4,
+          "cs": 267,
+          "gold": 12246,
+          "dmg": 10770,
+          "taken": 41332,
+          "vs": 39,
+          "lvl": 19
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Amumu",
+          "player": "Daddy JosCo",
+          "k": 2,
+          "d": 5,
+          "a": 14,
+          "cs": 226,
+          "gold": 13774,
+          "dmg": 12697,
+          "taken": 36391,
+          "vs": 30,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Vex",
+          "player": "JackSh3ppard",
+          "k": 3,
+          "d": 4,
+          "a": 6,
+          "cs": 297,
+          "gold": 13704,
+          "dmg": 16071,
+          "taken": 21132,
+          "vs": 29,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Yunara",
+          "player": "Xîmon",
+          "k": 12,
+          "d": 4,
+          "a": 4,
+          "cs": 462,
+          "gold": 23853,
+          "dmg": 41623,
+          "taken": 28425,
+          "vs": 36,
+          "lvl": 18
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Seraphine",
+          "player": "BigMeeks",
+          "k": 1,
+          "d": 7,
+          "a": 15,
+          "cs": 35,
+          "gold": 10007,
+          "dmg": 9890,
+          "taken": 26146,
+          "vs": 94,
+          "lvl": 16
+        }
+      ]
+    },
+    "bans": {
+      "SSV Remlingen": [
+        "Xerath",
+        "Caitlyn",
+        "Malzahar",
+        "Yuumi",
+        "Cho'Gath"
+      ],
+      "MTV Hattorf": [
+        "Vladimir",
+        "Mordekaiser",
+        "Sylas",
+        "Ambessa",
+        "Ahri"
+      ]
+    },
+    "time": "2026-11-18T21:10:03.018272+00:00",
+    "dauer": 2372,
+    "teamStats": {
+      "SSV Remlingen": {
+        "tuerme": 11,
+        "drachen": 3,
+        "barone": 3,
+        "herolde": 1,
+        "inhibitoren": 5,
+        "firstBlood": true,
+        "firstTower": true
+      },
+      "MTV Hattorf": {
+        "tuerme": 4,
+        "drachen": 3,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Weltwunder24",
+        "champ": "Jinx"
+      },
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "Xîmon",
+        "champ": "Yunara"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "NebelFlasche",
+        "champ": "Milio"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "NebelFlasche",
+        "champ": "Milio"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Xîmon",
+        "champ": "Yunara"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "Weltwunder24",
+        "champ": "Jinx"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "snekvin",
+        "champ": "Jarvan IV"
+      }
+    ]
+  },
+  {
+    "series": "SSV Remlingen 2 vs TSV Salzgitter - Saison Herbst 2026 - Spieltag 5 (18.11.2026)",
+    "game": 3,
+    "format": "fearless",
+    "date": "2026-11-18",
+    "matchId": "EUW1_8050562461",
+    "blue": "SSV Remlingen 2",
+    "red": "TSV Salzgitter",
+    "winner": "SSV Remlingen 2",
+    "picks": {
+      "SSV Remlingen 2": [
+        {
+          "role": "TOP",
+          "champ": "Nasus",
+          "player": "hefenBRO",
+          "k": 6,
+          "d": 4,
+          "a": 5,
+          "cs": 195,
+          "gold": 12493,
+          "dmg": 20166,
+          "taken": 42516,
+          "vs": 24,
+          "lvl": 18
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Shyvana",
+          "player": "Meister FiTTi",
+          "k": 5,
+          "d": 1,
+          "a": 8,
+          "cs": 255,
+          "gold": 13533,
+          "dmg": 13821,
+          "taken": 17891,
+          "vs": 35,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "LeBlanc",
+          "player": "Discalon",
+          "k": 3,
+          "d": 5,
+          "a": 5,
+          "cs": 163,
+          "gold": 9489,
+          "dmg": 15591,
+          "taken": 17561,
+          "vs": 28,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Twitch",
+          "player": "ChaosIVIaster",
+          "k": 15,
+          "d": 5,
+          "a": 5,
+          "cs": 211,
+          "gold": 18020,
+          "dmg": 33499,
+          "taken": 16513,
+          "vs": 10,
+          "lvl": 15
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Braum",
+          "player": "KOOOOAHLLLL",
+          "k": 0,
+          "d": 1,
+          "a": 18,
+          "cs": 18,
+          "gold": 8699,
+          "dmg": 7075,
+          "taken": 14169,
+          "vs": 48,
+          "lvl": 14
+        }
+      ],
+      "TSV Salzgitter": [
+        {
+          "role": "TOP",
+          "champ": "Briar",
+          "player": "Would love Some",
+          "k": 1,
+          "d": 9,
+          "a": 6,
+          "cs": 182,
+          "gold": 9021,
+          "dmg": 24896,
+          "taken": 33592,
+          "vs": 34,
+          "lvl": 15
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Sylas",
+          "player": "Du hast ne Lux",
+          "k": 9,
+          "d": 6,
+          "a": 3,
+          "cs": 188,
+          "gold": 13461,
+          "dmg": 22324,
+          "taken": 33930,
+          "vs": 28,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Lissandra",
+          "player": "TSV KAIHUA",
+          "k": 0,
+          "d": 3,
+          "a": 7,
+          "cs": 211,
+          "gold": 9381,
+          "dmg": 15327,
+          "taken": 14670,
+          "vs": 33,
+          "lvl": 15
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Senna",
+          "player": "Clown Angel",
+          "k": 5,
+          "d": 6,
+          "a": 4,
+          "cs": 173,
+          "gold": 11092,
+          "dmg": 13354,
+          "taken": 18396,
+          "vs": 20,
+          "lvl": 13
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Seraphine",
+          "player": "Triplos",
+          "k": 1,
+          "d": 5,
+          "a": 8,
+          "cs": 45,
+          "gold": 8033,
+          "dmg": 7070,
+          "taken": 15036,
+          "vs": 47,
+          "lvl": 13
+        }
+      ]
+    },
+    "bans": {
+      "SSV Remlingen 2": [
+        "Caitlyn",
+        "Shen",
+        "Nautilus",
+        "Aatrox",
+        "Yone"
+      ],
+      "TSV Salzgitter": [
+        "Azir",
+        "Kai'Sa",
+        "Bard",
+        "Soraka",
+        "Corki"
+      ]
+    },
+    "time": "2026-11-18T21:40:01.343741+00:00",
+    "dauer": 1775,
+    "teamStats": {
+      "SSV Remlingen 2": {
+        "tuerme": 8,
+        "drachen": 4,
+        "barone": 2,
+        "herolde": 0,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": true
+      },
+      "TSV Salzgitter": {
+        "tuerme": 2,
+        "drachen": 0,
+        "barone": 0,
+        "herolde": 1,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "ChaosIVIaster",
+        "champ": "Twitch"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "KOOOOAHLLLL",
+        "champ": "Braum"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "KOOOOAHLLLL",
+        "champ": "Braum"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Meister FiTTi",
+        "champ": "Shyvana"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "ChaosIVIaster",
+        "champ": "Twitch"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "ChaosIVIaster",
+        "champ": "Twitch"
+      }
+    ]
+  },
+  {
+    "series": "Hub Hildesheim Jr. vs TSV Salzgitter Jr. - Best-of-3 (21.11.2026)",
+    "game": 1,
+    "format": "fearless",
+    "date": "2026-11-21",
+    "matchId": "EUW1_8053308716",
+    "blue": "TSV Salzgitter Jr.",
+    "red": "Hub Hildesheim Jr.",
+    "winner": "TSV Salzgitter Jr.",
+    "picks": {
+      "TSV Salzgitter Jr.": [
+        {
+          "role": "TOP",
+          "champ": "Renekton",
+          "player": "ComerzBank",
+          "k": 17,
+          "d": 5,
+          "a": 11,
+          "cs": 231,
+          "gold": 18167,
+          "dmg": 52219,
+          "taken": 46685,
+          "vs": 27,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Lillia",
+          "player": "Vxmpire",
+          "k": 3,
+          "d": 6,
+          "a": 8,
+          "cs": 202,
+          "gold": 12549,
+          "dmg": 13835,
+          "taken": 31766,
+          "vs": 30,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Malzahar",
+          "player": "Merometh",
+          "k": 9,
+          "d": 5,
+          "a": 8,
+          "cs": 288,
+          "gold": 16098,
+          "dmg": 40925,
+          "taken": 21598,
+          "vs": 20,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Lucian",
+          "player": "Apfelsapft",
+          "k": 3,
+          "d": 5,
+          "a": 11,
+          "cs": 228,
+          "gold": 14186,
+          "dmg": 20077,
+          "taken": 24118,
+          "vs": 14,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Nami",
+          "player": "haechanic",
+          "k": 1,
+          "d": 5,
+          "a": 16,
+          "cs": 36,
+          "gold": 9090,
+          "dmg": 8001,
+          "taken": 21739,
+          "vs": 87,
+          "lvl": 14
+        }
+      ],
+      "Hub Hildesheim Jr.": [
+        {
+          "role": "TOP",
+          "champ": "Tahm Kench",
+          "player": "Thunder30",
+          "k": 3,
+          "d": 11,
+          "a": 11,
+          "cs": 117,
+          "gold": 9906,
+          "dmg": 23707,
+          "taken": 54185,
+          "vs": 41,
+          "lvl": 16
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Evelynn",
+          "player": "Lekse",
+          "k": 5,
+          "d": 8,
+          "a": 6,
+          "cs": 171,
+          "gold": 11586,
+          "dmg": 15341,
+          "taken": 27546,
+          "vs": 34,
+          "lvl": 15
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Sylas",
+          "player": "Yuro",
+          "k": 4,
+          "d": 6,
+          "a": 9,
+          "cs": 191,
+          "gold": 10730,
+          "dmg": 18484,
+          "taken": 36805,
+          "vs": 43,
+          "lvl": 16
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Varus",
+          "player": "JustJu",
+          "k": 10,
+          "d": 5,
+          "a": 4,
+          "cs": 266,
+          "gold": 15527,
+          "dmg": 25831,
+          "taken": 16292,
+          "vs": 20,
+          "lvl": 16
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Zyra",
+          "player": "TJPeachboy",
+          "k": 4,
+          "d": 3,
+          "a": 15,
+          "cs": 69,
+          "gold": 11456,
+          "dmg": 33322,
+          "taken": 19747,
+          "vs": 103,
+          "lvl": 15
+        }
+      ]
+    },
+    "bans": {
+      "TSV Salzgitter Jr.": [
+        "Ahri",
+        "Caitlyn",
+        "Thresh",
+        "Orianna",
+        "Yorick"
+      ],
+      "Hub Hildesheim Jr.": [
+        "Briar",
+        "Seraphine",
+        "Mordekaiser",
+        "Syndra",
+        "Sett"
+      ]
+    },
+    "time": "2026-11-21T19:00:00+00:00",
+    "dauer": 2081,
+    "teamStats": {
+      "TSV Salzgitter Jr.": {
+        "tuerme": 9,
+        "drachen": 3,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": true
+      },
+      "Hub Hildesheim Jr.": {
+        "tuerme": 3,
+        "drachen": 2,
+        "barone": 0,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "ComerzBank",
+        "champ": "Renekton"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "haechanic",
+        "champ": "Nami"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "TJPeachboy",
+        "champ": "Zyra"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Merometh",
+        "champ": "Malzahar"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "ComerzBank",
+        "champ": "Renekton"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "ComerzBank",
+        "champ": "Renekton"
+      }
+    ]
+  },
+  {
+    "series": "Hub Hildesheim Jr. vs TSV Salzgitter Jr. - Best-of-3 (21.11.2026)",
+    "game": 2,
+    "format": "fearless",
+    "date": "2026-11-21",
+    "matchId": "EUW1_8053370954",
+    "blue": "TSV Salzgitter Jr.",
+    "red": "Hub Hildesheim Jr.",
+    "winner": "TSV Salzgitter Jr.",
+    "picks": {
+      "TSV Salzgitter Jr.": [
+        {
+          "role": "TOP",
+          "champ": "Yone",
+          "player": "ComerzBank",
+          "k": 13,
+          "d": 6,
+          "a": 9,
+          "cs": 296,
+          "gold": 19561,
+          "dmg": 57502,
+          "taken": 44266,
+          "vs": 40,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Briar",
+          "player": "Vxmpire",
+          "k": 7,
+          "d": 8,
+          "a": 8,
+          "cs": 216,
+          "gold": 15254,
+          "dmg": 22931,
+          "taken": 41607,
+          "vs": 18,
+          "lvl": 18
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Ekko",
+          "player": "Merometh",
+          "k": 9,
+          "d": 2,
+          "a": 6,
+          "cs": 289,
+          "gold": 15917,
+          "dmg": 31090,
+          "taken": 30976,
+          "vs": 28,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Kai'Sa",
+          "player": "Apfelsapft",
+          "k": 4,
+          "d": 4,
+          "a": 12,
+          "cs": 286,
+          "gold": 17276,
+          "dmg": 30051,
+          "taken": 19455,
+          "vs": 8,
+          "lvl": 18
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Lulu",
+          "player": "haechanic",
+          "k": 0,
+          "d": 9,
+          "a": 14,
+          "cs": 27,
+          "gold": 9287,
+          "dmg": 6387,
+          "taken": 23162,
+          "vs": 100,
+          "lvl": 15
+        }
+      ],
+      "Hub Hildesheim Jr.": [
+        {
+          "role": "TOP",
+          "champ": "Sett",
+          "player": "Thunder30",
+          "k": 6,
+          "d": 6,
+          "a": 11,
+          "cs": 214,
+          "gold": 13630,
+          "dmg": 35716,
+          "taken": 49378,
+          "vs": 43,
+          "lvl": 20
+        },
+        {
+          "role": "JUNGLE",
+          "champ": "Xin Zhao",
+          "player": "Lekse",
+          "k": 4,
+          "d": 8,
+          "a": 10,
+          "cs": 227,
+          "gold": 13323,
+          "dmg": 16410,
+          "taken": 49624,
+          "vs": 40,
+          "lvl": 17
+        },
+        {
+          "role": "MIDDLE",
+          "champ": "Viktor",
+          "player": "Yuro",
+          "k": 5,
+          "d": 8,
+          "a": 10,
+          "cs": 306,
+          "gold": 14939,
+          "dmg": 28728,
+          "taken": 25187,
+          "vs": 23,
+          "lvl": 18
+        },
+        {
+          "role": "BOTTOM",
+          "champ": "Vayne",
+          "player": "JustJu",
+          "k": 9,
+          "d": 4,
+          "a": 8,
+          "cs": 263,
+          "gold": 17486,
+          "dmg": 20030,
+          "taken": 22060,
+          "vs": 23,
+          "lvl": 17
+        },
+        {
+          "role": "UTILITY",
+          "champ": "Neeko",
+          "player": "TJPeachboy",
+          "k": 5,
+          "d": 7,
+          "a": 13,
+          "cs": 62,
+          "gold": 11227,
+          "dmg": 27066,
+          "taken": 28543,
+          "vs": 111,
+          "lvl": 15
+        }
+      ]
+    },
+    "bans": {
+      "TSV Salzgitter Jr.": [
+        "Ahri",
+        "Caitlyn",
+        "Pyke",
+        "Yorick",
+        "Syndra"
+      ],
+      "Hub Hildesheim Jr.": [
+        "Jax",
+        "Olaf",
+        "Seraphine",
+        "Mordekaiser",
+        "Veigar"
+      ]
+    },
+    "time": "2026-11-21T19:44:53.689609+00:00",
+    "dauer": 2257,
+    "teamStats": {
+      "TSV Salzgitter Jr.": {
+        "tuerme": 8,
+        "drachen": 2,
+        "barone": 1,
+        "herolde": 1,
+        "inhibitoren": 1,
+        "firstBlood": true,
+        "firstTower": true
+      },
+      "Hub Hildesheim Jr.": {
+        "tuerme": 5,
+        "drachen": 3,
+        "barone": 1,
+        "herolde": 0,
+        "inhibitoren": 0,
+        "firstBlood": false,
+        "firstTower": false
+      }
+    },
+    "auszeichnungen": [
+      {
+        "name": "Killdemon",
+        "was": "Die meisten Kills im Spiel.",
+        "wer": "ComerzBank",
+        "champ": "Yone"
+      },
+      {
+        "name": "Schutzpatron",
+        "was": "Die meisten Assists im Spiel.",
+        "wer": "haechanic",
+        "champ": "Lulu"
+      },
+      {
+        "name": "Allsehendes Auge",
+        "was": "Der beste Vision-Score im Spiel.",
+        "wer": "TJPeachboy",
+        "champ": "Neeko"
+      },
+      {
+        "name": "Erntemeister",
+        "was": "Die meisten Vasallen und Monster im Spiel.",
+        "wer": "Yuro",
+        "champ": "Viktor"
+      },
+      {
+        "name": "Verwüster",
+        "was": "Der meiste Schaden an Champions im Spiel.",
+        "wer": "ComerzBank",
+        "champ": "Yone"
+      },
+      {
+        "name": "Blutzoll",
+        "was": "Den ersten Kill des Spiels geholt.",
+        "wer": "Vxmpire",
+        "champ": "Briar"
+      }
+    ]
   }
 ]
