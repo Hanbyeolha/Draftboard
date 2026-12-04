@@ -59,6 +59,14 @@ SPLASH_PX = 560
 SPLASH_Q = 72
 SPLASH_URL = ("https://ddragon.leagueoflegends.com/cdn/img/champion/splash/"
               "{key}_0.jpg")
+# Ladebild-Karten (hochkant, 308 x 560 im Original) fuer die Kartenreihe der
+# Solo Queue - fuer ALLE Champions, denn empfohlen werden kann jeder. Halbe
+# Breite reicht: gezeigt werden sie rund 100 px breit.
+KARTE_CACHE = ROOT / "data" / "karten"
+KARTE_PX = 154
+KARTE_Q = 70
+KARTE_URL = ("https://ddragon.leagueoflegends.com/cdn/img/champion/loading/"
+             "{key}_0.jpg")
 
 ROLE_ORDER = ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY", "UNKNOWN"]
 # Reihenfolge der Championtabellen-Spalten in den Rohdaten (siehe extract.js).
@@ -434,38 +442,39 @@ def draft_daten(neu=False):
             "schaden": schaden, "zeit": zeit}
 
 
-def embed_splashes(champs, icons):
-    """Splash-Art der uebergebenen Champions einbetten.
+def embed_splashes(champs, icons, cache=SPLASH_CACHE, url_muster=SPLASH_URL,
+                   px=SPLASH_PX, q=SPLASH_Q, wort="Splash"):
+    """Splash-Art (oder Ladebild-Karten) der uebergebenen Champions einbetten.
 
-    Geholt wird nur, was wirklich gebraucht wird: der meistgespielte Champion
+    Splash: nur, was wirklich gebraucht wird - der meistgespielte Champion
     je Spieler. Ohne Pillow wird nicht verkleinert - dann lieber gar kein
-    Splash als eine 13-MB-Datei."""
+    Bild als eine 13-MB-Datei."""
     if not champs:
         return {}
     try:
         from PIL import Image
     except ImportError:
-        print("  Splash: Pillow fehlt - uebersprungen "
+        print(f"  {wort}: Pillow fehlt - uebersprungen "
               "(pip install pillow, dann neu bauen)")
         return {}
-    SPLASH_CACHE.mkdir(parents=True, exist_ok=True)
+    cache.mkdir(parents=True, exist_ok=True)
     out, geholt, fehler = {}, 0, []
     for champ in sorted(champs):
         key = icons.get(champ)
         if not key:
             continue
-        pfad = SPLASH_CACHE / f"{key}-{SPLASH_PX}.webp"
+        pfad = cache / f"{key}-{px}.webp"
         if not pfad.exists():
-            url = SPLASH_URL.format(key=key)
+            url = url_muster.format(key=key)
             try:
                 anfrage = urllib.request.Request(
                     url, headers={"User-Agent": "Mozilla/5.0"})
                 roh = urllib.request.urlopen(anfrage, timeout=30).read()
                 bild = Image.open(io.BytesIO(roh)).convert("RGB")
-                hoehe = round(bild.height * SPLASH_PX / bild.width)
-                bild = bild.resize((SPLASH_PX, hoehe), Image.LANCZOS)
+                hoehe = round(bild.height * px / bild.width)
+                bild = bild.resize((px, hoehe), Image.LANCZOS)
                 puffer = io.BytesIO()
-                bild.save(puffer, "WEBP", quality=SPLASH_Q, method=6)
+                bild.save(puffer, "WEBP", quality=q, method=6)
                 pfad.write_bytes(puffer.getvalue())
                 geholt += 1
             except (urllib.error.HTTPError, urllib.error.URLError, OSError,
@@ -475,9 +484,9 @@ def embed_splashes(champs, icons):
         out[champ] = ("data:image/webp;base64,"
                       + base64.b64encode(pfad.read_bytes()).decode("ascii"))
     gesamt = sum(len(v) for v in out.values()) // 1024
-    print(f"  Splash: {len(out)} eingebettet ({geholt} neu geladen, {gesamt} KB)")
+    print(f"  {wort}: {len(out)} eingebettet ({geholt} neu geladen, {gesamt} KB)")
     for f in fehler[:5]:
-        print(f"    ! kein Splash fuer {f}")
+        print(f"    ! kein {wort} fuer {f}")
     return out
 
 
@@ -1236,6 +1245,9 @@ def build(embed=False, pages=False, draftgap_neu=False):
         # Splash nur fuer die Champions, die als Kopfbild gebraucht werden -
         # der meistgespielte je Spieler.
         data["splashData"] = embed_splashes(top_champions(teams), icons)
+        # Ladebild-Karten fuer jeden Champion: die Kartenreihe der Solo Queue.
+        data["kartenData"] = embed_splashes(list(icons), icons, KARTE_CACHE, KARTE_URL,
+                                            KARTE_PX, KARTE_Q, "Karten")
         # Matchups und Synergien fuer den Draft-Berater.
         draft = draft_daten(neu=draftgap_neu)
         if draft:

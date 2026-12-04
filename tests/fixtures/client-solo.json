@@ -1,0 +1,51 @@
+{
+  "_hinweis": "Erfundener Ranked-Champ-Select in der Form der LCU-Schnittstelle, nur fuer tests/client_test.py und tests/ui_client.py.",
+  "namen": {"266": "Aatrox", "254": "Vi", "58": "Renekton", "104": "Graves", "517": "Sylas",
+            "157": "Yasuo", "238": "Zed", "412": "Thresh", "222": "Jinx", "103": "Ahri",
+            "61": "Orianna", "145": "Kai'Sa", "111": "Nautilus", "64": "Lee Sin"},
+  "gameflow": {"phase": "ChampSelect", "gameData": {"isCustomGame": false, "queue": {"id": 420}}},
+  "session": {
+    "localPlayerCellId": 1,
+    "isCustomGame": false,
+    "timer": {"phase": "BAN_PICK"},
+    "myTeam": [
+      {"cellId": 0, "team": 1, "assignedPosition": "top", "championId": 266, "championPickIntent": 0, "gameName": "", "tagLine": ""},
+      {"cellId": 1, "team": 1, "assignedPosition": "jungle", "championId": 254, "championPickIntent": 0, "gameName": "HartzFor", "tagLine": "EUW"},
+      {"cellId": 2, "team": 1, "assignedPosition": "middle", "championId": 0, "championPickIntent": 103, "gameName": "", "tagLine": ""},
+      {"cellId": 3, "team": 1, "assignedPosition": "bottom", "championId": 0, "championPickIntent": 0, "gameName": "smiling", "tagLine": "LUSQ"},
+      {"cellId": 4, "team": 1, "assignedPosition": "utility", "championId": 0, "championPickIntent": 0, "gameName": "", "tagLine": ""}
+    ],
+    "theirTeam": [
+      {"cellId": 5, "team": 2, "championId": 58},
+      {"cellId": 6, "team": 2, "championId": 104},
+      {"cellId": 7, "team": 2, "championId": 0},
+      {"cellId": 8, "team": 2, "championId": 0},
+      {"cellId": 9, "team": 2, "championId": 0}
+    ],
+    "actions": [
+      [
+        {"actorCellId": 0, "type": "ban", "championId": 157, "completed": true, "isAllyAction": true},
+        {"actorCellId": 1, "type": "ban", "championId": 238, "completed": true, "isAllyAction": true},
+        {"actorCellId": 2, "type": "ban", "championId": 0, "completed": true, "isAllyAction": true},
+        {"actorCellId": 3, "type": "ban", "championId": 412, "completed": true, "isAllyAction": true},
+        {"actorCellId": 4, "type": "ban", "championId": 222, "completed": true, "isAllyAction": true},
+        {"actorCellId": 5, "type": "ban", "championId": 103, "completed": true, "isAllyAction": false},
+        {"actorCellId": 6, "type": "ban", "championId": 61, "completed": true, "isAllyAction": false},
+        {"actorCellId": 7, "type": "ban", "championId": 145, "completed": true, "isAllyAction": false},
+        {"actorCellId": 8, "type": "ban", "championId": 111, "completed": true, "isAllyAction": false},
+        {"actorCellId": 9, "type": "ban", "championId": 64, "completed": true, "isAllyAction": false}
+      ],
+      [{"actorCellId": -1, "type": "ten_bans_reveal", "championId": 0, "completed": true, "isAllyAction": false}],
+      [{"actorCellId": 0, "type": "pick", "championId": 266, "completed": true, "isAllyAction": true}],
+      [
+        {"actorCellId": 5, "type": "pick", "championId": 58, "completed": true, "isAllyAction": false},
+        {"actorCellId": 6, "type": "pick", "championId": 104, "completed": true, "isAllyAction": false}
+      ],
+      [
+        {"actorCellId": 1, "type": "pick", "championId": 254, "completed": false, "isAllyAction": true},
+        {"actorCellId": 2, "type": "pick", "championId": 0, "completed": false, "isAllyAction": true}
+      ],
+      [{"actorCellId": 7, "type": "pick", "championId": 517, "completed": false, "isAllyAction": false}]
+    ]
+  }
+}

@@ -685,6 +685,10 @@
       + "Winraten laut DraftGap, Matchups und Duos der letzten 30 Tage. Sortiert wird bei wenigen Spielen "
       + "zum Schnitt hin bereinigt – darum steht nicht immer die höchste Zahl oben."
       + (PRO ? " " + proQuelle() : "")));
+    // Fuer die Kartenreihe (ui/live/karten.js): dieselbe gefilterte und
+    // sortierte Liste, die die Tabelle zeigt - ungekuerzt.
+    box.zeilen = zeilen;
+    box.sortWort = spalte.wort;
     return box;
   }
 

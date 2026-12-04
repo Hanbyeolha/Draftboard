@@ -120,13 +120,7 @@
 
   // Ein Gegnerpick landet auf der Rolle, die der Champion am meisten spielt
   // und die bei ihnen noch offen ist - korrigierbar im Teamfeld.
-  function cpGegnerRolle(champ) {
-    const offen = cpOffen("gegner");
-    const moeglich = ENGINE.moeglicheRollen(DRAFT, champ)
-      .map((x) => ROLES.findIndex(([r]) => r === x.rolle));
-    const i = moeglich.find((j) => offen.includes(j));
-    return i !== undefined ? i : offen.length ? offen[0] : null;
-  }
+  const cpGegnerRolle = (champ) => clientRolleRaten(liveStand, "gegner", champ);
 
   function cpHinweis(text) {
     const z = document.querySelector("#live-draft .cp-hinweis");
@@ -306,37 +300,34 @@
     return feld;
   }
 
-  function cpTeam(seite, a, aktiveRolle) {
-    const eigen = seite === "eigen";
-    const name = eigen ? team.team : (liveGegnerName() || "Gegner");
+  /* Beide Teams als Karten (ui/live/karten.js, Nutzer 04.12.2026). Die
+     Bans stehen schon in der Spielstand-Leiste - hier nur zum Aendern. */
+  function cpDraftbild(a = ENGINE.ablauf(liveZustand()), aktiveRolle = cpRolle()) {
     const s = a.schritt;
-    const amZug = s && cpSeiteUI(s.seite) === seite;
-    return el("section", {class: "cp-team " + seite + (amZug ? " am-zug" : ""), "aria-label": name},
-      el("div", {class: "cp-team-kopf"}, el("h3", {class: "cp-team-name"}, name), liveBesetzungZurueck(seite)),
-      el("div", {class: "cp-picks"}, ROLES.map(([wert, wort], i) => {
-        const champ = liveStand.picks[seite][i];
-        const aktiv = eigen && i === aktiveRolle && s && s.wir && s.art === "pick";
-        const sp = liveSpielerVon(seite, i);
-        return el("div", {class: "cp-slot" + (aktiv ? " aktiv" : "") + (champ ? " belegt" : ""),
-                          style: aktiv ? "--cp-rolle: var(" + CP_ROLLE_VAR[wert] + ")" : null},
-          el("span", {class: "cp-rolle"}, wort),
-          cpFeld(seite, "picks", i, wort),
-          // Wer spielt die Rolle - waehlbar wie in der klassischen Ansicht
-          // (Wechsel, Rollentausch); ohne bekannte Mannschaft leer.
-          (() => {
-            const wahl = liveWahl(seite, i);
-            return wahl.tagName === "SELECT" ? el("span", {class: "cp-wer"}, wahl)
-              : el("span", {class: "cp-wer"}, sp ? sp.label : "");
-          })());
-      })),
-      // Die Bans stehen oben in der Spielstand-Leiste; hier nur zum Aendern.
-      el("details", {class: "cp-bans"},
-        el("summary", {class: "cp-klein"}, "Bans \u00e4ndern"),
-        el("div", {class: "cp-bans-felder"},
-          [0, 1, 2, 3, 4].map((i) => cpFeld(seite, "bans", i, "Ban " + (i + 1))))),
-      // Spielplan unter den Teams (Wunsch des Nutzers, 20.10.2026): bei uns
-      // wie wir gewinnen und wie wir skalieren, beim Gegner die Lanes, seine
-      // groesste Gefahr und unser Bedarf.
+    const hover = clientHover();
+    const seite = (sei) => {
+      const eigen = sei === "eigen";
+      return draftbildSeite({
+        seite: sei + (s && cpSeiteUI(s.seite) === sei ? " am-zug" : ""),
+        name: eigen ? team.team : (liveGegnerName() || "Gegner"),
+        kopf: [liveBesetzungZurueck(sei)], banIcons: false,
+        banFelder: [0, 1, 2, 3, 4].map((i) => cpFeld(sei, "bans", i, "Ban " + (i + 1))),
+        slots: ROLES.map(([wert, wort], i) => {
+          const wahl = liveWahl(sei, i);
+          const sp = liveSpielerVon(sei, i);
+          return {wert, wort, champ: liveStand.picks[sei][i], hover: eigen ? hover[i] : null,
+                  feld: cpFeld(sei, "picks", i, wort),
+                  wer: wahl.tagName === "SELECT" ? wahl : sp ? sp.label : null,
+                  klassen: eigen && i === aktiveRolle && s && s.wir && s.art === "pick" ? "aktiv" : ""};
+        })});
+    };
+    return draftbild("cp-draftbild", seite("eigen"), seite("gegner"));
+  }
+
+  // Links und rechts nur noch der Spielplan - die Picks stehen im Draftbild.
+  function cpTeam(seite) {
+    const eigen = seite === "eigen";
+    return el("section", {class: "cp-team " + seite, "aria-label": eigen ? "Spielplan " + team.team : "Spielplan Gegner"},
       eigen ? cpSpielplanWir() : cpSpielplanSie());
   }
 
@@ -555,38 +546,11 @@
   }
 
   function cpTier1(r, v, rolle) {
-    const src = iconUrl(r.champion);
-    const picken = cpTasteAn(el("button", {class: "cp-picken", type: "button"}, r.champion + " picken"), 1);
-    picken.addEventListener("click", () => cpPicken(r.champion, rolle));
-    const splash = SPLASH[r.champion];
-    const marke = ["Empfehlung", v.pool ? "Pool" : null,
-                   v.plan ? (v.plan === "blind" ? "Plan: blind" : "Plan: gerne") : null].filter(Boolean).join(" \u00b7 ");
-    return el("article", {class: "cp-tier1" + (ENGINE.merkStatus(cpMerkliste(), r.champion) === "SHORTLISTED" ? " gemerkt" : ""),
-                          "data-champ": r.champion},
-      el("div", {class: "cp-held" + (splash ? " mit-splash" : ""),
-                 style: splash ? "--cp-splash: url(" + JSON.stringify(splash) + ")" : null},
-        el("div", {class: "cp-held-text"},
-          el("span", {class: "cp-klein cp-held-marke"}, marke),
-          el("div", {class: "cp-tier1-kopf"},
-            !splash && src ? el("img", {class: "cp-bild-gross", src, alt: ""}) : null,
-            el("div", {class: "cp-tier1-name"}, el("strong", {}, r.champion)),
-            el("span", {class: "cp-score", title: "Note · Entscheidungswert "
-                        + (v.entscheidung === null ? "–" : Math.round(v.entscheidung))}, String(r.score))),
-          cpChanceNach(r.champion, rolle),
-          (() => {
-            // Pro-Picks (pro.py): nur Anzeige, die Note rechnet sie nicht mit.
-            if (!PRO) return null;
-            const x = proVon(r.champion, ROLES[rolle][0]);
-            return el("span", {class: "cp-held-pro", title: proTitel(r.champion, ROLES[rolle][0])},
-              x ? "Pro " + proFenster() + ": " + x.picks + "× gepickt, " + x.blind + "× blind"
-                : "Pro " + proFenster() + ": nicht auf " + ROLES[rolle][1] + " gepickt");
-          })(),
-          v.gruende.length ? el("ul", {class: "cp-gruende"},
-            v.gruende.slice(0, 4).map((g) => el("li", {}, cpIcon("haken"), el("span", {}, g)))) : null,
-          v.risiken.length ? el("p", {class: "cp-risiko"}, v.risiken[0]) : null,
-          el("div", {class: "cp-aktionen"}, picken, cpMerkKnoepfe(r.champion))),
-        cpWerte(v)),
-      wrBlock(cpWr(r.champion, rolle), ROLES[rolle][1]),
+    return el("article", {class: "cp-tier1 kompakt" + (ENGINE.merkStatus(cpMerkliste(), r.champion) === "SHORTLISTED"
+                                                     ? " gemerkt" : ""), "data-champ": r.champion},
+      el("span", {class: "cp-klein"}, ["Empfehlung", v.pool ? "Pool" : null,
+        v.plan ? (v.plan === "blind" ? "Plan: blind" : "Plan: gerne") : null].filter(Boolean).join(" · ")),
+      cpZeile(r, v, rolle, {taste: 1}),
       cpDanach(r));
   }
 
@@ -1048,6 +1012,12 @@
       const e = cpEmpfehlungen(rolle);
       const plan = cpPlan(rolle);
       if (plan) box.append(plan);
+      // Die Tabelle zuerst bauen: die Kartenreihe oben zeigt ihre Liste.
+      const konter = cpKonter(rolle, e.liste);
+      const sp = liveSpielerVon("eigen", rolle), pool = poolVon(sp);
+      box.append(kartenAusTabelle(konter[0], {jetzt: liveDraftChance(cpZustandJetzt || liveZustand()),
+        noten: new Map(e.liste.map((r) => [r.champion, {score: r.score, grund: e.ansicht(r).gruende[0] || null}])),
+        pool: (c) => !!(pool && pool.has(c)), picken: (c) => cpPicken(c, rolle)}));
       if (e.t1) box.append(cpTier1(e.t1, e.ansicht(e.t1), rolle));
       else box.append(zustandsHinweis("leer", "Keine Empfehlung",
         "Für " + ROLES[rolle][1] + " ist jeder bewertete Champion gesperrt, vergeben oder verworfen. "
@@ -1055,7 +1025,7 @@
       if (e.t2.length) box.append(el("div", {class: "cp-tier2"},
         el("span", {class: "cp-klein"}, "Starke Alternativen"),
         e.t2.map((r, i) => cpZeile(r, e.ansicht(r), rolle, {taste: i + 2}))));
-      box.append(...cpKonter(rolle, e.liste));
+      box.append(...konter);
       // Taste 5 erreicht die erste weitere Option und klappt sie dafuer auf.
       if (e.t3.length) box.append(el("details", {class: "cp-tier3"},
         el("summary", {}, "Weitere Optionen (" + e.t3.length + ")"),
@@ -1206,7 +1176,8 @@
         return st;
       })(),
       cpIdentitaetZeile(),
-      el("div", {class: "cp-buehne"}, cpTeam("eigen", a, rolle), cpMitte(a), cpTeam("gegner", a, null)),
+      cpDraftbild(a, rolle),
+      el("div", {class: "cp-buehne"}, cpTeam("eigen"), cpMitte(a), cpTeam("gegner")),
       el("div", {class: "ld-protokoll"})].filter(Boolean));
     liveBanListeZeichnen();
     liveProtokollZeichnen();

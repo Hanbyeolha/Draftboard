@@ -51,11 +51,6 @@
         "riotId": "Malkas#EUW",
         "role": "TOP",
         "bench": true
-      },
-      {
-        "label": "bandit",
-        "riotId": "bandit#0059",
-        "role": "TOP"
       }
     ],
     "ligaTeamId": 3,
@@ -198,6 +193,17 @@
         "label": "AFC Captain Hook",
         "riotId": "AFC Captain Hook#AFC",
         "role": "UTILITY"
+      },
+      {
+        "label": "CyerDerZerstörer",
+        "riotId": "CyerDerZerstörer#EUW",
+        "role": "TOP",
+        "bench": true
+      },
+      {
+        "label": "AFC ライト",
+        "riotId": "AFC ライト#Kira",
+        "role": "MIDDLE"
       }
     ]
   },
@@ -371,9 +377,25 @@
         "label": "DerNahlecker",
         "riotId": "DerNahlecker#EUW",
         "role": "TOP"
+      },
+      {
+        "label": "Yokai",
+        "riotId": "Yokai#Gay",
+        "role": "UTILITY"
+      },
+      {
+        "label": "MinMaxxMyAass",
+        "riotId": "MinMaxxMyAass#8882",
+        "role": "BOTTOM"
+      },
+      {
+        "label": "Settisfyer",
+        "riotId": "Settisfyer#ASH",
+        "role": "TOP"
       }
     ],
-    "ligaTeamId": 1
+    "ligaTeamId": 111,
+    "ligaName": "SV Innerstetal Jr."
   },
   {
     "team": "TSV Salzgitter",
@@ -445,6 +467,11 @@
         "riotId": "TSV KAIHUA#3406",
         "role": "UTILITY",
         "bench": true
+      },
+      {
+        "label": "ComerzBank",
+        "riotId": "ComerzBank#Rusia",
+        "role": "TOP"
       }
     ],
     "ligaTeamId": 23
@@ -542,6 +569,16 @@
         "label": "Gambler",
         "riotId": "Gambler#243",
         "role": "JUNGLE"
+      },
+      {
+        "label": "fuzzer pro",
+        "riotId": "fuzzer pro#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "lanino",
+        "riotId": "lanino#EUW",
+        "role": "UNKNOWN"
       }
     ],
     "ligaName": "Braunschweig eSports e.V. I",
@@ -598,6 +635,12 @@
         "label": "Timbo",
         "riotId": "Timbo#12345",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "Lazer Lennart ",
+        "riotId": "Lazer Lennart #EUW",
+        "role": "TOP",
+        "bench": true
       }
     ],
     "ligaTeamId": 26
@@ -886,6 +929,16 @@
         "label": "Oryon",
         "riotId": "Oryon#sup",
         "role": "UTILITY"
+      },
+      {
+        "label": "9393",
+        "riotId": "9393#5282",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "NikmanPlay",
+        "riotId": "NikmanPlay#12345",
+        "role": "UNKNOWN"
       }
     ]
   },
@@ -993,6 +1046,12 @@
         "label": "xN1NJ4",
         "riotId": "xN1NJ4#N1NJ4",
         "role": "JUNGLE"
+      },
+      {
+        "label": "Lobby Admin",
+        "riotId": "Lobby Admin#Ars",
+        "role": "BOTTOM",
+        "bench": true
       }
     ]
   },
@@ -1362,7 +1421,18 @@
     "region": "euw",
     "ligaTeamId": 77,
     "ligaName": "LoR Open Niedersachsen 2",
-    "players": []
+    "players": [
+      {
+        "label": "Bliss31",
+        "riotId": "Bliss31#Neon",
+        "role": "TOP"
+      },
+      {
+        "label": "PUNJABI MC",
+        "riotId": "PUNJABI MC#EUW",
+        "role": "MIDDLE"
+      }
+    ]
   },
   {
     "team": "LoR Open Niedersachsen Jr. 1",
@@ -1747,6 +1817,11 @@
         "label": "Vxmpire",
         "riotId": "Vxmpire#Curse",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "snakegerman",
+        "riotId": "snakegerman#EUW",
+        "role": "TOP"
       }
     ]
   },
@@ -1769,6 +1844,16 @@
       {
         "label": "Lemà",
         "riotId": "Lemà#kuff",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Eule1",
+        "riotId": "Eule1#EUW",
+        "role": "UNKNOWN"
+      },
+      {
+        "label": "Dazorax",
+        "riotId": "Dazorax#CANT",
         "role": "UNKNOWN"
       }
     ]

@@ -514,8 +514,7 @@ input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); ou
 .so-einst-inhalt label { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
 .so-einst-inhalt p { margin: 0; }
 
-.so-buehne { display: grid; gap: 1rem; align-items: start;
-             grid-template-columns: minmax(14rem, 17rem) minmax(0, 1fr) minmax(14rem, 17rem); }
+.so-buehne { display: grid; gap: 1rem; align-items: start; grid-template-columns: minmax(0, 1fr); }
 .so-team { display: flex; flex-direction: column; gap: 0.6rem; padding: 0.8rem;
            border: 1px solid var(--border); border-radius: var(--radius-sm);
            background: var(--surface); }
@@ -555,6 +554,97 @@ input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); ou
 .so-hinweis:empty { display: none; }
 
 .so-mitte { display: flex; flex-direction: column; gap: 0.7rem; min-width: 0; }
+
+/* Kartenansicht (04.12.2026, "wie DPM"; ui/live/karten.js). Text auf
+   Bildern: feste helle Schrift auf dunklem Verlauf, in beiden Themes
+   gleich lesbar. Leere Karten haben kein Bild und nehmen die Theme-Farben. */
+.db-reihe { display: flex; flex-direction: column; gap: 0.35rem; min-width: 0; }
+.db-karten { display: flex; gap: 0.5rem; overflow-x: auto; padding-bottom: 0.2rem; }
+.db-karte { position: relative; flex: 0 0 6.6rem; aspect-ratio: 154 / 280; padding: 0;
+            border: 1px solid var(--border-strong); border-radius: var(--radius-sm); overflow: hidden;
+            background: #10141b; cursor: pointer; color: #f2f5f9; text-align: left; }
+.db-karte img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.db-karte:hover, .db-karte:focus-visible { border-color: var(--eigen); outline: 2px solid var(--eigen); outline-offset: 1px; }
+.db-karte:first-child { border-color: var(--eigen); }
+.db-karte-delta { position: absolute; top: 0.35rem; left: 50%; transform: translateX(-50%);
+                  padding: 0.05rem 0.4rem; border-radius: 2px; background: rgb(0 0 0 / 0.78);
+                  font-family: Rajdhani, Archivo, sans-serif; font-size: 1.15rem; font-weight: 700;
+                  font-variant-numeric: tabular-nums; line-height: 1.2; }
+.db-karte-delta.plus { color: #46cf8b; }
+.db-karte-delta.minus { color: #ff8f8f; }
+.db-karte-delta.null { color: #d5dbe4; }
+.db-karte-fuss { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column;
+                 gap: 0.1rem; padding: 1.4rem 0.4rem 0.35rem;
+                 background: linear-gradient(to top, rgb(0 0 0 / 0.92) 55%, transparent); }
+.db-karte-name { font-size: 0.8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.db-karte-zeile { display: flex; align-items: baseline; justify-content: space-between; gap: 0.3rem; }
+.db-karte-note { font-family: Rajdhani, Archivo, sans-serif; font-size: 1.05rem; font-weight: 700;
+                 color: #d5dbe4; font-variant-numeric: tabular-nums; }
+.db-karte-note.gut { color: #ffb37d; }
+.db-karte-note.sehrgut { color: #46cf8b; }
+.db-karte-pool { font-size: 0.58rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #ffb37d; }
+.db-quelle { margin: 0; font-size: 0.7rem; color: var(--ink-faint); }
+
+.db-bild { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.db-seite { display: flex; flex-direction: column; gap: 0.45rem; min-width: 0; }
+.db-kopf { display: flex; align-items: center; gap: 0.6rem; min-height: 1.6rem; }
+.db-name { margin: 0; font-family: Rajdhani, Archivo, sans-serif; font-size: 1.05rem;
+           letter-spacing: 0.06em; text-transform: uppercase; }
+.db-seite.eigen .db-name { color: var(--eigen); }
+.db-seite.gegner .db-name { color: var(--gegner); }
+.db-seite.gegner .db-kopf { flex-direction: row-reverse; }
+.db-bans { display: flex; gap: 0.2rem; margin-left: auto; }
+.db-seite.gegner .db-bans { margin-left: 0; margin-right: auto; }
+.db-bans img, .db-ban-leer { width: 24px; height: 24px; border-radius: 2px; }
+.db-bans img { filter: grayscale(1); opacity: 0.85; }
+.db-ban-leer { border: 1px dashed var(--border-strong); }
+.db-slots { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.35rem; }
+/* Der Gegner gespiegelt, wie im Client: Top ganz aussen. */
+.db-seite.gegner .db-slots { direction: rtl; }
+.db-seite.gegner .db-slot { direction: ltr; }
+.db-slot { position: relative; aspect-ratio: 154 / 230; border-radius: var(--radius-sm); overflow: hidden;
+           background: #10141b; border: 1px solid var(--border); color: #f2f5f9; }
+.db-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.db-slot.leer { background: var(--surface-sunk); border-style: dashed; color: var(--ink); }
+.db-slot.hover .db-art { opacity: 0.45; }
+.db-slot.ich, .db-slot.fuer { border-color: var(--eigen); box-shadow: inset 0 0 0 1px var(--eigen); }
+.db-slot.lane { border-color: var(--gegner); box-shadow: inset 0 0 0 1px var(--gegner); }
+.db-slot.aktiv { border-color: var(--jetzt); box-shadow: inset 0 0 0 2px var(--jetzt); }
+.db-rolle { position: absolute; top: 0.3rem; left: 0.3rem; padding: 0 0.3rem; border-radius: 2px;
+            background: rgb(0 0 0 / 0.72); color: #f2f5f9; font-size: 0.58rem; font-weight: 700;
+            letter-spacing: 0.08em; text-transform: uppercase; box-shadow: inset 2px 0 0 var(--db-rolle); }
+.db-slot.leer .db-rolle { background: none; color: var(--ink-muted); }
+.db-fuss { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; gap: 0.1rem;
+           padding: 1.3rem 0.3rem 0.3rem; background: linear-gradient(to top, rgb(0 0 0 / 0.9) 60%, transparent); }
+.db-slot.leer .db-fuss { background: none; }
+/* Das Feld zum Eintragen liegt in der Karte: ohne Kasten, bis man es anfasst. */
+.db-fuss .champ-field { display: block; min-width: 0; }
+.db-fuss .champ-field .preview { display: none; }
+.db-fuss .champ-field input { width: 100%; min-width: 0; padding: 0.1rem 0.2rem; border: 1px solid transparent;
+                              border-radius: 2px; background: transparent; color: inherit;
+                              font-weight: 700; font-size: 0.82rem; }
+.db-fuss .champ-field input::placeholder { color: #c3cad6; font-weight: 600; }
+.db-slot.leer .db-fuss .champ-field input { border-color: var(--border); background: var(--surface); }
+.db-slot.leer .db-fuss .champ-field input::placeholder { color: var(--ink-muted); }
+.db-fuss .champ-field input:focus { border-color: var(--accent); background: #10141b; color: #f2f5f9; outline: none; }
+.db-wer { font-size: 0.66rem; color: #c3cad6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.db-slot.leer .db-wer { color: var(--ink-muted); }
+.db-wer select { width: 100%; padding: 0 0.1rem; font: inherit; font-size: 0.68rem; border: 0; border-radius: 2px;
+                 background: rgb(0 0 0 / 0.55); color: #f2f5f9; }
+.db-wer select option { background: var(--surface); color: var(--ink); }
+.db-slot.leer .db-wer select { background: var(--surface); color: var(--ink); border: 1px solid var(--border); }
+.db-bans-aendern summary { cursor: pointer; }
+.db-seite.gegner .db-bans-aendern { text-align: right; }
+.db-bans-felder { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.25rem; margin-top: 0.3rem; }
+.db-bans-felder .champ-field { display: flex; align-items: center; gap: 0.15rem; min-width: 0; }
+.db-bans-felder .champ-field input { flex: 1 1 0; width: 0; min-width: 0; font-size: 0.72rem; padding: 0.15rem 0.25rem; }
+.db-bans-felder .preview img { width: 18px; height: 18px; }
+.db-bans-felder .preview:empty { display: none; }
+.db-hinweis { font-size: 0.72rem; color: var(--warn); }
+.db-hinweis:empty { display: none; }
+@media (max-width: 760px) {
+  .db-bild { grid-template-columns: 1fr; }
+}
 .so-modus { display: flex; align-items: baseline; justify-content: space-between; gap: 0.6rem; }
 .so-modus-text { font-size: 0.78rem; font-weight: 600; color: var(--ink-muted); }
 .so-modus.counter .so-modus-text { color: var(--good-klein); }
@@ -1415,6 +1505,9 @@ input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); ou
 .cp-tier1 .wr-schnitt { display: block; }
 .cp-tier1 > .wr-block .wr-quelle { padding: 0.35rem 1rem 0; }
 .cp-tier1 > .cp-danach { padding: 0.55rem 1rem 0.8rem; }
+/* Seit 04.12.2026 nur noch eine Zeile - die Karten oben zeigen das Bild. */
+.cp-tier1.kompakt { padding: 0.55rem 0.8rem 0; gap: 0.3rem; }
+.cp-tier1.kompakt > .cp-danach { padding: 0 0 0.6rem; }
 
 /* Alternativen als drei Karten */
 .cp-tier2 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; }
@@ -5181,6 +5274,7 @@ details.entry > *:not(summary) { margin-top: 0.7rem; }
   //@ui live/draft.js
   //@ui zustaende.js
   //@ui live/winrate.js
+  //@ui live/karten.js
   //@ui live/cockpit.js
   //@ui review/plan-ist.js
   function renderPlan() {
@@ -5571,6 +5665,7 @@ details.entry > *:not(summary) { margin-top: 0.7rem; }
   }
 
   //@ui live/solo.js
+  //@ui live/client.js
   //@ui scout/einschaetzung.js
   //@ui scout/zahlen.js
   //@ui scout/filter.js

@@ -60,19 +60,19 @@ def main():
 
         # Cockpit: Spielerwahl je Rolle und Wechsel zuruecksetzen
         print("Cockpit")
-        wahl = p.locator(".cp-team.eigen .cp-wer select")
+        wahl = p.locator(".cp-draftbild .db-seite.eigen .db-wer select")
         pruefe(p.locator("#live-draft .cp-buehne").count() == 1, "das Cockpit steht genau einmal da")
         pruefe(wahl.count() == 5, f"unsere 5 Rollen mit Spielerwahl ({wahl.count()})")
-        pruefe(p.locator(".cp-team.gegner .cp-wer select").count() == 5, "Gegner (gescoutet) ebenso")
+        pruefe(p.locator(".cp-draftbild .db-seite.gegner .db-wer select").count() == 5, "Gegner (gescoutet) ebenso")
         optionen = wahl.nth(2).evaluate("(s) => [...s.options].map((o) => o.value)")
         andere = [o for o in optionen if o and o != wahl.nth(2).input_value()]
         if andere:
             wahl.nth(2).select_option(andere[-1])
             p.wait_for_timeout(900)
-            pruefe(p.locator(".cp-team.eigen .ld-besetzung-zurueck").count() == 1, "Wechsel: Zuruecksetzen erscheint")
-            p.click(".cp-team.eigen .ld-besetzung-zurueck")
+            pruefe(p.locator(".cp-draftbild .db-seite.eigen .ld-besetzung-zurueck").count() == 1, "Wechsel: Zuruecksetzen erscheint")
+            p.click(".cp-draftbild .db-seite.eigen .ld-besetzung-zurueck")
             p.wait_for_timeout(900)
-            pruefe(p.locator(".cp-team.eigen .ld-besetzung-zurueck").count() == 0, "zurueckgesetzt")
+            pruefe(p.locator(".cp-draftbild .db-seite.eigen .ld-besetzung-zurueck").count() == 0, "zurueckgesetzt")
 
         # Animation nur fuer Neues
         p.fill("#cp-eingabe-feld", "Zed")

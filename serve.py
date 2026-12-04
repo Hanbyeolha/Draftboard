@@ -8,8 +8,12 @@ Terminalbefehl.
     python serve.py                # startet und oeffnet den Browser
     python serve.py --port 8765
     python serve.py --no-open      # ohne Browser
+    pythonw serve.py --app         # eigenes Fenster, ohne Konsole; endet,
+                                   # wenn das Fenster drei Minuten zu ist
+    python serve.py --client-fixture tests/fixtures/client-solo.json
 
-Bequemer: "Draftboard starten.cmd" doppelklicken.
+Bequemer: "Draftboard starten.cmd" doppelklicken, oder einmal
+"python app_verknuepfung.py" - dann startet ein Symbol auf dem Desktop die App.
 
 Erreichbar ist der Server nur von diesem Rechner. Die Datei zum Weitergeben
 entsteht weiterhin unter out/ - die laeuft bei den Mitspielern ohne alles.
@@ -26,10 +30,12 @@ import re
 import subprocess
 import sys
 import threading
+import time
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 import build
+import client
 
 ROOT = pathlib.Path(__file__).parent
 # Nur diese beiden Dateien darf die Seite beschreiben.
@@ -46,6 +52,14 @@ REGIONS = {"euw", "eune", "na", "kr", "jp", "oce", "br", "las", "lan",
 # Lauf die aelteren Seasons der anderen Dateien beim Zusammenfuehren.
 QUEUE_SEASONS = "33,31,29"
 MAX_BODY = 4 * 1024 * 1024
+# App-Modus: ohne Anfrage so lange, dann ist das Fenster zu. Das Board fragt
+# jede Sekunde (ui/live/client.js); ein minimiertes Fenster drosselt
+# der Browser auf einmal pro Minute - daher drei Minuten Luft.
+APP_RUHE = 180
+EDGE = [pathlib.Path(os.environ.get(v, "")) / "Microsoft" / "Edge" / "Application" / "msedge.exe"
+        for v in ("ProgramFiles(x86)", "ProgramFiles", "LOCALAPPDATA")]
+CLIENT = client.Client()
+letzte_anfrage = time.monotonic()
 NL = chr(10)
 
 def spiele_zahl():
@@ -571,6 +585,8 @@ class Handler(BaseHTTPRequestHandler):
     # ----------------------------------------------------------------- Routen
 
     def do_GET(self):
+        global letzte_anfrage
+        letzte_anfrage = time.monotonic()
         path = self.path.split("?")[0]
         if path in ("/", "/index.html"):
             self.send_page()
@@ -582,7 +598,10 @@ class Handler(BaseHTTPRequestHandler):
                             "features": ["save", "share", "reveal", "scrape",
                                          "player", "players", "team", "edit",
                                          "liga", "ligastatus", "schnell",
-                                         "draftgap"]})
+                                         "draftgap", "client"]})
+        elif path == "/api/client":
+            # Champ Select aus dem League-Client - nur lesend, ohne Schluessel.
+            self.send_json(CLIENT.stand())
         elif path == "/api/liga/status":
             self.send_json(liga_status())
         elif path == "/api/teams":
@@ -605,6 +624,8 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json({"error": "unbekannt"}, 404)
 
     def do_POST(self):
+        global letzte_anfrage
+        letzte_anfrage = time.monotonic()
         path = self.path.split("?")[0]
         if path.startswith("/api/save/"):
             self.save(path.rsplit("/", 1)[-1])
@@ -794,13 +815,47 @@ class Handler(BaseHTTPRequestHandler):
         self.send_json({"ok": True, "file": target.name, "log": log})
 
 
+def oeffnen(url, app):
+    """Im App-Modus als eigenes Edge-Fenster ohne Adressleiste, sonst im Browser."""
+    edge = next((e for e in EDGE if e.is_file()), None) if app else None
+    if edge:
+        subprocess.Popen([str(edge), "--app=" + url])
+    else:
+        webbrowser.open(url)
+
+
+def wache(server):
+    """App-Modus: kommt APP_RUHE Sekunden nichts und laeuft kein Scrape, ist
+    das Fenster zu - dann endet der Server."""
+    while True:
+        time.sleep(10)
+        with scrape_lock:
+            laeuft = scrape_state["running"]
+        if not laeuft and time.monotonic() - letzte_anfrage > APP_RUHE:
+            print("Fenster geschlossen - Draftboard beendet.", flush=True)
+            server.shutdown()
+            return
+
+
 def main():
     parser = argparse.ArgumentParser(description="Draftboard als lokales Programm")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--no-open", action="store_true",
                         help="Browser nicht automatisch öffnen")
+    parser.add_argument("--app", action="store_true",
+                        help="eigenes Fenster (Edge-App) und Ende, wenn es geschlossen ist")
+    parser.add_argument("--client-fixture",
+                        help="Champ Select aus dieser Datei statt aus dem Client (Tests)")
     args = parser.parse_args()
+    global CLIENT
+    if args.client_fixture:
+        CLIENT = client.Client(args.client_fixture)
 
+    # pythonw (Verknuepfung ohne Konsole) hat keine Ausgabe - dann ins Log.
+    if sys.stdout is None:
+        (ROOT / "out").mkdir(exist_ok=True)
+        sys.stdout = sys.stderr = open(ROOT / "out" / "server.log", "w", encoding="utf-8",
+                                       errors="replace", buffering=1)
     # Spielernamen wie "Aürüm" oder "ı" brachen die Ausgabe ab, wenn die
     # Konsole kein UTF-8 kann (09.11.2026) - dann lieber ein Fragezeichen.
     sys.stdout.reconfigure(errors="replace")
@@ -813,7 +868,9 @@ def main():
     print(f"\nDraftboard laeuft: {url}")
     print("Dieses Fenster offen lassen. Beenden mit Strg+C.\n", flush=True)
     if not args.no_open:
-        threading.Timer(0.5, lambda: webbrowser.open(url)).start()
+        threading.Timer(0.5, lambda: oeffnen(url, args.app)).start()
+    if args.app:
+        threading.Thread(target=wache, args=(server,), daemon=True).start()
     try:
         server.serve_forever()
     except KeyboardInterrupt:

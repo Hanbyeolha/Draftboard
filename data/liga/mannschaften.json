@@ -21,7 +21,7 @@
     "name": "Braunschweig eSports e.V. I",
     "ligaTeamId": 2,
     "verein": "Braunschweig eSports e.V.",
-    "spieler": 8
+    "spieler": 10
   },
   {
     "name": "Hub Braunschweig I",
@@ -93,7 +93,7 @@
     "name": "LoR Open Baden-Württemberg 1",
     "ligaTeamId": 44,
     "verein": "LoR Open Baden-Württemberg",
-    "spieler": 6
+    "spieler": 7
   },
   {
     "name": "LoR Open Baden-Württemberg 2",
@@ -213,7 +213,7 @@
     "name": "LoR Open Hamburg 1",
     "ligaTeamId": 64,
     "verein": "LoR Open Hamburg",
-    "spieler": 6
+    "spieler": 5
   },
   {
     "name": "LoR Open Hamburg 2",
@@ -291,7 +291,7 @@
     "name": "LoR Open Niedersachsen 2",
     "ligaTeamId": 77,
     "verein": "LoR Open Niedersachsen",
-    "spieler": 0
+    "spieler": 2
   },
   {
     "name": "LoR Open Niedersachsen Jr. 1",
@@ -321,7 +321,7 @@
     "name": "LoR Open Nordrhein-Westfalen Jr. 1",
     "ligaTeamId": 82,
     "verein": "LoR Open Nordrhein-Westfalen",
-    "spieler": 8
+    "spieler": 6
   },
   {
     "name": "LoR Open Nordrhein-Westfalen Jr. 2",
@@ -477,13 +477,13 @@
     "name": "MTV Hattorf I",
     "ligaTeamId": 26,
     "verein": "MTV Hattorf",
-    "spieler": 9
+    "spieler": 10
   },
   {
     "name": "MTV Lichtenberg I",
     "ligaTeamId": 1,
     "verein": "MTV Lichtenberg",
-    "spieler": 10
+    "spieler": 4
   },
   {
     "name": "SC Langenhagen I",
@@ -495,7 +495,7 @@
     "name": "SC Langenhagen Jr.",
     "ligaTeamId": 39,
     "verein": "SC Langenhagen",
-    "spieler": 7
+    "spieler": 9
   },
   {
     "name": "SC Victoria Braunschweig I",
@@ -525,13 +525,19 @@
     "name": "SV Innerstetal II",
     "ligaTeamId": 108,
     "verein": "SV Innerstetal",
-    "spieler": 2
+    "spieler": 4
+  },
+  {
+    "name": "SV Innerstetal Jr.",
+    "ligaTeamId": 111,
+    "verein": "SV Innerstetal",
+    "spieler": 6
   },
   {
     "name": "TSV Burgdorf I",
     "ligaTeamId": 28,
     "verein": "TSV Burgdorf",
-    "spieler": 9
+    "spieler": 8
   },
   {
     "name": "TSV Burgdorf II",

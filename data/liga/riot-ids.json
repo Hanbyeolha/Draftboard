@@ -37,12 +37,12 @@
     },
     "Oloro": {
       "riotId": "Oloro#EUW",
-      "rolle": "",
+      "rolle": "Support_sub",
       "verifiziert": true
     },
     "Dasizz": {
       "riotId": "Dasizz#4121",
-      "rolle": "Support_sub",
+      "rolle": "ADC_sub",
       "verifiziert": true
     },
     "bandit": {
@@ -106,15 +106,15 @@
       "verifiziert": false,
       "quelle": "partie"
     },
-    "Zeryn": {
-      "riotId": "Zeryn#2307",
-      "rolle": "ADC",
+    "AFC ライト": {
+      "riotId": "rageQ#1234",
+      "rolle": "Mid",
       "verifiziert": false,
       "quelle": "partie"
     },
-    "rageQ": {
-      "riotId": "rageQ#1234",
-      "rolle": "Mid",
+    "Zeryn": {
+      "riotId": "Zeryn#2307",
+      "rolle": "ADC",
       "verifiziert": false,
       "quelle": "partie"
     }
@@ -135,14 +135,14 @@
       "rolle": "ADC",
       "verifiziert": true
     },
-    "DaddyRick": {
-      "riotId": "DaddyRick#999",
-      "rolle": "Mid",
+    "CyerDerZerstörer": {
+      "riotId": "CyerDerZerstörer#EUW",
+      "rolle": "Top_sub",
       "verifiziert": true
     },
     "Dadana Aürüm": {
       "riotId": "Dadana Aürüm#EUW",
-      "rolle": "Top_sub",
+      "rolle": "",
       "verifiziert": true
     },
     "Phung": {
@@ -155,9 +155,9 @@
       "rolle": "Top",
       "verifiziert": true
     },
-    "rageQ": {
-      "riotId": "rageQ#1234",
-      "rolle": "ADC_sub",
+    "AFC ライト": {
+      "riotId": "AFC ライト#Kira",
+      "rolle": "Mid",
       "verifiziert": true
     },
     "Dominixnlp": {
@@ -182,9 +182,19 @@
       "rolle": "ADC",
       "verifiziert": true
     },
+    "fuzzer pro": {
+      "riotId": "fuzzer pro#EUW",
+      "rolle": "",
+      "verifiziert": true
+    },
     "Glaceon": {
       "riotId": "Glaceon#evo",
       "rolle": "Top",
+      "verifiziert": true
+    },
+    "lanino": {
+      "riotId": "lanino#EUW",
+      "rolle": "",
       "verifiziert": true
     },
     "BSeS Dezzad": {
@@ -233,7 +243,7 @@
     },
     "Yuro": {
       "riotId": "Yuro#1570",
-      "rolle": "Mid_sub",
+      "rolle": "Mid",
       "verifiziert": true
     },
     "TheSlapdash": {
@@ -248,7 +258,7 @@
     },
     "Leon": {
       "riotId": "Leon#22026",
-      "rolle": "Mid",
+      "rolle": "Mid_sub",
       "verifiziert": true
     },
     "TJPeachboy": {
@@ -265,6 +275,11 @@
     }
   },
   "LoR Open Baden-Württemberg 1": {
+    "Lobby Admin": {
+      "riotId": "Lobby Admin#Ars",
+      "rolle": "ADC_sub",
+      "verifiziert": true
+    },
     "Sumapal": {
       "riotId": "Sumapal#Daddy",
       "rolle": "Support",
@@ -328,11 +343,6 @@
       "rolle": "Top",
       "verifiziert": true
     },
-    "Lin": {
-      "riotId": "Lin#北方琳",
-      "rolle": "",
-      "verifiziert": true
-    },
     "Lekomio": {
       "riotId": "Lekomio#073",
       "rolle": "Jungle",
@@ -350,11 +360,6 @@
     }
   },
   "LoR Open Hessen 1": {
-    "ODW NQRMN": {
-      "riotId": "ODW NQRMN#ODW",
-      "rolle": "",
-      "verifiziert": true
-    },
     "AsiaTe20": {
       "riotId": "AsiaTe20#THAI",
       "rolle": "",
@@ -372,6 +377,11 @@
     },
     "PrismaBlut": {
       "riotId": "PrismaBlut#3103",
+      "rolle": "",
+      "verifiziert": true
+    },
+    "ODW NQRMN": {
+      "riotId": "ODW NQRMN#ODW",
       "rolle": "",
       "verifiziert": true
     }
@@ -402,6 +412,18 @@
     "Bocky": {
       "riotId": "Bocky#RITO",
       "rolle": "",
+      "verifiziert": true
+    }
+  },
+  "LoR Open Niedersachsen 2": {
+    "Bliss31": {
+      "riotId": "Bliss31#Neon",
+      "rolle": "Top",
+      "verifiziert": true
+    },
+    "PUNJABI MC": {
+      "riotId": "PUNJABI MC#EUW",
+      "rolle": "Mid",
       "verifiziert": true
     }
   },
@@ -438,11 +460,6 @@
     }
   },
   "LoR Open Nordrhein-Westfalen 2": {
-    "MauriceAC": {
-      "riotId": "MauriceAC#3126",
-      "rolle": "Jungle",
-      "verifiziert": true
-    },
     "Tomtin": {
       "riotId": "Tomtin#EUW",
       "rolle": "Support",
@@ -461,6 +478,11 @@
     "Giga": {
       "riotId": "Giga#1EUW",
       "rolle": "ADC",
+      "verifiziert": true
+    },
+    "MauriceAC": {
+      "riotId": "MauriceAC#3126",
+      "rolle": "Jungle",
       "verifiziert": true
     }
   },
@@ -490,19 +512,9 @@
       "rolle": "Jungle_sub",
       "verifiziert": true
     },
-    "RaGe1904": {
-      "riotId": "RaGe1904#EUW",
-      "rolle": "",
-      "verifiziert": true
-    },
     "KIMMENFETZER": {
       "riotId": "KIMMENFETZER#EUW",
       "rolle": "Top",
-      "verifiziert": true
-    },
-    "Panzer012": {
-      "riotId": "Panzer012#EUW",
-      "rolle": "",
       "verifiziert": true
     }
   },
@@ -550,6 +562,11 @@
       "rolle": "Support",
       "verifiziert": true
     },
+    "Lazer Lennart ": {
+      "riotId": "Lazer Lennart #EUW",
+      "rolle": "Top_sub",
+      "verifiziert": true
+    },
     "LethalRaptorJD": {
       "riotId": "LethalRaptorJD#EUW",
       "rolle": "Mid_sub",
@@ -582,19 +599,14 @@
     },
     "Akuma": {
       "riotId": "Akuma#9102",
-      "rolle": "Top_sub",
+      "rolle": "",
       "verifiziert": true
     }
   },
   "MTV Lichtenberg I": {
-    "Kyojuro": {
-      "riotId": "Kyojuro#eug",
-      "rolle": "",
-      "verifiziert": true
-    },
     "xSPEXx": {
       "riotId": "xSPEXx#EUW",
-      "rolle": "ADC",
+      "rolle": "Jungle",
       "verifiziert": true
     },
     "Lightníngs": {
@@ -602,19 +614,9 @@
       "rolle": "Support",
       "verifiziert": true
     },
-    "Zoom": {
-      "riotId": "Zoom#AZB",
+    "oggiN": {
+      "riotId": "oggiN#EUW",
       "rolle": "Mid",
-      "verifiziert": true
-    },
-    "abcdasher": {
-      "riotId": "abcdasher#miau",
-      "rolle": "",
-      "verifiziert": true
-    },
-    "Niklas Knueppel": {
-      "riotId": "Niklas Knueppel#4242",
-      "rolle": "",
       "verifiziert": true
     },
     "DerNahlecker": {
@@ -622,20 +624,47 @@
       "rolle": "Top",
       "verifiziert": true
     },
-    "UIMAnsumke": {
-      "riotId": "UIMAnsumke#RIPAT",
-      "rolle": "Jungle",
-      "verifiziert": true
+    "Dazorax": {
+      "riotId": "Dazorax#CANT",
+      "rolle": "Mid",
+      "verifiziert": false,
+      "quelle": "partie"
     },
     "I am Mayham": {
       "riotId": "I am Mayham#EUW",
-      "rolle": "",
-      "verifiziert": true
+      "rolle": "Support",
+      "verifiziert": false,
+      "quelle": "partie"
     },
-    "Dazorax": {
-      "riotId": "Dazorax#CANT",
-      "rolle": "",
-      "verifiziert": true
+    "Kyojuro": {
+      "riotId": "Kyojuro#eug",
+      "rolle": "Jungle",
+      "verifiziert": false,
+      "quelle": "partie"
+    },
+    "Niklas Knueppel": {
+      "riotId": "Niklas Knueppel#4242",
+      "rolle": "Jungle",
+      "verifiziert": false,
+      "quelle": "partie"
+    },
+    "UIMAnsumke": {
+      "riotId": "UIMAnsumke#RIPAT",
+      "rolle": "Jungle",
+      "verifiziert": false,
+      "quelle": "partie"
+    },
+    "Zoom": {
+      "riotId": "Zoom#AZB",
+      "rolle": "Mid",
+      "verifiziert": false,
+      "quelle": "partie"
+    },
+    "abcdasher": {
+      "riotId": "abcdasher#miau",
+      "rolle": "Top",
+      "verifiziert": false,
+      "quelle": "partie"
     },
     "hnes": {
       "riotId": "hnes#xdd",
@@ -657,7 +686,7 @@
     },
     "Arisé": {
       "riotId": "Arisé#EUW",
-      "rolle": "Mid",
+      "rolle": "",
       "verifiziert": true
     },
     "midnight rain": {
@@ -674,6 +703,12 @@
       "riotId": "Facking Luigi#EUW",
       "rolle": "Top",
       "verifiziert": true
+    },
+    "CK Demetri": {
+      "riotId": "CK Demetri#1416",
+      "rolle": "Mid",
+      "verifiziert": false,
+      "quelle": "partie"
     }
   },
   "SC Langenhagen Jr.": {
@@ -702,9 +737,19 @@
       "rolle": "ADC",
       "verifiziert": true
     },
+    "9393": {
+      "riotId": "9393#5282",
+      "rolle": "",
+      "verifiziert": true
+    },
     "Benxi": {
       "riotId": "Benxi#5324",
       "rolle": "Top_sub",
+      "verifiziert": true
+    },
+    "NikmanPlay": {
+      "riotId": "NikmanPlay#12345",
+      "rolle": "",
       "verifiziert": true
     },
     "Chaoslime09": {
@@ -886,12 +931,54 @@
       "riotId": "Lemà#kuff",
       "rolle": "",
       "verifiziert": true
+    },
+    "Eule1": {
+      "riotId": "Eule1#EUW",
+      "rolle": "",
+      "verifiziert": true
+    },
+    "Dazorax": {
+      "riotId": "Dazorax#CANT",
+      "rolle": "",
+      "verifiziert": true
+    }
+  },
+  "SV Innerstetal Jr.": {
+    "I am Mayham": {
+      "riotId": "I am Mayham#EUW",
+      "rolle": "Support_sub",
+      "verifiziert": true
+    },
+    "Yokai": {
+      "riotId": "Yokai#Gay",
+      "rolle": "Support",
+      "verifiziert": true
+    },
+    "Zoom": {
+      "riotId": "Zoom#AZB",
+      "rolle": "Mid",
+      "verifiziert": true
+    },
+    "MinMaxxMyAass": {
+      "riotId": "MinMaxxMyAass#8882",
+      "rolle": "ADC",
+      "verifiziert": true
+    },
+    "UIMAnsumke": {
+      "riotId": "UIMAnsumke#RIPAT",
+      "rolle": "Jungle",
+      "verifiziert": true
+    },
+    "Settisfyer": {
+      "riotId": "Settisfyer#ASH",
+      "rolle": "Top",
+      "verifiziert": true
     }
   },
   "TSV Burgdorf I": {
     "Eurospike": {
       "riotId": "Eurospike#FNC",
-      "rolle": "Jungle",
+      "rolle": "Mid",
       "verifiziert": true
     },
     "Morigren": {
@@ -901,22 +988,17 @@
     },
     "KEK Wowpurple": {
       "riotId": "KEK Wowpurple#EUW",
-      "rolle": "Mid",
+      "rolle": "Top",
       "verifiziert": true
     },
     "Ghaast": {
       "riotId": "Ghaast#QEWQQ",
-      "rolle": "Jungle_sub",
+      "rolle": "Jungle",
       "verifiziert": true
     },
     "Shin": {
       "riotId": "Shin#Twink",
       "rolle": "Support",
-      "verifiziert": true
-    },
-    "adrXan": {
-      "riotId": "adrXan#5275",
-      "rolle": "",
       "verifiziert": true
     },
     "AOM Shadowgream": {
@@ -926,7 +1008,7 @@
     },
     "KillMyADC": {
       "riotId": "KillMyADC#EUW10",
-      "rolle": "Top",
+      "rolle": "",
       "verifiziert": true
     },
     "Salemx": {
@@ -937,6 +1019,12 @@
     "Nyunyuya": {
       "riotId": "Nyunyuya#4242",
       "rolle": "Support",
+      "verifiziert": false,
+      "quelle": "partie"
+    },
+    "adrXan": {
+      "riotId": "adrXan#5275",
+      "rolle": "Top",
       "verifiziert": false,
       "quelle": "partie"
     },
@@ -951,6 +1039,11 @@
     "Clown Angel": {
       "riotId": "Clown Angel#MtoL",
       "rolle": "Jungle_sub",
+      "verifiziert": true
+    },
+    "ComerzBank": {
+      "riotId": "ComerzBank#Rusia",
+      "rolle": "Top",
       "verifiziert": true
     },
     "mazl": {
@@ -978,11 +1071,6 @@
       "rolle": "Mid_sub",
       "verifiziert": true
     },
-    "snakegerman": {
-      "riotId": "snakegerman#EUW",
-      "rolle": "Top",
-      "verifiziert": true
-    },
     "Would love Some": {
       "riotId": "Would love Some#420",
       "rolle": "Jungle",
@@ -997,17 +1085,18 @@
       "riotId": "TSV KAIHUA#3406",
       "rolle": "Support_sub",
       "verifiziert": true
+    },
+    "snakegerman": {
+      "riotId": "snakegerman#EUW",
+      "rolle": "Top",
+      "verifiziert": false,
+      "quelle": "partie"
     }
   },
   "TSV Salzgitter Jr.": {
     "haechanic": {
       "riotId": "haechanic#bloom",
       "rolle": "Support",
-      "verifiziert": true
-    },
-    "ComerzBank": {
-      "riotId": "ComerzBank#Rusia",
-      "rolle": "Top",
       "verifiziert": true
     },
     "Merometh": {
@@ -1025,10 +1114,21 @@
       "rolle": "",
       "verifiziert": true
     },
+    "snakegerman": {
+      "riotId": "snakegerman#EUW",
+      "rolle": "Top",
+      "verifiziert": true
+    },
     "Vxmpire": {
       "riotId": "Vxmpire#Curse",
       "rolle": "Jungle",
       "verifiziert": true
+    },
+    "ComerzBank": {
+      "riotId": "ComerzBank#Rusia",
+      "rolle": "Top",
+      "verifiziert": false,
+      "quelle": "partie"
     }
   }
 }

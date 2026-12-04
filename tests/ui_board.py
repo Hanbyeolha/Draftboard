@@ -230,22 +230,20 @@ def main():
           .map((o) => o.value).filter(Boolean)[2]""")
         p.locator("#solo-draft .so-ich select").first.select_option(ich)
         p.wait_for_timeout(1500)
-        pruefe(p.locator("#solo-draft .so-zeile.ich").count() == 1, "genau eine Zeile 'du'")
-        pruefe(p.locator("#solo-draft .so-rec.gross").count() == 1, "Jetzt-picken-Empfehlung")
-        namen = p.evaluate("""() => [...document.querySelectorAll('#solo-draft .so-rec .so-rec-name b')]
-          .map((b) => b.textContent)""")
+        pruefe(p.locator("#solo-draft .db-slot.ich").count() == 1, "genau eine Karte 'du'")
+        pruefe(p.locator("#solo-draft .so-rec").count() == 1, "Jetzt-picken-Empfehlung zum Aufklappen")
+        # Seit 04.12.2026 stehen die Empfehlungen als Karten da (Wunsch des Nutzers).
+        namen = p.evaluate("""() => [...document.querySelectorAll('#solo-draft .db-karte')]
+          .map((k) => k.dataset.champ)""")
+        pruefe(len(namen) >= 3, f"Kartenreihe ({len(namen)} Karten)")
         pruefe(len(namen) == len(set(namen)), "keine Empfehlung doppelt (" + str(len(namen)) + ")")
         lage = p.evaluate("() => document.querySelector('#solo-draft .so-lage').innerText")
         pruefe("null" not in lage, "Lagebild ohne 'null'")
         rolle = int(p.input_value("#solo-draft .so-ich select >> nth=1"))
         erste = namen[0]
-        # Seit 18.10.2026 steht die grosse Empfehlung offen (Begruendung und
-        # Winrate sofort sichtbar) - nur aufklappen, wenn sie es nicht ist.
-        pruefe(p.evaluate("() => document.querySelector('#solo-draft .so-rec.gross').open"),
-               "grosse Solo-Empfehlung steht offen")
-        if not p.evaluate("() => document.querySelector('#solo-draft .so-rec.gross').open"):
-            p.locator("#solo-draft .so-rec.gross summary").click()
-        p.locator("#solo-draft .so-rec.gross .so-picken").click()
+        pruefe(p.evaluate("() => document.querySelector('#solo-draft .so-rec .so-rec-name b').textContent") == erste,
+               "die aufklappbare Begruendung gehoert zur ersten Karte")
+        p.locator("#solo-draft .db-karte").first.click()
         p.wait_for_timeout(600)
         feld = p.input_value(f"#solo-draft [name='so-eigen-picks-{rolle}']")
         pruefe(feld == erste, f"Picken traegt {erste} ein")
@@ -260,15 +258,15 @@ def main():
         p.wait_for_timeout(1200)
         duo = p.evaluate("""() => ({art: document.querySelector('.so-gruppe-art').textContent,
           knoepfe: document.querySelectorAll('#solo-draft .so-fuer-knopf').length,
-          kumpel: [...document.querySelectorAll('#solo-draft .so-zeile.kumpel .so-wer')].map((s) => s.textContent),
-          ich: document.querySelectorAll('#solo-draft .so-zeile.ich').length})""")
+          kumpel: [...document.querySelectorAll('#solo-draft .db-slot.kumpel .db-wer')].map((s) => s.textContent.split(' \u00b7 ')[0]),
+          ich: document.querySelectorAll('#solo-draft .db-slot.ich').length})""")
         pruefe(duo["art"] == "Duo" and duo["knoepfe"] == 2 and duo["kumpel"] == [dazu] and duo["ich"] == 1,
                "Duo: Mitspieler mit Rolle, Umschalter fuer zwei " + str(duo))
         p.locator("#solo-draft .so-fuer-knopf").nth(1).click()
         p.wait_for_timeout(1200)
-        fuer = p.evaluate("""() => ({fuer: [...document.querySelectorAll('#solo-draft .so-team.eigen .so-zeile')]
+        fuer = p.evaluate("""() => ({fuer: [...document.querySelectorAll('#solo-draft .db-seite.eigen .db-slot')]
             .findIndex((z) => z.classList.contains('fuer')),
-          kumpel: [...document.querySelectorAll('#solo-draft .so-team.eigen .so-zeile')]
+          kumpel: [...document.querySelectorAll('#solo-draft .db-seite.eigen .db-slot')]
             .findIndex((z) => z.classList.contains('kumpel')),
           gemerkt: JSON.parse(localStorage.getItem('live-solo') || '{}')})""")
         pruefe(fuer["fuer"] == fuer["kumpel"] and fuer["fuer"] >= 0,

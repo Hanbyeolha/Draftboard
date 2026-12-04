@@ -120,7 +120,7 @@
 
   let soloHinweisUhr = null;
   function soloHinweis(seite, text) {
-    const ziel = document.querySelector("#solo-draft .so-team." + seite + " .so-hinweis");
+    const ziel = document.querySelector("#solo-draft .db-seite." + seite + " .db-hinweis");
     if (!ziel) return;
     ziel.textContent = text;
     clearTimeout(soloHinweisUhr);
@@ -160,33 +160,28 @@
     return feld;
   }
 
-  function soloTeam(seite) {
+  /* Beide Teams als Karten (ui/live/karten.js). Das Feld sitzt in der
+     Karte - die kleinen Kacheln links und rechts gibt es nicht mehr
+     (Nutzer, 04.12.2026: "sonst ist es zu ueberladen"). */
+  function soloDraftbild() {
     const meine = soloPerson().rolle;
     const ichRolle = liveSoloRolle();
     const mit = soloMit();
     const lane = new Set(ENGINE.LANE_GEGNER[ROLES[meine][0]] || []);
-    return el("section", {class: "so-team " + seite, "aria-label": seite === "eigen" ? "Mein Team" : "Gegner"},
-      el("h3", {class: "so-team-name"}, seite === "eigen" ? "Mein Team" : "Gegner"),
-      el("div", {class: "so-bans"},
-        el("span", {class: "so-klein"}, "Bans"),
-        el("div", {class: "so-bans-felder"},
-          [0, 1, 2, 3, 4].map((i) => soloFeld(seite, "bans", i, "Ban " + (i + 1))))),
-      el("div", {class: "so-picks"}, ROLES.map(([wert, wort], i) => {
-        const ich = seite === "eigen" && i === ichRolle;
-        const kumpel = seite === "eigen" ? mit.find((m) => m.rolle === i) : null;
-        const fuer = seite === "eigen" && i === meine;
-        const gegenueber = seite === "gegner" && lane.has(wert);
-        return el("div", {class: "so-zeile" + (ich ? " ich" : "") + (kumpel ? " kumpel" : "")
-                                 + (fuer ? " fuer" : "") + (gegenueber ? " lane" : ""),
-                          style: "--so-rolle: var(" + CP_ROLLE_VAR[wert] + ")"},
-          el("span", {class: "so-rolle"}, wort),
-          soloFeld(seite, "picks", i, wort),
-          ich ? el("span", {class: "so-marke ich"}, "du")
-            : kumpel ? el("span", {class: "so-marke kumpel", title: kumpel.p.label}, mit.length > 1 ? "Gruppe" : "Duo")
-            : gegenueber ? el("span", {class: "so-marke lane"}, "Lane") : el("span"),
-          kumpel ? el("span", {class: "so-wer"}, kumpel.p.label) : null);
-      })),
-      el("span", {class: "so-hinweis", role: "status", "aria-live": "polite"}));
+    const hover = clientHover();
+    const seite = (s) => draftbildSeite({
+      seite: s, name: s === "eigen" ? "Mein Team" : "Gegner", bans: soloStand.bans[s],
+      banFelder: [0, 1, 2, 3, 4].map((i) => soloFeld(s, "bans", i, "Ban " + (i + 1))),
+      slots: ROLES.map(([wert, wort], i) => {
+        const ich = s === "eigen" && i === ichRolle;
+        const kumpel = s === "eigen" ? mit.find((m) => m.rolle === i) : null;
+        return {wert, wort, champ: soloStand.picks[s][i], hover: s === "eigen" ? hover[i] : null,
+                feld: soloFeld(s, "picks", i, wort),
+                wer: ich ? "du" : kumpel ? kumpel.p.label + " · " + (mit.length > 1 ? "Gruppe" : "Duo") : null,
+                klassen: [ich ? "ich" : "", kumpel ? "kumpel" : "", s === "eigen" && i === meine ? "fuer" : "",
+                          s === "gegner" && lane.has(wert) ? "lane" : ""].filter(Boolean).join(" ")};
+      })});
+    return draftbild("so-draftbild", seite("eigen"), seite("gegner"));
   }
 
   function soloEmpfehlung(r, {gross = false} = {}) {
@@ -268,21 +263,28 @@
          + (person.ich ? "" : " \u00b7 für " + person.p.label)),
       lage ? el("span", {class: "so-modus-text"}, lage.modus === "counter" ? "Counterpick"
         : lage.modus === "teilweise" ? "Lane teilweise bekannt" : "Blindpick") : null));
-    if (erster) box.append(soloEmpfehlung(erster, {gross: true}));
     // Eine Tabelle statt zweier Listen (Entwurf B+C, 20.10.2026): alle
     // Kandidaten der Rolle mit Note, Team ->, gegen die Lanegegner, mit dem
     // Lanepartner, allgemein und dem Grund - nach Note sortiert, filterbar
     // (Pool, Plan). Die Rangliste liefert Note, Grund und Risiko.
     const sp = person.p;
-    box.append(laneTabelle({z, rolle,
+    const noten = new Map(liste.map((x) => [x.champion, {score: x.score, grund: soloGrund(x), risiko: soloGefahr(x)}]));
+    const tabelle = laneTabelle({z, rolle,
       gesperrt: new Map([...ENGINE.gesperrt(z)].map(([c, v]) => [c, v.text || "vergeben"])),
       pool: {has: (c) => soloImPool(c, sp)}, plan: sp ? planOf(sp) : null, wer: sp ? sp.label : null,
       picken: soloPicken, neuZeichnen: soloAktualisieren,
-      noten: new Map(liste.map((x) => [x.champion, {score: x.score, grund: soloGrund(x), risiko: soloGefahr(x)}])),
-      mitGrund: true, sortStandard: "note",
+      noten, mitGrund: true, sortStandard: "note",
       bedarf: liveTeile.strategie.lagebild(z, {spielerFuer: soloSpielerFuer}).bedarf || [],
       bringt: (c, achse) => liveTeile.strategie.bringt(c, ROLES[rolle][0], achse) !== null,
-      richtung: soloRichtung(z)}));
+      richtung: soloRichtung(z)});
+    // Oben die Karten - genau die Liste der Tabelle; die Begruendung zur
+    // ersten Karte zum Aufklappen, darunter die Tabelle selbst.
+    const vorn = (tabelle.zeilen || [])[0];
+    const zuErst = vorn ? liste.find((r) => r.champion === vorn.champ) : null;
+    box.append(kartenAusTabelle(tabelle, {jetzt: liveDraftChance(z), noten,
+                                          pool: (c) => soloImPool(c, sp), picken: soloPicken}));
+    if (zuErst) box.append(soloEmpfehlung(zuErst));
+    box.append(tabelle);
     return box;
   }
 
@@ -351,7 +353,8 @@
       el("h2", {class: "so-titel"}, "Solo Queue"),
       el("div", {class: "so-ich"}, el("span", {class: "so-klein"}, "Du"), wer,
          el("span", {class: "so-klein"}, "auf"), rolle),
-      el("div", {class: "so-kopf-rechts"}, objektivSchalter(() => { soloCache.clear(); renderSolo(); }),
+      el("div", {class: "so-kopf-rechts"}, clientChip(),
+         objektivSchalter(() => { soloCache.clear(); renderSolo(); }),
          liveDatenstand(), leeren, einst));
   }
 
@@ -409,6 +412,7 @@
     const z = soloZustand();
     host.querySelector(".so-mitte").replaceWith(soloMitte());
     host.querySelector(".so-lage").replaceWith(soloLage(z));
+    draftbildTauschen(host.querySelector(".so-draftbild"), soloDraftbild());
     host.querySelector(".so-identitaet").replaceWith(soloIdentitaet(z));
     const leiste = host.querySelector(".ch-leiste");
     if (leiste) leiste.replaceWith(chanceLeiste(liveDraftChance(z), {gegnerName: "Gegner", anzeige: true, duelle: true}));
@@ -430,7 +434,8 @@
       soloGruppe(),
       chanceLeiste(liveDraftChance(z), {gegnerName: "Gegner", anzeige: true, duelle: true}),
       soloIdentitaet(z),
-      el("div", {class: "so-buehne"}, soloTeam("eigen"), soloMitte(), soloTeam("gegner")),
+      soloDraftbild(),
+      el("div", {class: "so-buehne"}, soloMitte()),
       soloLage(z),
       el("p", {class: "so-fuss"}, "Entscheidungshilfe, keine Prognose \u00b7 es zählen nur die Pools von dir "
         + "und deinen Mitspielern aus dem Kader, alle anderen sind fremd \u00b7 Daten aus der Solo Queue (DraftGap)."));

@@ -17,6 +17,8 @@ keine eigenständigen Module wie `engine/`.
 | `zustaende.js` | `zustandsHinweis`: Leer-, Fehl-, Fertigzustände mit Titel und Satz |
 | `live/cockpit.js` | LIVE-Cockpit (Standard des Team-Drafts): Zustandskopf, Schrittfolge, Empfehlungen, Suche, Tastatur |
 | `live/solo.js` | Reiter Solo Queue |
+| `live/client.js` | Champ Select aus dem League-Client mitlesen (serve.py `/api/client`, nur lesend): Chip im Kopf, Abgleich in Solo Queue und Team-Draft |
+| `live/karten.js` | Kartenansicht (DPM-Stil, 04.12.2026): beide Teams als hochkante Karten mit Feld, Empfehlungen als Kartenreihe - Solo Queue und Team-Draft |
 | `scout/einschaetzung.js` | Reiter Einschätzung (Heuristik prüfen) |
 | `scout/zahlen.js` | Zahlenzeile (`zahlenZeile`) für Kennzahlen statt Kästchen |
 | `scout/filter.js` | Rollen- und Spielerfilter für Spieler und Draftplan |

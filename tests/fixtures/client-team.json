@@ -1,0 +1,35 @@
+{
+  "_hinweis": "Erfundener Turnier-Draft (Custom-Lobby, wir rot) in der Form der LCU-Schnittstelle, nur fuer Tests.",
+  "namen": {"103": "Ahri", "157": "Yasuo", "238": "Zed", "61": "Orianna", "254": "Vi",
+            "897": "K'Sante", "64": "Lee Sin", "202": "Jhin"},
+  "gameflow": {"phase": "ChampSelect", "gameData": {"isCustomGame": true, "queue": {"id": -1}}},
+  "session": {
+    "localPlayerCellId": 6,
+    "isCustomGame": true,
+    "timer": {"phase": "BAN_PICK"},
+    "myTeam": [
+      {"cellId": 5, "team": 2, "assignedPosition": "", "championId": 897, "championPickIntent": 0, "gameName": "jasxnbrg", "tagLine": "EUW"},
+      {"cellId": 6, "team": 2, "assignedPosition": "", "championId": 64, "championPickIntent": 0, "gameName": "HartzFor", "tagLine": "EUW"},
+      {"cellId": 7, "team": 2, "assignedPosition": "", "championId": 0, "championPickIntent": 0, "gameName": "Kästja", "tagLine": "ATZE"},
+      {"cellId": 8, "team": 2, "assignedPosition": "", "championId": 0, "championPickIntent": 0, "gameName": "smiling", "tagLine": "LUSQ"},
+      {"cellId": 9, "team": 2, "assignedPosition": "", "championId": 0, "championPickIntent": 0, "gameName": "Aaghn", "tagLine": "EUW"}
+    ],
+    "theirTeam": [
+      {"cellId": 0, "team": 1, "championId": 254}, {"cellId": 1, "team": 1, "championId": 0},
+      {"cellId": 2, "team": 1, "championId": 0}, {"cellId": 3, "team": 1, "championId": 0},
+      {"cellId": 4, "team": 1, "championId": 0}
+    ],
+    "actions": [
+      [{"actorCellId": 0, "type": "ban", "championId": 103, "completed": true, "isAllyAction": false}],
+      [{"actorCellId": 5, "type": "ban", "championId": 157, "completed": true, "isAllyAction": true}],
+      [{"actorCellId": 1, "type": "ban", "championId": 238, "completed": true, "isAllyAction": false}],
+      [{"actorCellId": 6, "type": "ban", "championId": 61, "completed": true, "isAllyAction": true}],
+      [{"actorCellId": 0, "type": "pick", "championId": 254, "completed": true, "isAllyAction": false}],
+      [
+        {"actorCellId": 5, "type": "pick", "championId": 897, "completed": true, "isAllyAction": true},
+        {"actorCellId": 6, "type": "pick", "championId": 64, "completed": true, "isAllyAction": true}
+      ],
+      [{"actorCellId": 1, "type": "pick", "championId": 202, "completed": false, "isAllyAction": false}]
+    ]
+  }
+}

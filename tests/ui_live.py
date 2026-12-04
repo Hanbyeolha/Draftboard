@@ -132,7 +132,7 @@ def lage(p):
       titel: (document.querySelector('.cp-titel') || {}).textContent || '',
       unter: (document.querySelector('.cp-unter') || {}).textContent || '',
       hinweis: (document.querySelector('.cp-hinweis') || {}).textContent || '',
-      t1: (document.querySelector('.cp-tier1-name strong') || {}).textContent || null,
+      t1: (document.querySelector('.cp-tier1') || {dataset: {}}).dataset.champ || null,
       t2: [...document.querySelectorAll('.cp-tier2 .cp-zeile-text > b')].map((b) => b.textContent),
       t3: document.querySelectorAll('.cp-tier3 .cp-zeile').length,
       shortlist: [...document.querySelectorAll('.cp-sl b')].map((b) => b.textContent),
@@ -265,7 +265,7 @@ def main():
                 pruefe(fokus(p)["taste"] == "1", "1 waehlt im Gegnerzug den wahrscheinlichsten Pick")
                 p.keyboard.press("Enter")
                 p.wait_for_timeout(700)
-                drin = p.evaluate("""() => [...document.querySelectorAll('.cp-team.gegner .cp-picks input')]
+                drin = p.evaluate("""() => [...document.querySelectorAll('.cp-draftbild .db-seite.gegner .db-slots input')]
                   .map((i) => i.value)""")
                 pruefe(vorher in drin, f"Enter traegt {vorher} beim Gegner ein")
             # Der Gegner nimmt den anderen gemerkten
@@ -276,9 +276,9 @@ def main():
             jetzt = p.evaluate("() => (document.querySelector('#live-draft .ch-leiste') || {}).textContent || ''")
             pruefe(jetzt != chance_vorher and "Matchups" in jetzt, "Draft-Leiste geht live mit den Picks mit")
             # Gegner hat jetzt Picks: unsere naechste Empfehlung zeigt Matchups gegen sie
-            gegner_picks = p.evaluate("""() => [...document.querySelectorAll('.cp-team.gegner .cp-picks input')]
+            gegner_picks = p.evaluate("""() => [...document.querySelectorAll('.cp-draftbild .db-seite.gegner .db-slots input')]
               .filter((i) => i.value).length""")
-            eigene_picks = p.evaluate("""() => [...document.querySelectorAll('.cp-team.eigen .cp-picks input')]
+            eigene_picks = p.evaluate("""() => [...document.querySelectorAll('.cp-draftbild .db-seite.eigen .db-slots input')]
               .filter((i) => i.value).length""")
             if p.locator(".cp-tier1").count():
                 mz = p.locator(".cp-tier1 .wr-zeile").count()
@@ -286,7 +286,7 @@ def main():
                        f"Tier 1: allgemein + {gegner_picks} Matchups + {eigene_picks} Duo ({mz} Zeilen)")
             # Konter: fuer eine Rolle, deren Lanegegner steht, kommt die Liste
             belegt = p.evaluate("""() => { const r = ['Top','Jungle','Mid','Bot','Support'];
-              return [...document.querySelectorAll('.cp-team.gegner .cp-slot')].map((s, i) => s.querySelector('input').value ? r[i] : null).filter(Boolean); }""")
+              return [...document.querySelectorAll('.cp-draftbild .db-seite.gegner .db-slot')].map((s, i) => s.querySelector('input').value ? r[i] : null).filter(Boolean); }""")
             knopf = next((r for r in belegt if p.locator(".cp-rollen-knopf", has_text=r).count()), None)
             if knopf and p.locator(".cp-rollen").count():
                 p.locator(".cp-rollen-knopf", has_text=knopf).first.click()
@@ -295,7 +295,7 @@ def main():
                 pruefe(p.locator("#live-draft .lt .ko-zeile").count() >= 1 and any(k.startswith("vs ") for k in kopf),
                        f"Lane-Tabelle auf {knopf}: Spalten {kopf}")
             # Bot mit eigenem Support: Spalte "mit <Support>"
-            eigener_sup = p.evaluate("() => (document.querySelectorAll('.cp-team.eigen .cp-picks input')[4] || {}).value || ''")
+            eigener_sup = p.evaluate("() => (document.querySelectorAll('.cp-draftbild .db-seite.eigen .db-slots input')[4] || {}).value || ''")
             if eigener_sup and p.locator(".cp-rollen-knopf", has_text="Bot").count():
                 p.locator(".cp-rollen-knopf", has_text="Bot").first.click()
                 p.wait_for_timeout(900)
@@ -319,13 +319,18 @@ def main():
             pruefe(p.locator("#live-draft .zh-fertig").count() == 1, "Zustand 'Draft komplett' mit naechstem Schritt")
             pruefe(not p.evaluate(UEBERLAUF), "kein waagerechter Ueberlauf")
 
-            # Solo Queue: Winrate und Begruendung bei der grossen Empfehlung offen
+            # Solo Queue (04.12.2026): Empfehlungen als Karten, die Begruendung
+            # der ersten zum Aufklappen - mit Winrate.
             p.click("#tab-solo")
             p.wait_for_timeout(1200)
-            so = p.evaluate("""() => ({wr: document.querySelectorAll('.so-wr .wr-kurz').length,
-              offen: !!document.querySelector('.so-rec.gross[open] .wr-block'),
-              grund: !!document.querySelector('.so-rec.gross[open] .wr-begruendung')})""")
-            pruefe(so["wr"] > 0 and so["offen"] and so["grund"], "Solo: Winrate je Vorschlag, Begruendung offen " + str(so))
+            p.click("#solo-draft .so-rec summary")
+            p.wait_for_timeout(300)
+            so = p.evaluate("""() => ({karten: document.querySelectorAll('#solo-draft .db-karte').length,
+              wr: document.querySelectorAll('.so-wr .wr-kurz').length,
+              offen: !!document.querySelector('.so-rec[open] .wr-block'),
+              grund: !!document.querySelector('.so-rec[open] .wr-begruendung')})""")
+            pruefe(so["karten"] > 0 and so["wr"] > 0 and so["offen"] and so["grund"],
+                   "Solo: Karten, Begruendung mit Winrate aufklappbar " + str(so))
             p.click("#tab-draft")
             p.wait_for_timeout(800)
 

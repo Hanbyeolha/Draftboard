@@ -604,7 +604,7 @@
       gegnerFeld,
       liveSeitenWahl(),
       el("label", {class: "ld-schalter"}, haken, " Fearless"),
-      wahl, merken, zurueck, cockpitSchalter(),
+      wahl, merken, zurueck, cockpitSchalter(), clientChip(),
       liveDatenstand());
   }
 
