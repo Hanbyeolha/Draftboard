@@ -939,6 +939,11 @@
         "label": "NikmanPlay",
         "riotId": "NikmanPlay#12345",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "BaddieInWhite",
+        "riotId": "BaddieInWhite#Mommy",
+        "role": "BOTTOM"
       }
     ]
   },
@@ -1413,6 +1418,11 @@
         "label": "GartenRettich",
         "riotId": "GartenRettich#EUW",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "PUNJABI MC",
+        "riotId": "PUNJABI MC#EUW",
+        "role": "MIDDLE"
       }
     ]
   },
@@ -1822,6 +1832,11 @@
         "label": "snakegerman",
         "riotId": "snakegerman#EUW",
         "role": "TOP"
+      },
+      {
+        "label": "Would love Some",
+        "riotId": "Would love Some#420",
+        "role": "TOP"
       }
     ]
   },
@@ -1855,6 +1870,11 @@
         "label": "Dazorax",
         "riotId": "Dazorax#CANT",
         "role": "UNKNOWN"
+      },
+      {
+        "label": "ThreshMichNochMa",
+        "riotId": "ThreshMichNochMa#Marki",
+        "role": "UTILITY"
       }
     ]
   },

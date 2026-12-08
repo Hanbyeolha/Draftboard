@@ -285,13 +285,13 @@
     "name": "LoR Open Niedersachsen 1",
     "ligaTeamId": 76,
     "verein": "LoR Open Niedersachsen",
-    "spieler": 4
+    "spieler": 5
   },
   {
     "name": "LoR Open Niedersachsen 2",
     "ligaTeamId": 77,
     "verein": "LoR Open Niedersachsen",
-    "spieler": 2
+    "spieler": 0
   },
   {
     "name": "LoR Open Niedersachsen Jr. 1",
@@ -483,7 +483,7 @@
     "name": "MTV Lichtenberg I",
     "ligaTeamId": 1,
     "verein": "MTV Lichtenberg",
-    "spieler": 4
+    "spieler": 5
   },
   {
     "name": "SC Langenhagen I",
@@ -495,7 +495,7 @@
     "name": "SC Langenhagen Jr.",
     "ligaTeamId": 39,
     "verein": "SC Langenhagen",
-    "spieler": 9
+    "spieler": 10
   },
   {
     "name": "SC Victoria Braunschweig I",
@@ -525,7 +525,7 @@
     "name": "SV Innerstetal II",
     "ligaTeamId": 108,
     "verein": "SV Innerstetal",
-    "spieler": 4
+    "spieler": 5
   },
   {
     "name": "SV Innerstetal Jr.",
@@ -555,12 +555,12 @@
     "name": "TSV Salzgitter I",
     "ligaTeamId": 23,
     "verein": "TSV Salzgitter",
-    "spieler": 10
+    "spieler": 9
   },
   {
     "name": "TSV Salzgitter Jr.",
     "ligaTeamId": 43,
     "verein": "TSV Salzgitter",
-    "spieler": 6
+    "spieler": 7
   }
 ]

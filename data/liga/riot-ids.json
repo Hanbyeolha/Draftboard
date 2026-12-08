@@ -404,6 +404,11 @@
       "rolle": "",
       "verifiziert": true
     },
+    "PUNJABI MC": {
+      "riotId": "PUNJABI MC#EUW",
+      "rolle": "Mid",
+      "verifiziert": true
+    },
     "Hubris": {
       "riotId": "Hubris#2012",
       "rolle": "",
@@ -412,18 +417,6 @@
     "Bocky": {
       "riotId": "Bocky#RITO",
       "rolle": "",
-      "verifiziert": true
-    }
-  },
-  "LoR Open Niedersachsen 2": {
-    "Bliss31": {
-      "riotId": "Bliss31#Neon",
-      "rolle": "Top",
-      "verifiziert": true
-    },
-    "PUNJABI MC": {
-      "riotId": "PUNJABI MC#EUW",
-      "rolle": "Mid",
       "verifiziert": true
     }
   },
@@ -624,6 +617,11 @@
       "rolle": "Top",
       "verifiziert": true
     },
+    "I  K A M I  I": {
+      "riotId": "I  K A M I  I#EUW",
+      "rolle": "ADC",
+      "verifiziert": true
+    },
     "Dazorax": {
       "riotId": "Dazorax#CANT",
       "rolle": "Mid",
@@ -714,17 +712,17 @@
   "SC Langenhagen Jr.": {
     "Demoo": {
       "riotId": "Demoo#0911",
-      "rolle": "Jungle",
+      "rolle": "",
       "verifiziert": true
     },
     "iNeedMoreBullets": {
       "riotId": "iNeedMoreBullets#PEW",
-      "rolle": "",
+      "rolle": "Jungle",
       "verifiziert": true
     },
     "Rubino": {
       "riotId": "Rubino#1111",
-      "rolle": "Top",
+      "rolle": "Top_sub",
       "verifiziert": true
     },
     "Oryon": {
@@ -734,7 +732,7 @@
     },
     "Matschi": {
       "riotId": "Matschi#BaoB",
-      "rolle": "ADC",
+      "rolle": "ADC_sub",
       "verifiziert": true
     },
     "9393": {
@@ -742,9 +740,14 @@
       "rolle": "",
       "verifiziert": true
     },
+    "BaddieInWhite": {
+      "riotId": "BaddieInWhite#Mommy",
+      "rolle": "ADC",
+      "verifiziert": true
+    },
     "Benxi": {
       "riotId": "Benxi#5324",
-      "rolle": "Top_sub",
+      "rolle": "Top",
       "verifiziert": true
     },
     "NikmanPlay": {
@@ -924,22 +927,27 @@
   "SV Innerstetal II": {
     "xThi": {
       "riotId": "xThi#EUW",
-      "rolle": "",
+      "rolle": "Top",
       "verifiziert": true
     },
     "Lemà": {
       "riotId": "Lemà#kuff",
-      "rolle": "",
+      "rolle": "ADC",
       "verifiziert": true
     },
     "Eule1": {
       "riotId": "Eule1#EUW",
-      "rolle": "",
+      "rolle": "Top_sub",
+      "verifiziert": true
+    },
+    "ThreshMichNochMa": {
+      "riotId": "ThreshMichNochMa#Marki",
+      "rolle": "Support",
       "verifiziert": true
     },
     "Dazorax": {
       "riotId": "Dazorax#CANT",
-      "rolle": "",
+      "rolle": "Mid",
       "verifiziert": true
     }
   },
@@ -978,12 +986,12 @@
   "TSV Burgdorf I": {
     "Eurospike": {
       "riotId": "Eurospike#FNC",
-      "rolle": "Mid",
+      "rolle": "Jungle",
       "verifiziert": true
     },
     "Morigren": {
       "riotId": "Morigren#0001",
-      "rolle": "",
+      "rolle": "Mid_sub",
       "verifiziert": true
     },
     "KEK Wowpurple": {
@@ -993,7 +1001,7 @@
     },
     "Ghaast": {
       "riotId": "Ghaast#QEWQQ",
-      "rolle": "Jungle",
+      "rolle": "Jungle_sub",
       "verifiziert": true
     },
     "Shin": {
@@ -1003,12 +1011,12 @@
     },
     "AOM Shadowgream": {
       "riotId": "AOM Shadowgream#AOM",
-      "rolle": "Mid_sub",
+      "rolle": "Mid",
       "verifiziert": true
     },
     "KillMyADC": {
       "riotId": "KillMyADC#EUW10",
-      "rolle": "",
+      "rolle": "Support_sub",
       "verifiziert": true
     },
     "Salemx": {
@@ -1071,11 +1079,6 @@
       "rolle": "Mid_sub",
       "verifiziert": true
     },
-    "Would love Some": {
-      "riotId": "Would love Some#420",
-      "rolle": "Jungle",
-      "verifiziert": true
-    },
     "Rias Gremory": {
       "riotId": "Rias Gremory#1337",
       "rolle": "ADC_sub",
@@ -1085,6 +1088,12 @@
       "riotId": "TSV KAIHUA#3406",
       "rolle": "Support_sub",
       "verifiziert": true
+    },
+    "Would love Some": {
+      "riotId": "Would love Some#420",
+      "rolle": "Jungle",
+      "verifiziert": false,
+      "quelle": "partie"
     },
     "snakegerman": {
       "riotId": "snakegerman#EUW",
@@ -1116,6 +1125,11 @@
     },
     "snakegerman": {
       "riotId": "snakegerman#EUW",
+      "rolle": "",
+      "verifiziert": true
+    },
+    "Would love Some": {
+      "riotId": "Would love Some#420",
       "rolle": "Top",
       "verifiziert": true
     },
